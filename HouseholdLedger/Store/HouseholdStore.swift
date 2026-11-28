@@ -124,6 +124,11 @@ final class HouseholdStore {
     private static let fileName = "household_ledger_v1.json"
     private static let themeDefaultsKey = "household_ledger_theme_pref"
     private static let roleDefaultsKey = "household_ledger_user_role"
+    private let saveQueue = DispatchQueue(label: "com.householdledger.saveQueue", qos: .utility)
+
+    @ObservationIgnored private var loanMetricsCache: [UUID: LoanSummaryMetrics] = [:]
+    @ObservationIgnored private var summaryCache: [Int: [MonthlyCashflowSummary]] = [:]
+    @ObservationIgnored private var breakdownCache: [Int: [CategoryExpenseBreakdown]] = [:]
 
     private static var storageURL: URL {
         let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first!
@@ -193,12 +198,48 @@ final class HouseholdStore {
         )
     }
 
+    func invalidateCaches() {
+        loanMetricsCache.removeAll()
+        summaryCache.removeAll()
+        breakdownCache.removeAll()
+    }
+
+    func cachedMonthlySummaries(for rocYear: Int) -> [MonthlyCashflowSummary] {
+        if let hit = summaryCache[rocYear] { return hit }
+        let computed = FinancialCalculators.monthlySummaries(
+            entries: entries,
+            rocYear: rocYear,
+            openingCashBalance: assumptions(for: rocYear).openingCashBalance
+        )
+        summaryCache[rocYear] = computed
+        return computed
+    }
+
+    func cachedExpenseBreakdown(for rocYear: Int) -> [CategoryExpenseBreakdown] {
+        if let hit = breakdownCache[rocYear] { return hit }
+        let computed = FinancialCalculators.expenseBreakdown(entries: entries, rocYear: rocYear)
+        breakdownCache[rocYear] = computed
+        return computed
+    }
+
+    func cachedLoanMetrics(for loan: MortgageLoan) -> LoanSummaryMetrics {
+        if let hit = loanMetricsCache[loan.id] { return hit }
+        let computed = FinancialCalculators.calculateLoanMetrics(loan: loan)
+        loanMetricsCache[loan.id] = computed
+        return computed
+    }
+
     func save() {
-        do {
-            let data = try Self.jsonEncoder.encode(makeSnapshot())
-            try data.write(to: Self.storageURL, options: [.atomic])
-        } catch {
-            print("Failed to save household ledger: \(error)")
+        invalidateCaches()
+        let snapshot = makeSnapshot()
+        let targetURL = Self.storageURL
+        saveQueue.async {
+            do {
+                let data = try Self.jsonEncoder.encode(snapshot)
+                try data.write(to: targetURL, options: [.atomic])
+            } catch {
+                print("Failed to save household ledger: \(error)")
+            }
         }
     }
 

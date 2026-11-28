@@ -23,33 +23,48 @@ struct CategoryExpenseBreakdown: Identifiable, Hashable {
 
 enum FinancialCalculators {
 
-    // MARK: 1. Annual 12-Month Cashflow Summary (對應 116「月度摘要」)
+    // MARK: 1. Annual 12-Month Cashflow Summary — Single-pass O(N) (對應 116「月度摘要」)
 
     static func monthlySummaries(
         entries: [CashflowEntry],
         rocYear: Int,
         openingCashBalance: Double
     ) -> [MonthlyCashflowSummary] {
-        let yearEntries = entries.filter { $0.rocYear == rocYear }
+        var inc = Array(repeating: 0.0, count: 13)
+        var exp = Array(repeating: 0.0, count: 13)
+        var div = Array(repeating: 0.0, count: 13)
+        var inv = Array(repeating: 0.0, count: 13)
+
+        for item in entries where item.rocYear == rocYear {
+            let m = item.month
+            guard m >= 1 && m <= 12 else { continue }
+            switch item.kind {
+            case .income: inc[m] += item.amount
+            case .expense: exp[m] += item.amount
+            case .dividend: div[m] += item.amount
+            case .investment: inv[m] += item.amount
+            }
+        }
+
         var runningCash = openingCashBalance
         var summaries: [MonthlyCashflowSummary] = []
+        summaries.reserveCapacity(12)
 
         for month in 1...12 {
-            let monthItems = yearEntries.filter { $0.month == month }
-            let income = monthItems.filter { $0.kind == .income }.reduce(0) { $0 + $1.amount }.rounded()
-            let expense = monthItems.filter { $0.kind == .expense }.reduce(0) { $0 + $1.amount }.rounded()
-            let dividend = monthItems.filter { $0.kind == .dividend }.reduce(0) { $0 + $1.amount }.rounded()
-            let investment = monthItems.filter { $0.kind == .investment }.reduce(0) { $0 + $1.amount }.rounded()
-            let net = (income - expense).rounded()
-            runningCash = (runningCash + net - investment).rounded()
+            let mInc = inc[month].rounded()
+            let mExp = exp[month].rounded()
+            let mDiv = div[month].rounded()
+            let mInv = inv[month].rounded()
+            let net = (mInc - mExp).rounded()
+            runningCash = (runningCash + net - mInv).rounded()
 
             summaries.append(MonthlyCashflowSummary(
                 month: month,
-                income: income,
-                expense: expense,
+                income: mInc,
+                expense: mExp,
                 netBalance: net,
-                dividend: dividend,
-                investment: investment,
+                dividend: mDiv,
+                investment: mInv,
                 cumulativeCashAfterInvestment: runningCash
             ))
         }

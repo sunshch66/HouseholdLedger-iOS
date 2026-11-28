@@ -7,7 +7,7 @@ struct LoansView: View {
     @State private var scheduleLoan: MortgageLoan? = nil
 
     private var loanSummaries: [(MortgageLoan, LoanSummaryMetrics)] {
-        store.loans.map { ($0, FinancialCalculators.calculateLoanMetrics(loan: $0)) }
+        store.loans.map { ($0, store.cachedLoanMetrics(for: $0)) }
     }
 
     private var totalMonthlyDue: Double {

@@ -14,15 +14,11 @@ struct OverviewView: View {
     }
 
     private var monthlySummaries: [MonthlyCashflowSummary] {
-        FinancialCalculators.monthlySummaries(
-            entries: store.entries,
-            rocYear: store.selectedROCYear,
-            openingCashBalance: currentAssumptions.openingCashBalance
-        )
+        store.cachedMonthlySummaries(for: store.selectedROCYear)
     }
 
     private var categoryBreakdown: [CategoryExpenseBreakdown] {
-        FinancialCalculators.expenseBreakdown(entries: store.entries, rocYear: store.selectedROCYear)
+        store.cachedExpenseBreakdown(for: store.selectedROCYear)
     }
 
     private var totalIncome: Double { monthlySummaries.reduce(0) { $0 + $1.income } }
@@ -38,7 +34,7 @@ struct OverviewView: View {
 
     private var shortfallLoans: [(MortgageLoan, LoanSummaryMetrics)] {
         store.loans.compactMap { loan in
-            let metrics = FinancialCalculators.calculateLoanMetrics(loan: loan)
+            let metrics = store.cachedLoanMetrics(for: loan)
             return metrics.passbookNetAfterDue < 0 ? (loan, metrics) : nil
         }
     }

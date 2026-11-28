@@ -726,31 +726,84 @@ struct ChildExpenseEditorSheet: View {
         Double(amountText.replacingOccurrences(of: ",", with: "").trimmingCharacters(in: .whitespaces)) ?? 0
     }
 
+    private let quickStudentPresets: [(title: String, cat: ChildExpenseCategory)] = [
+        ("午餐", .food),
+        ("晚餐", .food),
+        ("咖啡飲料", .food),
+        ("捷運/高鐵", .transport),
+        ("參考書教材", .study),
+        ("日用品", .daily),
+        ("運動球費", .sportFun)
+    ]
+
     var body: some View {
         NavigationStack {
             Form {
-                Section {
-                    Picker("這筆花費由誰負擔？", selection: $payer) {
+                Section("這筆花費由誰負擔？（一鍵點選）") {
+                    HStack(spacing: 10) {
                         ForEach(ExpensePayer.allCases) { p in
-                            Text(p.shortLabel).tag(p)
+                            let selected = (payer == p)
+                            Button {
+                                Haptics.tap()
+                                payer = p
+                            } label: {
+                                VStack(alignment: .leading, spacing: 6) {
+                                    HStack {
+                                        Image(systemName: p.systemImage)
+                                            .font(.title3)
+                                        Spacer()
+                                        if selected {
+                                            Image(systemName: "checkmark.circle.fill")
+                                                .font(.subheadline)
+                                        }
+                                    }
+                                    Text(p.shortLabel)
+                                        .font(.subheadline.weight(.bold))
+                                    Text(p == .parentPaid ? "即時同步月底請款" : "私人帳爸爸看不到")
+                                        .font(.caption2)
+                                        .opacity(0.85)
+                                        .lineLimit(1)
+                                }
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .padding(12)
+                                .background(selected ? Color(hex: p.hexColor) : Color(.tertiarySystemGroupedBackground))
+                                .foregroundStyle(selected ? .white : .primary)
+                                .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                            }
+                            .buttonStyle(.plain)
                         }
                     }
-                    .pickerStyle(.segmented)
-
-                    Label(payer.subtitle, systemImage: payer.systemImage)
-                        .font(.caption)
-                        .foregroundStyle(Color(hex: payer.hexColor))
-                } header: {
-                    Text("帳本歸屬與隱私設定")
+                    .listRowInsets(EdgeInsets(top: 8, leading: 12, bottom: 8, trailing: 12))
                 }
 
-                Section("金額與項目") {
+                Section("金額與常用項目") {
                     HStack {
                         Text("NT$").font(.headline).foregroundStyle(.secondary)
                         TextField("0", text: $amountText)
                             .keyboardType(.decimalPad)
-                            .font(.title2.weight(.bold))
+                            .font(.system(size: 26, weight: .bold, design: .rounded))
                     }
+                    .padding(.vertical, 2)
+
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            ForEach(quickStudentPresets, id: \.title) { preset in
+                                Button(preset.title) {
+                                    Haptics.tap()
+                                    title = preset.title
+                                    category = preset.cat
+                                }
+                                .font(.caption.weight(.semibold))
+                                .padding(.horizontal, 10)
+                                .padding(.vertical, 6)
+                                .background(title == preset.title ? Color.accentColor : Color(.tertiarySystemGroupedBackground))
+                                .foregroundStyle(title == preset.title ? .white : .primary)
+                                .clipShape(Capsule())
+                                .buttonStyle(.plain)
+                            }
+                        }
+                    }
+
                     TextField("品項說明（例如：午餐、捷運儲值、參考書）", text: $title)
                     DatePicker("日期", selection: $date, displayedComponents: .date)
                     TextField("備註（選填）", text: $note)

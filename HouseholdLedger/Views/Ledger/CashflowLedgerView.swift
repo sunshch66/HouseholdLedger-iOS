@@ -329,6 +329,42 @@ struct CashflowEntryEditorSheet: View {
         Double(amountText.replacingOccurrences(of: ",", with: "").trimmingCharacters(in: .whitespaces)) ?? 0
     }
 
+    private var quickPresets: [(title: String, category: ExpenseCategory, autoBonus: Bool)] {
+        switch kind {
+        case .expense:
+            return [
+                ("房貸支出", .mortgage, false),
+                ("生活費", .living, false),
+                ("學雜費", .education, false),
+                ("保險費", .insurance, false),
+                ("房屋稅", .tax, false),
+                ("地價稅", .tax, false),
+                ("過年紅包", .festival, false),
+                ("家族旅遊", .travel, false),
+                ("機車分期", .other, false)
+            ]
+        case .income:
+            return [
+                ("Salary", .other, false),
+                ("房租收入", .other, false),
+                ("年終獎金", .other, true),
+                ("不休假獎金", .other, false)
+            ]
+        case .dividend:
+            return [
+                ("00981A現金股利", .other, false),
+                ("00830現金股利", .other, false),
+                ("00795B配息", .other, false),
+                ("台積電現金股利", .other, false)
+            ]
+        case .investment:
+            return [
+                ("投資金額", .other, false),
+                ("ETF加碼投入", .other, false)
+            ]
+        }
+    }
+
     var body: some View {
         NavigationStack {
             Form {
@@ -339,25 +375,97 @@ struct CashflowEntryEditorSheet: View {
                         }
                     }
                     .pickerStyle(.segmented)
+                    .onChange(of: kind) { _, _ in Haptics.tap() }
                 }
 
-                Section("基本資訊") {
-                    TextField("項目名稱（例如：房貸、薪資、年終獎金）", text: $title)
-                    HStack {
+                Section("金額") {
+                    HStack(spacing: 8) {
                         Text("NT$")
+                            .font(.headline)
                             .foregroundStyle(.secondary)
-                        TextField("金額", text: $amountText)
+                        TextField("0", text: $amountText)
                             .keyboardType(.decimalPad)
+                            .font(.system(size: 26, weight: .bold, design: .rounded))
                     }
+                    .padding(.vertical, 4)
 
-                    if kind == .expense {
-                        Picker("支出分類", selection: $category) {
-                            ForEach(ExpenseCategory.allCases) { cat in
-                                Label(cat.displayName, systemImage: cat.systemImage).tag(cat)
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            ForEach([500.0, 1_000.0, 5_000.0, 10_000.0], id: \.self) { delta in
+                                Button("+\(Int(delta).formatted())") {
+                                    Haptics.tap()
+                                    amountText = String(Int((parsedAmount + delta).rounded()))
+                                }
+                                .font(.caption.weight(.bold))
+                                .padding(.horizontal, 10)
+                                .padding(.vertical, 6)
+                                .background(Color(.tertiarySystemGroupedBackground))
+                                .clipShape(Capsule())
                             }
                         }
                     }
+                }
 
+                Section("常用項目（一鍵帶入）") {
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            ForEach(quickPresets, id: \.title) { preset in
+                                let active = (title == preset.title)
+                                Button {
+                                    Haptics.tap()
+                                    title = preset.title
+                                    if kind == .expense { category = preset.category }
+                                    if existing == nil && preset.autoBonus { autoBonusDeductions = true }
+                                } label: {
+                                    Text(preset.title)
+                                        .font(.caption.weight(.semibold))
+                                        .padding(.horizontal, 11)
+                                        .padding(.vertical, 7)
+                                        .background(active ? Color.accentColor : Color(.tertiarySystemGroupedBackground))
+                                        .foregroundStyle(active ? .white : .primary)
+                                        .clipShape(Capsule())
+                                }
+                                .buttonStyle(.plain)
+                            }
+                        }
+                        .padding(.vertical, 2)
+                    }
+                    TextField("或自訂名稱（如：房貸、生活費、學雜費）", text: $title)
+                }
+
+                if kind == .expense {
+                    Section("點選支出分類") {
+                        LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
+                            ForEach(ExpenseCategory.allCases) { cat in
+                                let selected = (cat == category)
+                                Button {
+                                    Haptics.tap()
+                                    category = cat
+                                } label: {
+                                    VStack(spacing: 5) {
+                                        Image(systemName: cat.systemImage)
+                                            .font(.system(size: 17, weight: .semibold))
+                                        Text(cat.displayName)
+                                            .font(.caption.weight(.semibold))
+                                    }
+                                    .frame(maxWidth: .infinity)
+                                    .padding(.vertical, 10)
+                                    .background(selected ? Color(hex: cat.hexColor).opacity(0.18) : Color(.tertiarySystemGroupedBackground))
+                                    .foregroundStyle(selected ? Color(hex: cat.hexColor) : .primary)
+                                    .overlay(
+                                        RoundedRectangle(cornerRadius: 12)
+                                            .stroke(selected ? Color(hex: cat.hexColor) : .clear, lineWidth: 1.8)
+                                    )
+                                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                                }
+                                .buttonStyle(.plain)
+                            }
+                        }
+                        .padding(.vertical, 4)
+                    }
+                }
+
+                Section("日期與備註") {
                     Picker("歸屬月份", selection: $month) {
                         ForEach(1...12, id: \.self) { m in
                             Text("民國 \(rocYear) 年 \(m) 月").tag(m)
@@ -365,7 +473,7 @@ struct CashflowEntryEditorSheet: View {
                     }
 
                     DatePicker("日期", selection: $date, displayedComponents: .date)
-                    TextField("備註（選填）", text: $note)
+                    TextField("備註（例如：上學期金額、去年實繳）", text: $note)
                     Toggle("標記為「預估項目」（尚未實際入帳）", isOn: $isEstimate)
                 }
 
@@ -373,11 +481,11 @@ struct CashflowEntryEditorSheet: View {
                     Section {
                         Toggle("自動連帶估算預扣稅 5% 與補充保費 2.11%", isOn: $autoBonusDeductions)
                     } footer: {
-                        Text("適合輸入「年終獎金」時勾選，系統會自動新增對應的兩筆「稅費」支出。")
+                        Text("點上方「年終獎金」會自動勾選，系統會一併新增 5% 預扣稅與 2.11% 補充保費兩筆稅費。")
                     }
                 }
             }
-            .navigationTitle(existing == nil ? "新增收支紀錄" : "編輯收支紀錄")
+            .navigationTitle(existing == nil ? "快速記一筆" : "編輯收支紀錄")
             .navigationBarTitleDisplayMode(.inline)
             .keyboardDoneToolbar()
             .toolbar {
@@ -386,6 +494,7 @@ struct CashflowEntryEditorSheet: View {
                 }
                 ToolbarItem(placement: .confirmationAction) {
                     Button("儲存") {
+                        Haptics.success()
                         let entry = CashflowEntry(
                             id: existing?.id ?? UUID(),
                             rocYear: rocYear,
