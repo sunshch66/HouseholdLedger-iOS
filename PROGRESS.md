@@ -32,7 +32,8 @@
 | **Tab 3：房貸與投資** | ① 多筆房貸／增貸（分段利率、寬限期、本息攤還表、提前多還本金即時試算、存摺扣款餘額提醒）<br>② ETF 持股與配息明細（股數／張數、成本、現價、未實現損益、歷次配息與含息總報酬） | `Views/Assets/AssetsHubView.swift`<br>`Views/Assets/LoansView.swift`<br>`Views/Assets/ETFPortfolioView.swift` | ✅ 已完成初版 |
 | **Tab 4：專項清單** | 4 種範本：過年紅包、春節送禮、過年支出、補憑證清單（數量 × 單價、缺額追蹤、一鍵彙整寫入年度帳本） | `Views/Lists/SpecialListsView.swift` | ✅ 已完成初版 |
 | **Tab 5：稅務與退休** | ① 台灣 116 綜所稅試算（級距累進差額、自動比較列舉 vs 標準扣除、房貸利息上限 30 萬扣儲蓄特扣、股利 28% 分離課稅、可帶入房貸年利息）＋房屋稅試算<br>② 歷年年終獎金統計圖表與明細<br>③ 勞保年金（A／B 式擇優）＋ 勞退新舊制 65 歲退休複利試算 | `Views/Planning/PlanningHubView.swift`<br>`Views/Planning/TaxEstimatorView.swift`<br>`Views/Planning/BonusHistoryView.swift`<br>`Views/Planning/RetirementView.swift` | ✅ 已完成初版 |
-| **設定與資料備份** | 淺色／深色／系統主題、JSON 完整匯出／合併匯入／覆蓋還原、UTF-8 BOM CSV 匯出、載入範例資料、清空帳本 | `Views/Shared/BackupSettingsView.swift`<br>`Store/HouseholdStore.swift` | ✅ 已完成初版 |
+| **設定與資料備份** | 家庭角色切換（家長／兒子／女兒）、淺色／深色／系統主題、JSON 完整匯出／合併匯入／覆蓋還原、UTF-8 BOM CSV 匯出、重載初始資料 | `Views/Shared/BackupSettingsView.swift`<br>`Store/HouseholdStore.swift` | ✅ 已完成初版 |
+| **家庭角色與即時請款連動** | 兒子／女兒各自獨立極簡記帳頁（支援「爸爸付」vs「自己付」隱私隔離）、Apple CloudKit 雙獨立共享區即時同步（`FamilyShare_Son` / `FamilyShare_Daughter`）、爸爸端「子女請款」即時明細與自動連動更新每月生活費＋月底一鍵匯款結算 | `Models/FamilyAllowanceModels.swift`<br>`Services/CloudKitFamilySyncService.swift`<br>`Views/Family/FamilyAllowanceView.swift` | ✅ 已完成初版（待於 Mac Xcode 開啟 iCloud/CloudKit Capability 實測） |
 | **Excel 轉檔工具** | 零相依 Python 腳本，解析 `.xlsm` 15 個工作表輸出 App 可匯入之 `HouseholdSnapshot` JSON | `scripts/excel_to_app_json.py` | ✅ 已實測通過（283 筆收支等全數通過 Schema 檢查） |
 
 ---
@@ -81,7 +82,12 @@ HouseholdLedger-iOS/
    - 若出現任何 Swift 編譯警告或錯誤（例如 Swift 6 strict concurrency、iOS 17/18 API 微調），優先修到 **0 errors, 0 warnings**。
 2. **補齊 XCTest 單元測試**
    - 為 `FinancialCalculators` 新增 XCTest Target，驗證月度累計現金流、房貸攤還＋提前還本、116 綜所稅級距與列舉／標準自動切換、65 歲勞保年金 A/B 式與勞退複利計算。
-3. **模擬器與實機互動驗證**
+3. **啟用 Apple CloudKit 家庭即時同步（零第三方費用）**
+   - 在 Xcode Target → **Signing & Capabilities** 點擊 `+ Capability` 加入：
+     1. **iCloud** → 勾選 **CloudKit** → 建立／勾選容器 `iCloud.com.householdledger.app`（需與 `CloudKitFamilySyncService.containerIdentifier` 一致，若改 Bundle ID 請同步修改該常數）。
+     2. **Background Modes** → 勾選 **Remote notifications**（接收 CloudKit 靜默即時推播）。
+   - 在實機上用 TestFlight 安裝給兒子與女兒，於爸爸手機「帳本與零花 → 子女請款」分別產生兒子與女兒的專屬 iCloud 共享邀請連結並各自接受，即可實現即時同步與嚴格權限隔離。
+4. **模擬器與實機互動驗證**
    - 在 iPhone 模擬器逐頁操作 5 個 Tab（淺色與深色模式）、新增／編輯／刪除紀錄、測試 `.fileExporter` / `.fileImporter` 匯入由 `excel_to_app_json.py` 產出的 JSON。
 4. **視覺與細節強化（選配）**
    - 製作 1024×1024 App Icon 放進 `Assets.xcassets/AppIcon.appiconset/`。

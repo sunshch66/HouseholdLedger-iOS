@@ -63,6 +63,18 @@ struct BackupSettingsView: View {
 
         NavigationStack {
             Form {
+                Section {
+                    Picker("本機使用角色", selection: $bindableStore.userRole) {
+                        ForEach(AppUserRole.allCases) { role in
+                            Text(role.label).tag(role)
+                        }
+                    }
+                } header: {
+                    Text("家庭角色與權限模式")
+                } footer: {
+                    Text("同一個 App 裝在家人手機上，選擇「兒子」或「女兒」即切換為專屬精簡記帳頁，僅能看到自己的紀錄；「自己付」永遠不公開給家長，「爸爸付」即時同步至家長帳本。")
+                }
+
                 Section("外觀主題") {
                     Picker("顯示風格", selection: $bindableStore.themePreference) {
                         ForEach(AppThemePreference.allCases) { pref in

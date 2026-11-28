@@ -39,6 +39,58 @@ struct HouseholdSnapshot: Codable {
     var taxEstimate: TaxEstimateInput
     var bonusHistory: [YearEndBonusRecord]
     var retirementPlan: RetirementPlanInput
+    var childExpenses: [ChildExpenseRecord] = []
+
+    enum CodingKeys: String, CodingKey {
+        case version, exportedAt, selectedROCYear, entries, assumptions, allowances, loans, etfs, specialLists, taxEstimate, bonusHistory, retirementPlan, childExpenses
+    }
+
+    init(
+        version: Int = 1,
+        exportedAt: Date = Date(),
+        selectedROCYear: Int,
+        entries: [CashflowEntry],
+        assumptions: [AnnualAssumptions],
+        allowances: [MonthlyAllowance],
+        loans: [MortgageLoan],
+        etfs: [ETFHolding],
+        specialLists: [SpecialList],
+        taxEstimate: TaxEstimateInput,
+        bonusHistory: [YearEndBonusRecord],
+        retirementPlan: RetirementPlanInput,
+        childExpenses: [ChildExpenseRecord] = []
+    ) {
+        self.version = version
+        self.exportedAt = exportedAt
+        self.selectedROCYear = selectedROCYear
+        self.entries = entries
+        self.assumptions = assumptions
+        self.allowances = allowances
+        self.loans = loans
+        self.etfs = etfs
+        self.specialLists = specialLists
+        self.taxEstimate = taxEstimate
+        self.bonusHistory = bonusHistory
+        self.retirementPlan = retirementPlan
+        self.childExpenses = childExpenses
+    }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        version = try c.decodeIfPresent(Int.self, forKey: .version) ?? 1
+        exportedAt = try c.decodeIfPresent(Date.self, forKey: .exportedAt) ?? Date()
+        selectedROCYear = try c.decode(Int.self, forKey: .selectedROCYear)
+        entries = try c.decodeIfPresent([CashflowEntry].self, forKey: .entries) ?? []
+        assumptions = try c.decodeIfPresent([AnnualAssumptions].self, forKey: .assumptions) ?? []
+        allowances = try c.decodeIfPresent([MonthlyAllowance].self, forKey: .allowances) ?? []
+        loans = try c.decodeIfPresent([MortgageLoan].self, forKey: .loans) ?? []
+        etfs = try c.decodeIfPresent([ETFHolding].self, forKey: .etfs) ?? []
+        specialLists = try c.decodeIfPresent([SpecialList].self, forKey: .specialLists) ?? []
+        taxEstimate = try c.decode(TaxEstimateInput.self, forKey: .taxEstimate)
+        bonusHistory = try c.decodeIfPresent([YearEndBonusRecord].self, forKey: .bonusHistory) ?? []
+        retirementPlan = try c.decode(RetirementPlanInput.self, forKey: .retirementPlan)
+        childExpenses = try c.decodeIfPresent([ChildExpenseRecord].self, forKey: .childExpenses) ?? []
+    }
 }
 
 @Observable
@@ -53,6 +105,16 @@ final class HouseholdStore {
     var taxEstimate: TaxEstimateInput
     var bonusHistory: [YearEndBonusRecord]
     var retirementPlan: RetirementPlanInput
+    var childExpenses: [ChildExpenseRecord]
+    let familySync = CloudKitFamilySyncService()
+
+    var userRole: AppUserRole {
+        didSet {
+            UserDefaults.standard.set(userRole.rawValue, forKey: Self.roleDefaultsKey)
+            Task { await familySync.registerRealtimeSubscription(actingAs: userRole) }
+        }
+    }
+
     var themePreference: AppThemePreference {
         didSet {
             UserDefaults.standard.set(themePreference.rawValue, forKey: Self.themeDefaultsKey)
@@ -61,6 +123,7 @@ final class HouseholdStore {
 
     private static let fileName = "household_ledger_v1.json"
     private static let themeDefaultsKey = "household_ledger_theme_pref"
+    private static let roleDefaultsKey = "household_ledger_user_role"
 
     private static var storageURL: URL {
         let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first!
@@ -84,6 +147,9 @@ final class HouseholdStore {
         let savedTheme = UserDefaults.standard.string(forKey: Self.themeDefaultsKey)
         self.themePreference = AppThemePreference(rawValue: savedTheme ?? "") ?? .system
 
+        let savedRole = UserDefaults.standard.string(forKey: Self.roleDefaultsKey)
+        self.userRole = AppUserRole(rawValue: savedRole ?? "") ?? .parent
+
         let initial: HouseholdSnapshot
         if let data = try? Data(contentsOf: Self.storageURL),
            let decoded = try? Self.jsonDecoder.decode(HouseholdSnapshot.self, from: data) {
@@ -104,6 +170,7 @@ final class HouseholdStore {
         self.taxEstimate = initial.taxEstimate
         self.bonusHistory = initial.bonusHistory
         self.retirementPlan = initial.retirementPlan
+        self.childExpenses = initial.childExpenses
     }
 
     // MARK: - Persistence
@@ -121,7 +188,8 @@ final class HouseholdStore {
             specialLists: specialLists,
             taxEstimate: taxEstimate,
             bonusHistory: bonusHistory,
-            retirementPlan: retirementPlan
+            retirementPlan: retirementPlan,
+            childExpenses: childExpenses
         )
     }
 
@@ -151,6 +219,7 @@ final class HouseholdStore {
             self.taxEstimate = incoming.taxEstimate
             self.bonusHistory = incoming.bonusHistory
             self.retirementPlan = incoming.retirementPlan
+            self.childExpenses = incoming.childExpenses
             save()
             return incoming.entries.count
         } else {
@@ -175,6 +244,9 @@ final class HouseholdStore {
 
             let existingBonusIDs = Set(bonusHistory.map(\.id))
             bonusHistory.append(contentsOf: incoming.bonusHistory.filter { !existingBonusIDs.contains($0.id) })
+
+            let existingChildIDs = Set(childExpenses.map(\.id))
+            childExpenses.append(contentsOf: incoming.childExpenses.filter { !existingChildIDs.contains($0.id) })
 
             save()
             return newEntries.count
@@ -219,6 +291,150 @@ final class HouseholdStore {
         self.taxEstimate = snap.taxEstimate
         self.bonusHistory = snap.bonusHistory
         self.retirementPlan = snap.retirementPlan
+        self.childExpenses = snap.childExpenses
+        save()
+    }
+
+    // MARK: - Family Child Allowance & Live Ledger Linkage (兒子／女兒即時連動)
+
+    func displayName(for role: AppUserRole) -> String {
+        let param = assumptions.first(where: { $0.rocYear == 116 }) ?? assumptions(for: selectedROCYear)
+        switch role {
+        case .parent:
+            return "爸爸"
+        case .son:
+            let cleaned = param.memberALabel.replacingOccurrences(of: "生活費", with: "").trimmingCharacters(in: .whitespaces)
+            return cleaned.isEmpty ? "兒子" : cleaned
+        case .daughter:
+            let cleaned = param.memberBLabel.replacingOccurrences(of: "生活費", with: "").trimmingCharacters(in: .whitespaces)
+            return cleaned.isEmpty ? "女兒" : cleaned
+        }
+    }
+
+    private func monthlyLivingEntryTitle(for childRole: AppUserRole, rocYear: Int) -> String {
+        let param = assumptions(for: rocYear)
+        switch childRole {
+        case .son: return param.memberALabel.isEmpty ? "兒子生活費" : param.memberALabel
+        case .daughter: return param.memberBLabel.isEmpty ? "女兒生活費" : param.memberBLabel
+        case .parent: return "家庭生活費"
+        }
+    }
+
+    func upsertChildExpense(_ record: ChildExpenseRecord) {
+        var updated = record
+        updated.updatedAt = Date()
+        if let idx = childExpenses.firstIndex(where: { $0.id == updated.id }) {
+            childExpenses[idx] = updated
+        } else {
+            childExpenses.insert(updated, at: 0)
+        }
+        syncChildExpensesToMonthlyLedger(childRole: updated.ownerRole, rocYear: updated.rocYear, month: updated.month)
+        save()
+
+        let role = userRole
+        Task {
+            await familySync.syncRecord(updated, actingAs: role)
+        }
+    }
+
+    func deleteChildExpense(id: UUID) {
+        guard let existing = childExpenses.first(where: { $0.id == id }) else { return }
+        childExpenses.removeAll { $0.id == id }
+        syncChildExpensesToMonthlyLedger(childRole: existing.ownerRole, rocYear: existing.rocYear, month: existing.month)
+        save()
+
+        let role = userRole
+        Task {
+            await familySync.deleteRecordFromCloud(id: existing.id, ownerRole: existing.ownerRole, actingAs: role)
+        }
+    }
+
+    /// 將指定子女該月「爸爸付」的即時總額自動連動到主帳本的「XX生活費」
+    func syncChildExpensesToMonthlyLedger(childRole: AppUserRole, rocYear: Int, month: Int) {
+        guard childRole.isChild else { return }
+        let parentPaidItems = childExpenses.filter {
+            $0.ownerRole == childRole && $0.payer == .parentPaid && $0.rocYear == rocYear && $0.month == month
+        }
+        guard !parentPaidItems.isEmpty else { return }
+
+        let liveTotal = parentPaidItems.reduce(0) { $0 + $1.amount }.rounded()
+        let title = monthlyLivingEntryTitle(for: childRole, rocYear: rocYear)
+        let allSettled = parentPaidItems.allSatisfy(\.isSettled)
+        let noteText = "即時連動：共 \(parentPaidItems.count) 筆（\(allSettled ? "已匯款結清" : "待月底匯款")）"
+
+        if let idx = entries.firstIndex(where: {
+            $0.rocYear == rocYear && $0.month == month && $0.kind == .expense && $0.title == title
+        }) {
+            entries[idx].amount = liveTotal
+            entries[idx].note = noteText
+            entries[idx].isEstimate = !allSettled
+        } else {
+            entries.insert(CashflowEntry(
+                rocYear: rocYear,
+                month: month,
+                date: ROCCalendar.date(rocYear: rocYear, month: month, day: 28),
+                title: title,
+                kind: .expense,
+                amount: liveTotal,
+                category: .living,
+                note: noteText,
+                isEstimate: !allSettled
+            ), at: 0)
+        }
+    }
+
+    /// 月底一鍵結算匯款：標記該子女當月所有「爸爸付」明細為已匯款並確認正式入帳
+    func settleChildMonth(childRole: AppUserRole, rocYear: Int, month: Int) {
+        var settledBatch: [ChildExpenseRecord] = []
+        for idx in childExpenses.indices {
+            if childExpenses[idx].ownerRole == childRole
+                && childExpenses[idx].payer == .parentPaid
+                && childExpenses[idx].rocYear == rocYear
+                && childExpenses[idx].month == month
+                && !childExpenses[idx].isSettled {
+                childExpenses[idx].isSettled = true
+                childExpenses[idx].updatedAt = Date()
+                settledBatch.append(childExpenses[idx])
+            }
+        }
+        syncChildExpensesToMonthlyLedger(childRole: childRole, rocYear: rocYear, month: month)
+        save()
+
+        let role = userRole
+        Task {
+            for item in settledBatch {
+                await familySync.syncRecord(item, actingAs: role)
+            }
+        }
+    }
+
+    /// 從 Apple CloudKit 拉取最新共享明細並自動連動更新各月生活費
+    @MainActor
+    func refreshFamilyCloudSync() async {
+        let fetched = await familySync.fetchParentPaidRecords(actingAs: userRole)
+        guard !fetched.isEmpty else { return }
+
+        var affectedBuckets = Set<String>()
+        for remote in fetched {
+            if let idx = childExpenses.firstIndex(where: { $0.id == remote.id }) {
+                if remote.updatedAt >= childExpenses[idx].updatedAt {
+                    childExpenses[idx] = remote
+                }
+            } else {
+                childExpenses.insert(remote, at: 0)
+            }
+            affectedBuckets.insert("\(remote.ownerRole.rawValue)|\(remote.rocYear)|\(remote.month)")
+        }
+
+        for key in affectedBuckets {
+            let parts = key.split(separator: "|")
+            if parts.count == 3,
+               let role = AppUserRole(rawValue: String(parts[0])),
+               let yr = Int(parts[1]),
+               let mo = Int(parts[2]) {
+                syncChildExpensesToMonthlyLedger(childRole: role, rocYear: yr, month: mo)
+            }
+        }
         save()
     }
 

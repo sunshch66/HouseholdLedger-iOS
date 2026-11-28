@@ -32,6 +32,9 @@
 		B00000010000000000000023 /* RetirementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000023 /* RetirementView.swift */; };
 		B00000010000000000000024 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000024 /* Assets.xcassets */; };
 		B00000010000000000000025 /* InitialSeedData.json in Resources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000025 /* InitialSeedData.json */; };
+		B00000010000000000000026 /* FamilyAllowanceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000026 /* FamilyAllowanceModels.swift */; };
+		B00000010000000000000027 /* CloudKitFamilySyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000027 /* CloudKitFamilySyncService.swift */; };
+		B00000010000000000000028 /* FamilyAllowanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000028 /* FamilyAllowanceView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -61,6 +64,9 @@
 		F00000010000000000000023 /* RetirementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetirementView.swift; sourceTree = "<group>"; };
 		F00000010000000000000024 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F00000010000000000000025 /* InitialSeedData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = InitialSeedData.json; sourceTree = "<group>"; };
+		F00000010000000000000026 /* FamilyAllowanceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FamilyAllowanceModels.swift; sourceTree = "<group>"; };
+		F00000010000000000000027 /* CloudKitFamilySyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKitFamilySyncService.swift; sourceTree = "<group>"; };
+		F00000010000000000000028 /* FamilyAllowanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FamilyAllowanceView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -89,6 +95,7 @@
 				G00000010000000000000002 /* Models */,
 				G00000010000000000000003 /* Engine */,
 				G00000010000000000000004 /* Store */,
+				G00000010000000000000012 /* Services */,
 				G00000010000000000000005 /* Views */,
 				F00000010000000000000024 /* Assets.xcassets */,
 				F00000010000000000000025 /* InitialSeedData.json */,
@@ -103,6 +110,7 @@
 				F00000010000000000000003 /* AssetModels.swift */,
 				F00000010000000000000004 /* SpecialListModels.swift */,
 				F00000010000000000000005 /* PlanningModels.swift */,
+				F00000010000000000000026 /* FamilyAllowanceModels.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -134,6 +142,7 @@
 				G00000010000000000000009 /* Assets */,
 				G00000010000000000000010 /* Lists */,
 				G00000010000000000000011 /* Planning */,
+				G00000010000000000000013 /* Family */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -192,6 +201,22 @@
 				F00000010000000000000023 /* RetirementView.swift */,
 			);
 			path = Planning;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000012 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000027 /* CloudKitFamilySyncService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000013 /* Family */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000028 /* FamilyAllowanceView.swift */,
+			);
+			path = Family;
 			sourceTree = "<group>";
 		};
 		G00000010000000000000099 /* Products */ = {
@@ -296,6 +321,9 @@
 				B00000010000000000000021 /* TaxEstimatorView.swift in Sources */,
 				B00000010000000000000022 /* BonusHistoryView.swift in Sources */,
 				B00000010000000000000023 /* RetirementView.swift in Sources */,
+				B00000010000000000000026 /* FamilyAllowanceModels.swift in Sources */,
+				B00000010000000000000027 /* CloudKitFamilySyncService.swift in Sources */,
+				B00000010000000000000028 /* FamilyAllowanceView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
