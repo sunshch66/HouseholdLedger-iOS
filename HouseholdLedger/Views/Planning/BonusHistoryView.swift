@@ -127,6 +127,7 @@ private struct AddBonusSheet: View {
             }
             .navigationTitle("新增年終紀錄")
             .navigationBarTitleDisplayMode(.inline)
+            .keyboardDoneToolbar()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("取消") { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {

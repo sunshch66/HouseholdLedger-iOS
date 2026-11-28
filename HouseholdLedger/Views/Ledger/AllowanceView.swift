@@ -146,6 +146,7 @@ private struct AllowanceEditorSheet: View {
             }
             .navigationTitle("編輯 \(item.month) 月零花")
             .navigationBarTitleDisplayMode(.inline)
+            .keyboardDoneToolbar()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("取消") { dismiss() }

@@ -152,6 +152,7 @@ private struct ETFEditorSheet: View {
             }
             .navigationTitle(holding == nil ? "新增 ETF" : "編輯 ETF")
             .navigationBarTitleDisplayMode(.inline)
+            .keyboardDoneToolbar()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("取消") { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {

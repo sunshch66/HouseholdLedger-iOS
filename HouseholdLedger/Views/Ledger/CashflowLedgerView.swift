@@ -294,7 +294,7 @@ struct CashflowLedgerView: View {
 
 // MARK: - Add / Edit Cashflow Entry Sheet
 
-private struct CashflowEntryEditorSheet: View {
+struct CashflowEntryEditorSheet: View {
     @Environment(\.dismiss) private var dismiss
 
     let rocYear: Int
@@ -379,6 +379,7 @@ private struct CashflowEntryEditorSheet: View {
             }
             .navigationTitle(existing == nil ? "新增收支紀錄" : "編輯收支紀錄")
             .navigationBarTitleDisplayMode(.inline)
+            .keyboardDoneToolbar()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("取消") { dismiss() }
@@ -453,6 +454,7 @@ private struct AnnualAssumptionsSheet: View {
             }
             .navigationTitle("民國 \(rocYear) 年固定參數")
             .navigationBarTitleDisplayMode(.inline)
+            .keyboardDoneToolbar()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("關閉") { dismiss() }

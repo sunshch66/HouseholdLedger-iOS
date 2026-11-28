@@ -119,6 +119,15 @@ struct LoansView: View {
             }
 
             Section {
+                if totalMonthlyDue > 0 {
+                    Button {
+                        var param = store.assumptions(for: store.selectedROCYear)
+                        param.monthlyMortgageTotal = totalMonthlyDue
+                        store.updateAssumptions(param)
+                    } label: {
+                        Label("同步房貸月付總額（\(Formatters.twd(totalMonthlyDue))）至民國 \(store.selectedROCYear) 年固定參數", systemImage: "arrow.triangle.2.circlepath")
+                    }
+                }
                 Button {
                     showAddLoan = true
                 } label: {
@@ -203,6 +212,7 @@ private struct LoanEditorSheet: View {
             }
             .navigationTitle(existing == nil ? "新增貸款" : "編輯貸款")
             .navigationBarTitleDisplayMode(.inline)
+            .keyboardDoneToolbar()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("取消") { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {
@@ -266,6 +276,21 @@ private struct LoanScheduleSheet: View {
                     metricRow("總支付利息", Formatters.twd(metrics.totalInterest))
                     metricRow("每期平均利息", Formatters.twd(metrics.averageMonthlyInterest))
                     metricRow("最後還款日", Formatters.shortDate(metrics.lastPaymentDate))
+                }
+
+                if !loan.rateHistory.isEmpty {
+                    Section("歷史分段利率歷程") {
+                        ForEach(loan.rateHistory.sorted { $0.fromPeriod < $1.fromPeriod }) { step in
+                            HStack {
+                                Text("第 \(step.fromPeriod) 期起")
+                                Spacer()
+                                Text(Formatters.percent(step.annualRate, digits: 2))
+                                    .fontWeight(.semibold)
+                                    .monospacedDigit()
+                            }
+                            .font(.caption)
+                        }
+                    }
                 }
 
                 Section("新增提前多還本金（即時重算省息）") {

@@ -153,3 +153,26 @@ struct DashboardCard<Content: View>: View {
         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 }
+
+// MARK: - iPhone Keyboard "Done" Toolbar Helper
+
+struct KeyboardDoneToolbarModifier: ViewModifier {
+    func body(content: Content) -> some View {
+        content.toolbar {
+            ToolbarItemGroup(placement: .keyboard) {
+                Spacer()
+                Button("完成") {
+                    UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
+                }
+                .fontWeight(.semibold)
+            }
+        }
+    }
+}
+
+extension View {
+    func keyboardDoneToolbar() -> some View {
+        modifier(KeyboardDoneToolbarModifier())
+    }
+}
+

@@ -15,6 +15,20 @@ struct HouseTaxProperty: Identifiable, Codable, Hashable {
     }
 }
 
+struct LandTaxParcel: Identifiable, Codable, Hashable {
+    var id: UUID = UUID()
+    var ownerLabel: String          // 例如：一般土地 / 自用住宅用地
+    var usageType: String           // 一般土地 (1%) / 自用住宅用地 (0.2%)
+    var areaSquareMeters: Double
+    var assessedLandValue: Double   // 地價（元）
+    var taxRatePercent: Double      // 1.0 or 0.2
+    var note: String = ""
+
+    var estimatedTax: Double {
+        floor(assessedLandValue * (taxRatePercent / 100.0))
+    }
+}
+
 struct TaxEstimateInput: Codable, Hashable {
     var rocYear: Int
     // 所得項目
@@ -24,7 +38,7 @@ struct TaxEstimateInput: Codable, Hashable {
     var interestIncome: Double
     var rentalNetIncome: Double
     var businessIncome: Double
-    var dividendSeparateIncome: Double   // 採 28% 分離課稅之股利
+    var dividendSeparateIncome: Double   // 需計稅之股利所得（自動比較合併 8.5% 抵減 vs 分開 28%）
 
     // 免稅額與特別扣除額（116 年度預估參數）
     var exemptionCount: Int              // 申報戶人數（如 4 人）
@@ -41,8 +55,9 @@ struct TaxEstimateInput: Codable, Hashable {
     // 已預扣稅額
     var withheldBonusTaxRate: Double = 0.05
 
-    // 房屋稅清單
+    // 房屋稅與地價稅清單
     var properties: [HouseTaxProperty] = []
+    var landParcels: [LandTaxParcel] = []
 
     static func defaultFor(rocYear: Int) -> TaxEstimateInput {
         TaxEstimateInput(
@@ -66,6 +81,10 @@ struct TaxEstimateInput: Codable, Hashable {
             properties: [
                 HouseTaxProperty(label: "自用住宅（持分 1/2）", usageType: "自住", assessedValue: 1_500_000, taxRatePercent: 1.2, ownershipShare: 0.5),
                 HouseTaxProperty(label: "營業店面", usageType: "營業", assessedValue: 480_000, taxRatePercent: 3.0, ownershipShare: 1.0)
+            ],
+            landParcels: [
+                LandTaxParcel(ownerLabel: "一般土地", usageType: "一般土地", areaSquareMeters: 12, assessedLandValue: 280_000, taxRatePercent: 1.0),
+                LandTaxParcel(ownerLabel: "自用住宅用地", usageType: "自用住宅用地", areaSquareMeters: 46, assessedLandValue: 690_000, taxRatePercent: 0.2)
             ]
         )
     }
@@ -83,10 +102,16 @@ struct TaxEstimateResult {
     let taxRate: Double
     let progressiveDifference: Double
     let regularTaxBeforeCredits: Double
-    let dividendSeparateTax: Double
+    let dividendMergedTax: Double        // 股利×邊際稅率 - min(股利×8.5%, 80000)
+    let dividendSeparateTax: Double      // 股利×28%
+    let recommendedDividendTax: Double   // 兩者取較低
+    let dividendRecommendation: String   // 建議合併／分開計稅，省 X 元
     let withheldBonusTax: Double
-    let finalPayableTax: Double
+    let incomeTaxPayableWithoutDividend: Double // 綜所稅應補（已扣年終預扣）
+    let finalPayableTax: Double          // 綜所稅應補 + 較低股利稅
     let totalHouseTax: Double
+    let totalLandTax: Double
+    let grandTotalAnnualTaxes: Double    // 綜所稅 + 股利稅 + 房屋稅 + 地價稅
 }
 
 // MARK: - Year-End Bonus History (對應 年終獎金統計表)

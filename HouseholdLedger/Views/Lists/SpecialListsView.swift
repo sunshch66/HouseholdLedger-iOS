@@ -307,6 +307,7 @@ private struct AddSpecialItemSheet: View {
             }
             .navigationTitle("新增項目")
             .navigationBarTitleDisplayMode(.inline)
+            .keyboardDoneToolbar()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("取消") { dismiss() } }
                 ToolbarItem(placement: .confirmationAction) {

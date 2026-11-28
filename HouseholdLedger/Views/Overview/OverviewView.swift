@@ -4,6 +4,10 @@ import Charts
 struct OverviewView: View {
     @Environment(HouseholdStore.self) private var store
     let onOpenSettings: () -> Void
+    let onJumpToLedger: () -> Void
+    let onJumpToLoans: () -> Void
+
+    @State private var showQuickAdd = false
 
     private var currentAssumptions: AnnualAssumptions {
         store.assumptions(for: store.selectedROCYear)
@@ -28,6 +32,10 @@ struct OverviewView: View {
     private var totalInvestment: Double { monthlySummaries.reduce(0) { $0 + $1.investment } }
     private var endingCash: Double { monthlySummaries.last?.cumulativeCashAfterInvestment ?? currentAssumptions.openingCashBalance }
 
+    private var estimateCount: Int {
+        store.entries.filter { $0.rocYear == store.selectedROCYear && $0.isEstimate }.count
+    }
+
     private var shortfallLoans: [(MortgageLoan, LoanSummaryMetrics)] {
         store.loans.compactMap { loan in
             let metrics = FinancialCalculators.calculateLoanMetrics(loan: loan)
@@ -39,30 +47,27 @@ struct OverviewView: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
+                    // Hero Annual Financial Summary Card
+                    heroSummaryCard
+
                     // Bank passbook shortfall alert if any mortgage needs funding
                     if !shortfallLoans.isEmpty {
                         shortfallBanner
                     }
 
-                    // 6 Core KPI Cards (2-column grid)
+                    // 4 Secondary Financial Flow Tiles
                     LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
                         KPITile(
-                            title: "民國 \(store.selectedROCYear) 年收入",
+                            title: "年度總收入",
                             value: Formatters.twd(totalIncome),
-                            subtitle: "含薪資、房租與獎金",
+                            subtitle: "薪資、房租與獎金",
                             tint: Color(hex: "#059669")
                         )
                         KPITile(
-                            title: "民國 \(store.selectedROCYear) 年支出",
+                            title: "年度總支出",
                             value: Formatters.twd(totalExpense),
-                            subtitle: "9 大支出分類合計",
+                            subtitle: "9 大分類合計",
                             tint: Color(hex: "#E11D48")
-                        )
-                        KPITile(
-                            title: "收支淨結餘",
-                            value: Formatters.signedTWD(totalNet),
-                            subtitle: "收入減支出",
-                            tint: totalNet >= 0 ? Color(hex: "#059669") : Color(hex: "#E11D48")
                         )
                         KPITile(
                             title: "年度現金股利",
@@ -76,12 +81,6 @@ struct OverviewView: View {
                             subtitle: "再投入 ETF／資產",
                             tint: Color(hex: "#7C3AED")
                         )
-                        KPITile(
-                            title: "期末累計現金",
-                            value: Formatters.twd(endingCash),
-                            subtitle: "期初 \(Formatters.compactTWD(currentAssumptions.openingCashBalance)) 扣投入",
-                            tint: endingCash >= 0 ? .primary : Color(hex: "#E11D48")
-                        )
                     }
 
                     // 12-Month Cumulative Cashflow Chart
@@ -93,7 +92,7 @@ struct OverviewView: View {
                             )
                             .foregroundStyle(
                                 LinearGradient(
-                                    colors: [Color.accentColor.opacity(0.28), Color.accentColor.opacity(0.02)],
+                                    colors: [Color.accentColor.opacity(0.30), Color.accentColor.opacity(0.02)],
                                     startPoint: .top,
                                     endPoint: .bottom
                                 )
@@ -122,20 +121,20 @@ struct OverviewView: View {
                     // 9-Category Expense Breakdown Donut Chart
                     DashboardCard(title: "年度支出分類佔比", trailingText: Formatters.twd(totalExpense)) {
                         if categoryBreakdown.isEmpty {
-                            ContentUnavailableView("尚無支出紀錄", systemImage: "chart.pie", description: Text("請至「帳本與零花」新增支出項目"))
+                            ContentUnavailableView("尚無支出紀錄", systemImage: "chart.pie", description: Text("點擊右上角「＋」立即新增第一筆收支"))
                                 .frame(height: 150)
                         } else {
                             HStack(spacing: 16) {
                                 Chart(categoryBreakdown) { item in
                                     SectorMark(
                                         angle: .value("金額", item.amount),
-                                        innerRadius: .ratio(0.58),
+                                        innerRadius: .ratio(0.60),
                                         angularInset: 1.5
                                     )
                                     .foregroundStyle(Color(hex: item.category.hexColor))
                                     .cornerRadius(4)
                                 }
-                                .frame(width: 135, height: 135)
+                                .frame(width: 136, height: 136)
 
                                 VStack(alignment: .leading, spacing: 6) {
                                     ForEach(categoryBreakdown.prefix(6)) { item in
@@ -245,29 +244,136 @@ struct OverviewView: View {
                 }
 
                 ToolbarItem(placement: .topBarTrailing) {
-                    Button(action: onOpenSettings) {
-                        Image(systemName: "gearshape.fill")
+                    HStack(spacing: 12) {
+                        Button {
+                            showQuickAdd = true
+                        } label: {
+                            Image(systemName: "plus.circle.fill")
+                                .font(.title3)
+                        }
+                        .accessibilityLabel("快速記一筆")
+
+                        Button(action: onOpenSettings) {
+                            Image(systemName: "gearshape.fill")
+                        }
+                        .accessibilityLabel("設定與資料備份")
                     }
-                    .accessibilityLabel("設定與資料備份")
+                }
+            }
+            .sheet(isPresented: $showQuickAdd) {
+                CashflowEntryEditorSheet(
+                    rocYear: store.selectedROCYear,
+                    defaultMonth: Calendar.current.component(.month, from: Date()),
+                    existing: nil
+                ) { entry, autoTax in
+                    store.addEntry(entry, autoAddBonusDeductions: autoTax)
                 }
             }
         }
     }
 
-    private var shortfallBanner: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Label("房貸扣款存摺餘額提醒", systemImage: "exclamationmark.triangle.fill")
-                .font(.subheadline.weight(.bold))
-                .foregroundStyle(Color(hex: "#B45309"))
-            ForEach(shortfallLoans, id: \.0.id) { loan, metrics in
-                Text("• \(loan.name)：本期應繳 \(Formatters.twd(metrics.currentMonthlyPayment))，存摺尚缺 \(Formatters.twd(abs(metrics.passbookNetAfterDue)))")
-                    .font(.caption)
-                    .foregroundStyle(.primary)
+    private var heroSummaryCard: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .top) {
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack(spacing: 6) {
+                        Text("民國 \(store.selectedROCYear) 年度收支淨結餘")
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundStyle(.white.opacity(0.88))
+                        if estimateCount > 0 {
+                            Text("含 \(estimateCount) 筆預估")
+                                .font(.caption2.weight(.bold))
+                                .padding(.horizontal, 7)
+                                .padding(.vertical, 2)
+                                .background(.white.opacity(0.22))
+                                .foregroundStyle(.white)
+                                .clipShape(Capsule())
+                        }
+                    }
+                    Text(Formatters.signedTWD(totalNet))
+                        .font(.system(size: 30, weight: .bold, design: .rounded))
+                        .monospacedDigit()
+                        .foregroundStyle(.white)
+                        .minimumScaleFactor(0.75)
+                        .lineLimit(1)
+                }
+                Spacer()
+                Button {
+                    showQuickAdd = true
+                } label: {
+                    Label("記一筆", systemImage: "plus")
+                        .font(.caption.weight(.bold))
+                        .foregroundStyle(Color(hex: "#312E81"))
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 7)
+                        .background(.white)
+                        .clipShape(Capsule())
+                }
+            }
+
+            Divider().overlay(.white.opacity(0.24))
+
+            HStack {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("期末累計現金（扣投入）")
+                        .font(.caption2)
+                        .foregroundStyle(.white.opacity(0.78))
+                    Text(Formatters.twd(endingCash))
+                        .font(.subheadline.weight(.bold))
+                        .monospacedDigit()
+                        .foregroundStyle(.white)
+                }
+                Spacer()
+                Button(action: onJumpToLedger) {
+                    HStack(spacing: 4) {
+                        Text("前往明細帳本")
+                        Image(systemName: "chevron.right")
+                    }
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.white.opacity(0.92))
+                }
             }
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(14)
-        .background(Color(hex: "#F59E0B").opacity(0.16))
-        .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+        .padding(18)
+        .background(
+            LinearGradient(
+                colors: [Color(hex: "#4338CA"), Color(hex: "#6366F1")],
+                startPoint: .topLeading,
+                endPoint: .bottomTrailing
+            )
+        )
+        .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+        .shadow(color: Color(hex: "#4338CA").opacity(0.25), radius: 12, x: 0, y: 6)
+    }
+
+    private var shortfallBanner: some View {
+        Button(action: onJumpToLoans) {
+            HStack(alignment: .top, spacing: 10) {
+                Image(systemName: "exclamationmark.triangle.fill")
+                    .foregroundStyle(Color(hex: "#D97706"))
+                    .padding(.top, 2)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("房貸扣款存摺餘額提醒")
+                        .font(.subheadline.weight(.bold))
+                        .foregroundStyle(Color(hex: "#B45309"))
+                    ForEach(shortfallLoans, id: \.0.id) { loan, metrics in
+                        Text("• \(loan.name)：本期應繳 \(Formatters.twd(metrics.currentMonthlyPayment))，存摺尚缺 \(Formatters.twd(abs(metrics.passbookNetAfterDue)))")
+                            .font(.caption)
+                            .foregroundStyle(.primary)
+                            .multilineTextAlignment(.leading)
+                    }
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.caption.weight(.bold))
+                    .foregroundStyle(.secondary)
+                    .padding(.top, 4)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(14)
+            .background(Color(hex: "#F59E0B").opacity(0.16))
+            .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+        }
+        .buttonStyle(.plain)
     }
 }

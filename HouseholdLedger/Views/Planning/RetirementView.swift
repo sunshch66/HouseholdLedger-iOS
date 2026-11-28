@@ -105,6 +105,7 @@ struct RetirementView: View {
                 }
             }
         }
+        .keyboardDoneToolbar()
         .onChange(of: store.retirementPlan) { _, _ in
             store.save()
         }

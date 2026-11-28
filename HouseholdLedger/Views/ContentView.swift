@@ -7,11 +7,15 @@ struct ContentView: View {
 
     var body: some View {
         TabView(selection: $selectedTab) {
-            OverviewView(onOpenSettings: { showBackupSheet = true })
-                .tabItem {
-                    Label("總覽", systemImage: "chart.pie.fill")
-                }
-                .tag(0)
+            OverviewView(
+                onOpenSettings: { showBackupSheet = true },
+                onJumpToLedger: { selectedTab = 1 },
+                onJumpToLoans: { selectedTab = 2 }
+            )
+            .tabItem {
+                Label("總覽", systemImage: "chart.pie.fill")
+            }
+            .tag(0)
 
             LedgerHubView(onOpenSettings: { showBackupSheet = true })
                 .tabItem {

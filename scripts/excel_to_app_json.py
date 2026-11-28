@@ -442,6 +442,35 @@ def parse_tax_116(rows_dict):
             {"id": str(uuid.uuid4()).upper(), "label": "營業店面", "usageType": "營業", "assessedValue": round(to_float(rows_dict.get(36, {}).get("E"))), "taxRatePercent": to_float(rows_dict.get(37, {}).get("E"), 3.0), "ownershipShare": 1.0},
             {"id": str(uuid.uuid4()).upper(), "label": "非自住住宅", "usageType": "非自住", "assessedValue": round(to_float(rows_dict.get(41, {}).get("D"))), "taxRatePercent": to_float(rows_dict.get(42, {}).get("D"), 1.2), "ownershipShare": 1.0},
         ],
+        "landParcels": [
+            {
+                "id": str(uuid.uuid4()).upper(),
+                "ownerLabel": "Brian",
+                "usageType": "一般土地",
+                "areaSquareMeters": round(to_float(rows_dict.get(48, {}).get("C")), 2),
+                "assessedLandValue": round(to_float(rows_dict.get(49, {}).get("C"))),
+                "taxRatePercent": to_float(rows_dict.get(50, {}).get("C"), 1.0),
+                "note": str(rows_dict.get(52, {}).get("C", "")).strip(),
+            },
+            {
+                "id": str(uuid.uuid4()).upper(),
+                "ownerLabel": "Brian",
+                "usageType": "自用住宅用地",
+                "areaSquareMeters": round(to_float(rows_dict.get(48, {}).get("D")), 2),
+                "assessedLandValue": round(to_float(rows_dict.get(49, {}).get("D"))),
+                "taxRatePercent": to_float(rows_dict.get(50, {}).get("D"), 0.2),
+                "note": str(rows_dict.get(52, {}).get("C", "")).strip(),
+            },
+            {
+                "id": str(uuid.uuid4()).upper(),
+                "ownerLabel": "Jany",
+                "usageType": "自用住宅用地",
+                "areaSquareMeters": round(to_float(rows_dict.get(55, {}).get("D")), 2),
+                "assessedLandValue": round(to_float(rows_dict.get(56, {}).get("D"))),
+                "taxRatePercent": to_float(rows_dict.get(57, {}).get("D"), 0.2),
+                "note": str(rows_dict.get(59, {}).get("C", "")).strip(),
+            },
+        ],
     }
 
 
@@ -505,6 +534,49 @@ def convert_workbook(xlsm_path):
     etfs = []
     if "ETF_Mandy" in sheets:
         etfs.extend(parse_etf_sheet(sheets["ETF_Mandy"], "ETF_Mandy"))
+    if "116" in sheets:
+        s116 = sheets["116"]
+        lots_981 = to_float(s116.get(7, {}).get("O"), 0)
+        div_981 = to_float(s116.get(8, {}).get("O"), 0.63)
+        price_981 = to_float(s116.get(9, {}).get("O"), 27.49)
+        if lots_981 > 0:
+            shares_981 = lots_981 * 1000
+            etfs.append({
+                "id": str(uuid.uuid4()).upper(),
+                "ticker": "00981A",
+                "name": "主動統一台股增長 (116主力)",
+                "ownerLabel": "家庭主力帳戶",
+                "shares": shares_981,
+                "averageCost": price_981,
+                "totalCost": round(shares_981 * price_981),
+                "currentPrice": price_981,
+                "breakEvenPrice": price_981,
+                "purchaseDate": "2026-01-01T00:00:00Z",
+                "dividends": [
+                    {"id": str(uuid.uuid4()).upper(), "date": "2027-01-13T00:00:00Z", "shares": shares_981, "dividendPerShare": div_981, "actualAmount": round(shares_981 * div_981), "isEstimate": True, "note": "116 Q1 預估季配"},
+                ],
+                "note": f"116 假設參數：持有 {int(lots_981)} 張、每股季配 {div_981}、加碼買價 {price_981}",
+            })
+        lots_830 = to_float(s116.get(10, {}).get("O"), 0)
+        div_830 = to_float(s116.get(11, {}).get("O"), 1.5)
+        if lots_830 > 0:
+            shares_830 = lots_830 * 1000
+            etfs.append({
+                "id": str(uuid.uuid4()).upper(),
+                "ticker": "00830",
+                "name": "國泰費城半導體",
+                "ownerLabel": "家庭主力帳戶",
+                "shares": shares_830,
+                "averageCost": 45.0,
+                "totalCost": round(shares_830 * 45.0),
+                "currentPrice": 45.0,
+                "breakEvenPrice": 45.0,
+                "purchaseDate": "2026-01-01T00:00:00Z",
+                "dividends": [
+                    {"id": str(uuid.uuid4()).upper(), "date": "2027-02-16T00:00:00Z", "shares": shares_830, "dividendPerShare": div_830, "actualAmount": round(shares_830 * div_830), "isEstimate": True, "note": "116 年度預估配息"},
+                ],
+                "note": f"116 假設參數：持有 {int(lots_830)} 張、每股配息 {div_830}（均價可於 App 內修改）",
+            })
 
     special_lists = []
     if "115過年紅包" in sheets:
@@ -514,7 +586,13 @@ def convert_workbook(xlsm_path):
     if "115過年支出" in sheets:
         special_lists.append(parse_special_list(sheets["115過年支出"], "115過年支出", "過年支出", 115, name_col="C", qty_col="D", price_col="E", note_col="G"))
     if "116補憑證" in sheets:
-        special_lists.append(parse_special_list(sheets["116補憑證"], "116補憑證一覽表", "補憑證清單", 116, name_col="C", qty_col="D", price_col="E", note_col="G"))
+        voucher_list = parse_special_list(sheets["116補憑證"], "116補憑證一覽表", "補憑證清單", 116, name_col="C", qty_col="D", price_col="E", note_col="G")
+        # Extract target shortfall from R9 (E9 = -16219, G9 = 目前缺額)
+        shortfall = to_float(sheets["116補憑證"].get(9, {}).get("E"), 0)
+        if shortfall < 0:
+            items_sum = sum(i["quantity"] * i["unitPrice"] for i in voucher_list["items"])
+            voucher_list["targetAmount"] = round(items_sum + abs(shortfall))
+        special_lists.append(voucher_list)
 
     tax_sheet = sheets.get("116繳稅預估") or sheets.get("115繳稅預估") or {}
     tax_estimate = parse_tax_116(tax_sheet)

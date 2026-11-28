@@ -241,11 +241,28 @@ enum FinancialCalculators {
         }
 
         let regularTax = max(0, (netIncome * rate - diff)).rounded()
+        // 股利合併計稅 vs 分開計稅自動比較（對齊 Excel 116繳稅預估 R66..R68）
+        let dividendCredit = min(input.dividendSeparateIncome * 0.085, 80_000)
+        let dividendMergedTax = (input.dividendSeparateIncome * rate - dividendCredit).rounded()
         let dividendSeparateTax = (input.dividendSeparateIncome * 0.28).rounded()
+        let recommendedDividendTax = min(dividendMergedTax, dividendSeparateTax)
+        let dividendDiff = abs(dividendSeparateTax - dividendMergedTax).rounded()
+        let dividendRecommendation: String
+        if input.dividendSeparateIncome <= 0 {
+            dividendRecommendation = "無應稅股利"
+        } else if dividendMergedTax <= dividendSeparateTax {
+            dividendRecommendation = "建議合併計稅，省 \(Int(dividendDiff)) 元"
+        } else {
+            dividendRecommendation = "建議分開計稅，省 \(Int(dividendDiff)) 元"
+        }
+
         let withheldBonusTax = (input.yearEndBonusIncome * input.withheldBonusTaxRate).rounded()
-        let finalPayable = (regularTax + dividendSeparateTax - withheldBonusTax).rounded()
+        let incomeTaxWithoutDividend = (regularTax - withheldBonusTax).rounded()
+        let finalPayable = (incomeTaxWithoutDividend + recommendedDividendTax).rounded()
 
         let totalHouseTax = input.properties.reduce(0) { $0 + $1.estimatedTax }.rounded()
+        let totalLandTax = input.landParcels.reduce(0) { $0 + $1.estimatedTax }.rounded()
+        let grandTotal = (max(0, finalPayable) + totalHouseTax + totalLandTax).rounded()
 
         return TaxEstimateResult(
             grossIncome: grossIncome,
@@ -259,10 +276,16 @@ enum FinancialCalculators {
             taxRate: rate,
             progressiveDifference: diff,
             regularTaxBeforeCredits: regularTax,
+            dividendMergedTax: dividendMergedTax,
             dividendSeparateTax: dividendSeparateTax,
+            recommendedDividendTax: recommendedDividendTax,
+            dividendRecommendation: dividendRecommendation,
             withheldBonusTax: withheldBonusTax,
+            incomeTaxPayableWithoutDividend: incomeTaxWithoutDividend,
             finalPayableTax: finalPayable,
-            totalHouseTax: totalHouseTax
+            totalHouseTax: totalHouseTax,
+            totalLandTax: totalLandTax,
+            grandTotalAnnualTaxes: grandTotal
         )
     }
 

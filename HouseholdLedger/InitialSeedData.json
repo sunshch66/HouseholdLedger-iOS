@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "exportedAt": "2026-11-28T15:17:27Z",
+  "exportedAt": "2026-11-28T15:38:08Z",
   "selectedROCYear": 115,
   "entries": [
     {
-      "id": "02F57D10-1FD6-4F40-BE16-F05774E99EC1",
+      "id": "EC715CF0-C1C0-44EE-8FF7-0078B3F85557",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-03T00:00:00Z",
@@ -16,7 +16,7 @@
       "isEstimate": false
     },
     {
-      "id": "A1EF8E51-10A8-4103-9A41-B242654ADE95",
+      "id": "65209C8E-597C-4C29-89F6-893DF5AD746E",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-05T00:00:00Z",
@@ -28,7 +28,7 @@
       "isEstimate": false
     },
     {
-      "id": "76EAD0A1-B3DF-4B5B-BB30-70E90E0C8374",
+      "id": "E836F6EA-1C3B-4B0D-B32C-E49D0106C16B",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-05T00:00:00Z",
@@ -40,7 +40,7 @@
       "isEstimate": false
     },
     {
-      "id": "C717116D-8BAA-4DE9-A0BB-C4A03D35E21D",
+      "id": "545BAE54-771A-460D-8F6C-779EDC6A006B",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-07T00:00:00Z",
@@ -52,7 +52,7 @@
       "isEstimate": false
     },
     {
-      "id": "038A8CC2-4DE8-4628-8539-B53935467409",
+      "id": "1211BB07-7659-4F89-A25A-5AC462E5BBF5",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-08T00:00:00Z",
@@ -64,7 +64,7 @@
       "isEstimate": false
     },
     {
-      "id": "18EB18E9-FC99-428A-8E58-7E24B912EF5E",
+      "id": "B8848C42-7C6A-4EAE-A84B-A4472516D419",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-08T00:00:00Z",
@@ -76,7 +76,7 @@
       "isEstimate": false
     },
     {
-      "id": "0A6A11CE-594A-48E9-8F19-406876D166BF",
+      "id": "F506024D-B58C-4232-A39A-AD97D18D5C01",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-08T00:00:00Z",
@@ -88,7 +88,7 @@
       "isEstimate": false
     },
     {
-      "id": "C6628554-B300-4B8E-B224-37F3A3D39AF0",
+      "id": "A3950A4C-8445-4E11-B6AE-965EE9FB9A76",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-09T00:00:00Z",
@@ -100,7 +100,7 @@
       "isEstimate": false
     },
     {
-      "id": "222479BE-CC98-4E27-9A00-1CC704B49C83",
+      "id": "D9E35FA4-2FDA-4C73-A467-9983CCFA3978",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-10T00:00:00Z",
@@ -112,7 +112,7 @@
       "isEstimate": false
     },
     {
-      "id": "7709827F-F34B-4B26-B213-5C92FB989A19",
+      "id": "3FF5437D-202D-4E10-BEA5-42C5E1A90951",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-12T00:00:00Z",
@@ -124,7 +124,7 @@
       "isEstimate": false
     },
     {
-      "id": "10445FB2-F6A1-4958-9D51-0584C85EE5E8",
+      "id": "B7016534-274E-4755-8C32-4E14D5BE6A24",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-13T00:00:00Z",
@@ -136,7 +136,7 @@
       "isEstimate": false
     },
     {
-      "id": "032193DB-65B2-4984-BCC0-BE83A58D6901",
+      "id": "F5FB1612-EC01-4E39-96EE-1C345E5057C3",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-15T00:00:00Z",
@@ -148,7 +148,7 @@
       "isEstimate": false
     },
     {
-      "id": "C6CBF1E4-CEA3-42EA-9596-42D764F7C3BE",
+      "id": "9EC21149-1F00-41D6-96F6-94629205E07C",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-15T00:00:00Z",
@@ -160,7 +160,7 @@
       "isEstimate": false
     },
     {
-      "id": "3C716051-A263-4556-A54D-AEB40D426ED2",
+      "id": "79FA018B-2169-4BFD-AFBC-7700CF69AEB0",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-16T00:00:00Z",
@@ -172,7 +172,7 @@
       "isEstimate": false
     },
     {
-      "id": "F47CA96B-B920-488D-8F03-4B921DDE0821",
+      "id": "7AA884C3-49C1-4C20-859C-9C7B9AEDCEFD",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-17T00:00:00Z",
@@ -184,7 +184,7 @@
       "isEstimate": false
     },
     {
-      "id": "781003C9-FA4E-48D4-B248-6AFD503B85F5",
+      "id": "4995EBD7-8575-4F25-8A1B-853AEA9586BB",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-17T00:00:00Z",
@@ -196,7 +196,7 @@
       "isEstimate": false
     },
     {
-      "id": "6C32E6DD-A9A3-40C4-98AF-FEE849BC4A1D",
+      "id": "358F9067-3579-4341-B2A9-9960CD0CEF8C",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-21T00:00:00Z",
@@ -208,7 +208,7 @@
       "isEstimate": false
     },
     {
-      "id": "0F950F3E-6B9D-4D06-B70A-2A44010CD87E",
+      "id": "524C8E4C-0D3F-4D92-B11A-C197C4247179",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-30T00:00:00Z",
@@ -220,7 +220,7 @@
       "isEstimate": false
     },
     {
-      "id": "5726C3CA-F0BB-4392-A172-BB58863F4DE3",
+      "id": "CB2064B1-B1D7-41D5-8F33-8420C5C0AC21",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-31T00:00:00Z",
@@ -232,7 +232,7 @@
       "isEstimate": false
     },
     {
-      "id": "7565E7D9-08CC-4557-83F5-B735114626A6",
+      "id": "57439BF8-E0D1-4569-AB34-2E6047ECE981",
       "rocYear": 115,
       "month": 1,
       "date": "2026-01-31T00:00:00Z",
@@ -244,7 +244,7 @@
       "isEstimate": false
     },
     {
-      "id": "EBAA6D70-9B5C-4368-8CDE-6EAE8C8B885D",
+      "id": "F439B14F-0998-4B54-AB9F-A2309B6C4585",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-04T00:00:00Z",
@@ -256,7 +256,7 @@
       "isEstimate": false
     },
     {
-      "id": "48A4089D-8A5A-4317-BEE4-10EF13D70884",
+      "id": "3D948D20-6C45-40D2-9A88-A83410307244",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-05T00:00:00Z",
@@ -268,7 +268,7 @@
       "isEstimate": false
     },
     {
-      "id": "416676CD-E5D8-482E-A246-C8002F9D8DD0",
+      "id": "072C5229-F1DA-446A-A048-C9EE5DBDB379",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-06T00:00:00Z",
@@ -280,7 +280,7 @@
       "isEstimate": false
     },
     {
-      "id": "1A06586A-34B1-4B88-91F9-645588A3512A",
+      "id": "6A415672-97A8-4FC4-86A5-BF055F707AD5",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-07T00:00:00Z",
@@ -292,7 +292,7 @@
       "isEstimate": false
     },
     {
-      "id": "2FC6DA3F-37D2-4BDF-929F-E3A206403E04",
+      "id": "A6093DDE-2146-45F4-A21C-4F9D0184073B",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-07T00:00:00Z",
@@ -304,7 +304,7 @@
       "isEstimate": false
     },
     {
-      "id": "267A6FDC-24EC-4742-B4E5-3B9A9A74812B",
+      "id": "76995A02-9845-45C3-9B68-A81ACACEFBBB",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-09T00:00:00Z",
@@ -316,7 +316,7 @@
       "isEstimate": false
     },
     {
-      "id": "64260080-44D6-4494-938A-805790B5B4A5",
+      "id": "32CBCFF9-7E9B-43B1-B898-51C125E63CA4",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-12T00:00:00Z",
@@ -328,7 +328,7 @@
       "isEstimate": false
     },
     {
-      "id": "BD39730C-B6F6-45BE-87BC-1E7407A7A76C",
+      "id": "A8977714-A5AB-4F38-9ED9-9AF370EF754A",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-13T00:00:00Z",
@@ -340,7 +340,7 @@
       "isEstimate": false
     },
     {
-      "id": "288E1519-A306-49FE-BB5A-7FA48844356B",
+      "id": "B362DF4B-752F-412F-A48B-CC68B50F7604",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-13T00:00:00Z",
@@ -352,7 +352,7 @@
       "isEstimate": false
     },
     {
-      "id": "3B91228D-0D06-4AC2-B921-A8CACA9ED6AB",
+      "id": "7F7955A8-8519-4B9B-B53E-6B5E40E30C3F",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-13T00:00:00Z",
@@ -364,7 +364,7 @@
       "isEstimate": false
     },
     {
-      "id": "F3C4644D-6E7B-4378-ABD2-72C26906C8BA",
+      "id": "97901665-F308-4958-8EA9-2AD5944A2DDA",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-13T00:00:00Z",
@@ -376,7 +376,7 @@
       "isEstimate": false
     },
     {
-      "id": "365E6C40-43DF-4241-BFF7-CEE49E9208D2",
+      "id": "3378E714-90EF-432E-8593-132CFC442FB8",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-13T00:00:00Z",
@@ -388,7 +388,7 @@
       "isEstimate": false
     },
     {
-      "id": "35954A5A-8FF8-45E6-9561-D3EF7EE65309",
+      "id": "AC27A528-09F9-4B5C-A7AC-86A60F1BE76F",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-13T00:00:00Z",
@@ -400,7 +400,7 @@
       "isEstimate": false
     },
     {
-      "id": "86A19D97-507F-4011-BE71-00EDBBAC1E4A",
+      "id": "1CE9454C-AC87-4646-A517-A9BE460A5EC3",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-13T00:00:00Z",
@@ -412,7 +412,7 @@
       "isEstimate": false
     },
     {
-      "id": "505B4958-E90A-4590-B7F1-CADB78B406F1",
+      "id": "E3825819-3ED3-4F48-94DD-0C8962F09876",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-15T00:00:00Z",
@@ -424,7 +424,7 @@
       "isEstimate": false
     },
     {
-      "id": "3453BE0F-F255-46DF-8C10-CC66BF4F33C5",
+      "id": "6D8C06DE-C35B-4DEB-9CD6-614A0D41290B",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-19T00:00:00Z",
@@ -436,7 +436,7 @@
       "isEstimate": false
     },
     {
-      "id": "8657E5E5-057F-4865-A0F3-2BE1E390BD4B",
+      "id": "39EF3D2F-9530-459B-9165-92113A05EFC6",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-19T00:00:00Z",
@@ -448,7 +448,7 @@
       "isEstimate": false
     },
     {
-      "id": "E30031CD-4831-4189-B827-0D22F2ED725F",
+      "id": "6E425A89-D2AB-4EBE-A940-A163339CC68F",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-23T00:00:00Z",
@@ -460,7 +460,7 @@
       "isEstimate": false
     },
     {
-      "id": "CB51B3EA-2D02-4A78-BCDF-60707194E83A",
+      "id": "6389DEA5-6417-4D72-BE05-153730A1D90E",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-23T00:00:00Z",
@@ -472,7 +472,7 @@
       "isEstimate": false
     },
     {
-      "id": "A2693C06-9E9E-4753-9291-D80AAAF5531C",
+      "id": "5CD3E9C4-1F93-41FC-A498-CAB78B96739B",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-23T00:00:00Z",
@@ -484,7 +484,7 @@
       "isEstimate": false
     },
     {
-      "id": "28F7076B-2095-4F6A-AA65-946FACDBAAC4",
+      "id": "82901E00-E180-4808-914A-C3102D833776",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-23T00:00:00Z",
@@ -496,7 +496,7 @@
       "isEstimate": false
     },
     {
-      "id": "8B7B1CC0-8CE4-473C-917F-BB8FDED433D4",
+      "id": "07AC12BC-9897-4941-B33D-A5D1C8C5C3BE",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-23T00:00:00Z",
@@ -508,7 +508,7 @@
       "isEstimate": false
     },
     {
-      "id": "23C5104F-5ABE-42FD-A68C-2302F4186A3A",
+      "id": "B5199521-47C2-403D-BB56-5478C901D1D6",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-23T00:00:00Z",
@@ -520,7 +520,7 @@
       "isEstimate": false
     },
     {
-      "id": "9FDBE9D9-4832-41D6-8FF1-9650DE7ED270",
+      "id": "CAC5F8E8-70CF-4652-84BA-6B9ED8C91F31",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-23T00:00:00Z",
@@ -532,7 +532,7 @@
       "isEstimate": false
     },
     {
-      "id": "D53A42FD-8600-4AEE-9311-4446900668A9",
+      "id": "EB3510A1-8AF5-4C4D-889A-0648797EB4EC",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-28T00:00:00Z",
@@ -544,7 +544,7 @@
       "isEstimate": false
     },
     {
-      "id": "C7AAC414-E8D7-469E-AF46-88DF74B0A162",
+      "id": "D0E132B8-1564-41AC-8B2D-C7823AE3F240",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-28T00:00:00Z",
@@ -556,7 +556,7 @@
       "isEstimate": false
     },
     {
-      "id": "1817EA15-4316-4F10-A13A-658ED099ED47",
+      "id": "D11C1902-6B41-46DE-97F8-4220CC6E79E7",
       "rocYear": 115,
       "month": 2,
       "date": "2026-02-28T00:00:00Z",
@@ -568,7 +568,7 @@
       "isEstimate": false
     },
     {
-      "id": "37F18850-C3FD-4E48-BACF-7EFDD8A94BFC",
+      "id": "E8EAFF68-05F8-48BC-A915-1D8635569B08",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-01T00:00:00Z",
@@ -580,7 +580,7 @@
       "isEstimate": false
     },
     {
-      "id": "7BCB519A-6E8C-43BC-B34D-EC5406534645",
+      "id": "00E00EFD-79FC-4611-BD44-5A4D08941AC8",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-05T00:00:00Z",
@@ -592,7 +592,7 @@
       "isEstimate": false
     },
     {
-      "id": "DB14E2CE-071C-4B41-B43B-6A642AAE4611",
+      "id": "6041B7D1-F212-4DE9-AEEE-B9B26CD045EC",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-05T00:00:00Z",
@@ -604,7 +604,7 @@
       "isEstimate": false
     },
     {
-      "id": "8DC0D2FC-0B5F-46A0-8454-F71E75328D7E",
+      "id": "99816890-4D42-43CE-825D-9728CFAE6E38",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-05T00:00:00Z",
@@ -616,7 +616,7 @@
       "isEstimate": false
     },
     {
-      "id": "802926F3-A87A-44F2-A5F5-1A693D96F90E",
+      "id": "F390297C-67A2-45F5-B669-38B9C5721211",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-11T00:00:00Z",
@@ -628,7 +628,7 @@
       "isEstimate": false
     },
     {
-      "id": "36529D2C-4131-4034-83B8-3C69A934C7B1",
+      "id": "15696ECE-C25A-48D6-AB94-532075FB7D1B",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-16T00:00:00Z",
@@ -640,7 +640,7 @@
       "isEstimate": false
     },
     {
-      "id": "FEA03E91-F7A8-481D-AD68-B1A0AE8BE087",
+      "id": "3E979B58-D08E-4836-8554-B5564204DE65",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-20T00:00:00Z",
@@ -652,7 +652,7 @@
       "isEstimate": false
     },
     {
-      "id": "C9AAD431-A9D2-4A35-88E0-67B937B4DB6F",
+      "id": "1E4BA1C9-6835-4773-B8FA-436354575C29",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-20T00:00:00Z",
@@ -664,7 +664,7 @@
       "isEstimate": false
     },
     {
-      "id": "104489DA-34BF-473B-B3DE-BF66B53E6856",
+      "id": "4287A995-B53C-44B9-B075-77B4B6CD05A1",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-25T00:00:00Z",
@@ -676,7 +676,7 @@
       "isEstimate": false
     },
     {
-      "id": "68533E4D-6169-4B7C-99DF-396CBB1617D6",
+      "id": "B784FA34-0171-45B8-90B8-C527AF5CA181",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-31T00:00:00Z",
@@ -688,7 +688,7 @@
       "isEstimate": false
     },
     {
-      "id": "22C6A9B1-865D-4C0E-AEA2-D0408072FCAE",
+      "id": "CBCBE9DA-BD7F-41DC-BBA8-AB98530051AE",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-31T00:00:00Z",
@@ -700,7 +700,7 @@
       "isEstimate": false
     },
     {
-      "id": "43CCFC8F-AC24-443A-ACE5-D979F0D51473",
+      "id": "C43D5592-C3DD-477A-9454-548C3ACFFBA8",
       "rocYear": 115,
       "month": 3,
       "date": "2026-03-31T00:00:00Z",
@@ -712,7 +712,7 @@
       "isEstimate": false
     },
     {
-      "id": "9D6CFFB8-9FA6-491A-BC67-8268E60186F9",
+      "id": "107A8887-BF3A-4487-9EC8-400E94E80EEC",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-05T00:00:00Z",
@@ -724,7 +724,7 @@
       "isEstimate": false
     },
     {
-      "id": "370FA1F2-B93D-4C40-B385-A50C2E190465",
+      "id": "47D0860E-010C-4865-AF62-06F2E754938E",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-09T00:00:00Z",
@@ -736,7 +736,7 @@
       "isEstimate": false
     },
     {
-      "id": "3646389E-FCC5-4819-80FE-DB2B1E7460A8",
+      "id": "8C531505-A8AD-4910-81D7-2E094B0C3654",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-09T00:00:00Z",
@@ -748,7 +748,7 @@
       "isEstimate": false
     },
     {
-      "id": "1D9A06BD-B5B9-4051-A9E8-F93227EF3856",
+      "id": "AEA2D232-B94F-4A14-9CFE-D5C93C44EE65",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-10T00:00:00Z",
@@ -760,7 +760,7 @@
       "isEstimate": false
     },
     {
-      "id": "AD0DF48D-ED7F-409B-B9FF-64BA03B56D47",
+      "id": "343D75BD-DD44-45E7-BF03-7D0D68BB35D6",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-13T00:00:00Z",
@@ -772,7 +772,7 @@
       "isEstimate": false
     },
     {
-      "id": "AFFD41F5-2991-4C98-A8E8-BD76470F6329",
+      "id": "0251E649-93C3-484C-9576-09CCC9A1C1BF",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-13T00:00:00Z",
@@ -784,7 +784,7 @@
       "isEstimate": false
     },
     {
-      "id": "6C830B54-A677-4965-97BB-018550F621D9",
+      "id": "E7867A2B-97B6-4E6E-AA5D-473C89D5F897",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-14T00:00:00Z",
@@ -796,7 +796,7 @@
       "isEstimate": false
     },
     {
-      "id": "EC862BD1-7228-4F22-A340-7157939439F0",
+      "id": "02D9684C-8E3A-4ABC-9630-B8697447506C",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-15T00:00:00Z",
@@ -808,7 +808,7 @@
       "isEstimate": false
     },
     {
-      "id": "6A3DDC41-8589-4CAA-8831-6C8C0751D61D",
+      "id": "F165850D-965A-4D63-A92D-3D2AA5752CF4",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-24T00:00:00Z",
@@ -820,7 +820,7 @@
       "isEstimate": false
     },
     {
-      "id": "0825236E-B356-453C-B39E-A42097FDFF9E",
+      "id": "682C6CCD-0D03-415F-BD29-C13993852F4D",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-25T00:00:00Z",
@@ -832,7 +832,7 @@
       "isEstimate": false
     },
     {
-      "id": "43019771-456C-40BA-A5D2-2DBE717C6B22",
+      "id": "2FD5F642-3702-4C30-B00E-A741F6D3E481",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-25T00:00:00Z",
@@ -844,7 +844,7 @@
       "isEstimate": false
     },
     {
-      "id": "2ACFAF78-CCB3-4AD9-A202-D03FA8C3EDA2",
+      "id": "CB3946B3-5D88-43BE-85C3-C575D8DDC2C2",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-30T00:00:00Z",
@@ -856,7 +856,7 @@
       "isEstimate": false
     },
     {
-      "id": "1FF67ABA-F68D-4928-B337-9287B499A87D",
+      "id": "2DD0B47B-66A2-49F2-8199-705892AF2862",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-01T00:00:00Z",
@@ -868,7 +868,7 @@
       "isEstimate": false
     },
     {
-      "id": "3E05ECCE-8677-4620-B361-BA633C967512",
+      "id": "498CF2F3-5FAB-414D-97FE-311732ECDFB3",
       "rocYear": 115,
       "month": 4,
       "date": "2026-04-01T00:00:00Z",
@@ -880,7 +880,7 @@
       "isEstimate": false
     },
     {
-      "id": "B635E5FD-C72D-4372-9F4A-DF65C0343C9A",
+      "id": "A9896A39-1E66-4ED4-9940-1FF5329893AC",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-05T00:00:00Z",
@@ -892,7 +892,7 @@
       "isEstimate": false
     },
     {
-      "id": "68BC5BF3-7098-4464-BDC9-99F461AA3B93",
+      "id": "985635D7-4917-4ACB-BBAD-15C4487ABE5F",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-10T00:00:00Z",
@@ -904,7 +904,7 @@
       "isEstimate": false
     },
     {
-      "id": "6AD33627-3B88-44F0-90DF-F2832621A068",
+      "id": "B338D074-FD45-4328-8D77-C2B398A78AC4",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-14T00:00:00Z",
@@ -916,7 +916,7 @@
       "isEstimate": false
     },
     {
-      "id": "74A1F3C8-76A1-471A-972B-0C77F0367759",
+      "id": "39ABC746-476B-4539-8A8B-6CB73534D587",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-15T00:00:00Z",
@@ -928,7 +928,7 @@
       "isEstimate": false
     },
     {
-      "id": "E77970A0-8D4B-4042-A3E1-A1329D4F8FB1",
+      "id": "0A9E6D6F-0D42-45E0-960E-DAC8D59635B3",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-15T00:00:00Z",
@@ -940,7 +940,7 @@
       "isEstimate": false
     },
     {
-      "id": "CFFEAE2B-5E0E-492D-95FF-0C44E46408BE",
+      "id": "BBFB09C5-2C79-4B2F-B294-BFC6C4327CAE",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-15T00:00:00Z",
@@ -952,7 +952,7 @@
       "isEstimate": false
     },
     {
-      "id": "1E927274-E652-47E2-A5E8-88A5281E3499",
+      "id": "12A49488-9BC2-46FD-B26E-9F245D96DB54",
       "rocYear": 115,
       "month": 5,
       "date": "2026-04-05T00:00:00Z",
@@ -964,7 +964,7 @@
       "isEstimate": false
     },
     {
-      "id": "016FE998-5437-4F4E-9408-180D7AF4D9DC",
+      "id": "20B89299-E270-45BE-A37F-2BEA1B1D6188",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-26T00:00:00Z",
@@ -976,7 +976,7 @@
       "isEstimate": false
     },
     {
-      "id": "96176752-8918-424B-852F-3377F57D9557",
+      "id": "8A4837AB-946B-4401-A915-3E56BBC21274",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-26T00:00:00Z",
@@ -988,7 +988,7 @@
       "isEstimate": false
     },
     {
-      "id": "B97645F2-7FCC-414B-8DD3-D282A2E97975",
+      "id": "70B854ED-7A73-4070-805C-AB7A77F62BE7",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-26T00:00:00Z",
@@ -1000,7 +1000,7 @@
       "isEstimate": false
     },
     {
-      "id": "B604FD51-65B1-453C-BF72-10E79F2050D7",
+      "id": "A49C7AD8-87CA-4350-A84C-8CF8D3A6E426",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-26T00:00:00Z",
@@ -1012,7 +1012,7 @@
       "isEstimate": false
     },
     {
-      "id": "CE533C0C-1657-429D-8D49-46A82678E575",
+      "id": "CE4D9791-C94F-4889-A7D1-AC877B3B7E18",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-31T00:00:00Z",
@@ -1024,7 +1024,7 @@
       "isEstimate": false
     },
     {
-      "id": "5450973A-D07E-4A3E-985A-157C023AE46C",
+      "id": "B8F3A85E-32F0-40B1-941C-D46FD3E4E108",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-31T00:00:00Z",
@@ -1036,7 +1036,7 @@
       "isEstimate": false
     },
     {
-      "id": "42DCB0E4-311F-456E-9CF0-68D02465BCD9",
+      "id": "7DEEC744-721C-4345-9654-D2CD98EF7A91",
       "rocYear": 115,
       "month": 5,
       "date": "2026-05-31T00:00:00Z",
@@ -1048,7 +1048,7 @@
       "isEstimate": false
     },
     {
-      "id": "5C0C0DC5-E136-4429-8C02-4C1DDFE6ED96",
+      "id": "E918B5D7-EC6D-453C-AA71-268FC425BEA7",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-01T00:00:00Z",
@@ -1060,7 +1060,7 @@
       "isEstimate": false
     },
     {
-      "id": "B6265095-A5C0-4E23-8C36-DFA64CA23261",
+      "id": "22B4D465-696D-474E-990C-66455F18F36B",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-06T00:00:00Z",
@@ -1072,7 +1072,7 @@
       "isEstimate": false
     },
     {
-      "id": "583E5D6A-5334-42ED-8F58-1431E038A403",
+      "id": "57510925-8FA1-40BD-A69D-E7406E4A8592",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-05T00:00:00Z",
@@ -1084,7 +1084,7 @@
       "isEstimate": false
     },
     {
-      "id": "1026178B-1005-47A2-B895-8AC8524B1692",
+      "id": "910E7C43-9EA0-4835-920F-4A186C0D2082",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-10T00:00:00Z",
@@ -1096,7 +1096,7 @@
       "isEstimate": false
     },
     {
-      "id": "9789DF86-F48F-4068-B223-87C788665CA0",
+      "id": "B1E43D3B-DEE8-4E4A-AF1E-56C2F56B80CA",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-13T00:00:00Z",
@@ -1108,7 +1108,7 @@
       "isEstimate": false
     },
     {
-      "id": "F2FA84F3-2A4E-443D-8243-2EE458DB9055",
+      "id": "6373CC68-7676-4CC2-99FE-EB24964D99EC",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-13T00:00:00Z",
@@ -1120,7 +1120,7 @@
       "isEstimate": false
     },
     {
-      "id": "F8FCA767-5790-401F-A00A-63E4D0F5A9F8",
+      "id": "1F0A1786-4EC1-437A-8ABD-511D229BCCB6",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-13T00:00:00Z",
@@ -1132,7 +1132,7 @@
       "isEstimate": false
     },
     {
-      "id": "279848A5-1446-47AB-A7F1-3C10FCB65DB3",
+      "id": "366D88F2-7993-405A-AD75-A029896A5FFD",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-16T00:00:00Z",
@@ -1144,7 +1144,7 @@
       "isEstimate": false
     },
     {
-      "id": "B6097D47-C04E-437A-A762-7256D3B8128F",
+      "id": "2F3DBC85-5CC2-414E-B559-B1F125731298",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-16T00:00:00Z",
@@ -1156,7 +1156,7 @@
       "isEstimate": false
     },
     {
-      "id": "8B37E7F0-E40D-49EB-8093-EBED8AA50C61",
+      "id": "9F428CAC-D767-4772-A80C-BB3E339CA318",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-20T00:00:00Z",
@@ -1168,7 +1168,7 @@
       "isEstimate": false
     },
     {
-      "id": "14661410-D002-4A7F-BCD4-0CAC962FE88B",
+      "id": "1494181B-B106-4C5C-99E9-557D3D4D8E10",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-22T00:00:00Z",
@@ -1180,7 +1180,7 @@
       "isEstimate": false
     },
     {
-      "id": "118167F7-2B8A-4DFD-AB35-A0CDF49EA7B1",
+      "id": "976C787D-5018-46B6-8661-A1F730449F00",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-24T00:00:00Z",
@@ -1192,7 +1192,7 @@
       "isEstimate": false
     },
     {
-      "id": "7319D2D0-A8FC-49F8-8EFA-1F1661E4DB78",
+      "id": "B10420A0-5199-49D2-A9CE-279F2A80D991",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-24T00:00:00Z",
@@ -1204,7 +1204,7 @@
       "isEstimate": false
     },
     {
-      "id": "A9745806-5896-4E81-9C31-70482BFE5EE8",
+      "id": "D6D934A7-D2DB-423F-AF92-7017B0FE676E",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-30T00:00:00Z",
@@ -1216,7 +1216,7 @@
       "isEstimate": false
     },
     {
-      "id": "419DFD51-84C0-4EE0-A452-3C023EA7FEE3",
+      "id": "EE90A1E8-E7A1-49E7-919A-A07EE75DD432",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-01T00:00:00Z",
@@ -1228,7 +1228,7 @@
       "isEstimate": false
     },
     {
-      "id": "31EDF261-C79E-4E41-B4F6-3684D1FEF666",
+      "id": "CE9490C3-255A-48DD-B919-1A3AAB7FA794",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-01T00:00:00Z",
@@ -1240,7 +1240,7 @@
       "isEstimate": false
     },
     {
-      "id": "671B73EC-D0F3-4A55-B729-785D1875461E",
+      "id": "52DC226E-2751-4A9E-8856-651B45447519",
       "rocYear": 115,
       "month": 6,
       "date": "2026-06-01T00:00:00Z",
@@ -1252,7 +1252,7 @@
       "isEstimate": false
     },
     {
-      "id": "ED797A40-5556-4995-8E32-E34825D765E3",
+      "id": "548DAFBF-CC00-4219-BA06-CB5793885C98",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-05T00:00:00Z",
@@ -1264,7 +1264,7 @@
       "isEstimate": false
     },
     {
-      "id": "98B6E4E1-7037-4D36-A16D-22606AD35919",
+      "id": "0A9EE153-F975-4483-B66A-2FCCC312A722",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-09T00:00:00Z",
@@ -1276,7 +1276,7 @@
       "isEstimate": false
     },
     {
-      "id": "8CFD92BA-8AFA-4569-A316-85472B9790AD",
+      "id": "E918089F-A10D-4481-982B-0E00390179BD",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-09T00:00:00Z",
@@ -1288,7 +1288,7 @@
       "isEstimate": false
     },
     {
-      "id": "59B4BD46-A4E8-4B44-BAD5-B13154F02D81",
+      "id": "810238F9-7317-4040-B449-C55E22B4DACE",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-10T00:00:00Z",
@@ -1300,7 +1300,7 @@
       "isEstimate": false
     },
     {
-      "id": "0D0583B4-F1AE-48BD-99C7-5409B6D52B8D",
+      "id": "94F5E9E6-2018-4183-9BA1-CF7195C54E08",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-13T00:00:00Z",
@@ -1312,7 +1312,7 @@
       "isEstimate": false
     },
     {
-      "id": "EECA8DB2-565F-4638-8AB2-759F841DBE9E",
+      "id": "047F9F4E-FEB0-4037-80CC-A458E7A28024",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-20T00:00:00Z",
@@ -1324,7 +1324,7 @@
       "isEstimate": false
     },
     {
-      "id": "08D201D2-6323-48ED-B12E-D0FCDE21049C",
+      "id": "1811E1ED-E3AF-4C5A-B214-D4C7B8C9892F",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-22T00:00:00Z",
@@ -1336,7 +1336,7 @@
       "isEstimate": false
     },
     {
-      "id": "3DBB0C33-86D1-49E1-AD0C-6D7F1BD71CD7",
+      "id": "B970B629-983F-44B7-A6AD-BF209FC00B21",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-31T00:00:00Z",
@@ -1348,7 +1348,7 @@
       "isEstimate": false
     },
     {
-      "id": "987FC25D-B54F-4588-BAC5-1F68550A817F",
+      "id": "FBFD8B4E-01AC-48BC-A965-1F67838D17F1",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-15T00:00:00Z",
@@ -1360,7 +1360,7 @@
       "isEstimate": false
     },
     {
-      "id": "7A8AB67E-C6D1-4542-9610-BCD038EC0B2C",
+      "id": "F86F1E4A-555F-4B10-8F42-25D8E0118042",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-30T00:00:00Z",
@@ -1372,7 +1372,7 @@
       "isEstimate": false
     },
     {
-      "id": "1E1F56E4-7CD4-4AC8-A770-9D4D24FDB672",
+      "id": "FAAA1264-6A63-4839-BAFA-A1CE2B7D8C97",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-01T00:00:00Z",
@@ -1384,7 +1384,7 @@
       "isEstimate": false
     },
     {
-      "id": "C8F0AB81-8CB1-47BA-B84A-E57A6BEC8C94",
+      "id": "E8182C83-068D-487B-A941-7B268A29FDF7",
       "rocYear": 115,
       "month": 7,
       "date": "2026-07-30T00:00:00Z",
@@ -1396,7 +1396,7 @@
       "isEstimate": false
     },
     {
-      "id": "C1BB003D-5EF1-4AFD-8964-1D50C64A2488",
+      "id": "DBFFAF49-E9F3-4334-9630-92B4ACAC6C1E",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-05T00:00:00Z",
@@ -1408,7 +1408,7 @@
       "isEstimate": false
     },
     {
-      "id": "5AD18A4E-5F52-4422-8C28-FF6104DDF962",
+      "id": "BA726506-2B4B-4E90-8D8A-4113970D88DD",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-06T00:00:00Z",
@@ -1420,7 +1420,7 @@
       "isEstimate": false
     },
     {
-      "id": "50E3C39B-08D9-4083-8807-E0333E8DE47A",
+      "id": "C5311D7F-3489-4E71-A6A3-92EDAFD954BC",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-10T00:00:00Z",
@@ -1432,7 +1432,7 @@
       "isEstimate": false
     },
     {
-      "id": "DB57EDA1-21F5-4AB7-AC98-742E258A8E27",
+      "id": "91A83EA0-C136-4961-8D59-338E9944E178",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-10T00:00:00Z",
@@ -1444,7 +1444,7 @@
       "isEstimate": false
     },
     {
-      "id": "B89187F3-B4EA-463A-B78D-2E25CAC98A59",
+      "id": "19396325-49B1-4C12-A4AD-76B36AABEE92",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-16T00:00:00Z",
@@ -1456,7 +1456,7 @@
       "isEstimate": false
     },
     {
-      "id": "D2D0723F-AA1F-411C-BEC0-B781C8B72212",
+      "id": "45FCDA0E-45DC-4263-9937-2680774F42A0",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-25T00:00:00Z",
@@ -1468,7 +1468,7 @@
       "isEstimate": false
     },
     {
-      "id": "B9D953CA-2133-4B65-902F-71B278DA5F02",
+      "id": "257D9403-61A6-48AD-9E49-3B9E30D235EF",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-26T00:00:00Z",
@@ -1480,7 +1480,7 @@
       "isEstimate": false
     },
     {
-      "id": "42529DD5-E84F-4DC3-8E69-39C6DB4D42EE",
+      "id": "7F7D43FF-7D6B-4AE7-A135-4A34960B4975",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-31T00:00:00Z",
@@ -1492,7 +1492,7 @@
       "isEstimate": false
     },
     {
-      "id": "0F330D4F-C965-4E3A-AE1D-CFC274A2F768",
+      "id": "4FEE1042-B225-48DE-B94E-38FE00EC4825",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-31T00:00:00Z",
@@ -1504,7 +1504,7 @@
       "isEstimate": false
     },
     {
-      "id": "2F3EF0F5-3CCD-4FBC-A4AE-69EB797F312A",
+      "id": "ED2CD6A7-041F-4DBA-BCE9-D086365DFAD1",
       "rocYear": 115,
       "month": 8,
       "date": "2026-08-31T00:00:00Z",
@@ -1516,7 +1516,7 @@
       "isEstimate": false
     },
     {
-      "id": "894FDEFB-89BF-40E4-A074-A9FB7B6E2D72",
+      "id": "C8C3C253-EAA2-433A-A306-B22C15286F7E",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-01T00:00:00Z",
@@ -1528,7 +1528,7 @@
       "isEstimate": false
     },
     {
-      "id": "3EFA04C8-77D2-4E62-A1DE-D38F97E378B7",
+      "id": "5124DA53-9E10-403A-816F-04BEDCC28068",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-02T00:00:00Z",
@@ -1540,7 +1540,7 @@
       "isEstimate": false
     },
     {
-      "id": "5167E64D-D240-4E3C-9D3F-32FC10E3E50E",
+      "id": "D91DC315-6F2B-497C-812E-B0A54C20C396",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-02T00:00:00Z",
@@ -1552,7 +1552,7 @@
       "isEstimate": false
     },
     {
-      "id": "B87853FA-3329-48B0-961C-6AD98BCC8589",
+      "id": "034319C9-AC5B-49E5-9576-9CA6582B9190",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-02T00:00:00Z",
@@ -1564,7 +1564,7 @@
       "isEstimate": false
     },
     {
-      "id": "1393381C-2589-4579-A862-C266661A5D6F",
+      "id": "FD243604-07BF-4960-A5F6-BEBB20C143F6",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-05T00:00:00Z",
@@ -1576,7 +1576,7 @@
       "isEstimate": false
     },
     {
-      "id": "C303AE73-14C6-4C1E-BB4A-D2B05A69F33B",
+      "id": "FBA0A7B2-1F14-4589-ADFD-9D3044AB7B47",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-10T00:00:00Z",
@@ -1588,7 +1588,7 @@
       "isEstimate": false
     },
     {
-      "id": "62FA414C-5EE3-45C9-A994-92722F697A8D",
+      "id": "9F482DB2-0B13-443B-952C-86214512C7E9",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-12T00:00:00Z",
@@ -1600,7 +1600,7 @@
       "isEstimate": false
     },
     {
-      "id": "E440BB8D-E42C-4B08-8AC9-1D9BE2FCE45F",
+      "id": "B8BCC2BF-E8D7-44DB-B9FB-6361A68E5464",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-16T00:00:00Z",
@@ -1612,7 +1612,7 @@
       "isEstimate": false
     },
     {
-      "id": "A818DC81-0170-445E-8C9F-B7E25705FB18",
+      "id": "2FF55925-0DFF-45FC-9DA9-53581B8E6AC2",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-01T00:00:00Z",
@@ -1624,7 +1624,7 @@
       "isEstimate": false
     },
     {
-      "id": "DCB4A229-9FB2-476F-8123-B246AE0CCF46",
+      "id": "C7D65821-A93F-48A9-A67F-D69040ED62DD",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-20T00:00:00Z",
@@ -1636,7 +1636,7 @@
       "isEstimate": false
     },
     {
-      "id": "EBCC8348-FD84-478A-862F-1F86800A787F",
+      "id": "C21C7F66-2DE8-44D6-AA89-C5A8B47C0329",
       "rocYear": 115,
       "month": 9,
       "date": "2026-09-20T00:00:00Z",
@@ -1648,7 +1648,7 @@
       "isEstimate": false
     },
     {
-      "id": "609B3BD8-5CB1-4FD2-9098-C72820A0F57E",
+      "id": "BDC24E1B-9BC5-4006-926A-925C0228E917",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-05T00:00:00Z",
@@ -1660,7 +1660,7 @@
       "isEstimate": false
     },
     {
-      "id": "C897D611-3F02-42FD-808D-8D3618DF9024",
+      "id": "2B880DC8-D48A-4B0F-8DD3-C0CCC6BB826E",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-15T00:00:00Z",
@@ -1672,7 +1672,7 @@
       "isEstimate": false
     },
     {
-      "id": "365D4B0B-C024-4A3F-87AC-FA2BC7E1A406",
+      "id": "5D4C4B9A-53C5-4BEA-8C2C-78065C03C250",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-15T00:00:00Z",
@@ -1684,7 +1684,7 @@
       "isEstimate": false
     },
     {
-      "id": "48EADD38-9055-48B7-B26F-7E0878D8D9AF",
+      "id": "97B12BA5-7EF7-4A83-87B7-75B0098D7CB2",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-10T00:00:00Z",
@@ -1696,7 +1696,7 @@
       "isEstimate": false
     },
     {
-      "id": "D738F80B-7C8C-4E19-83CB-D883B4D59EEB",
+      "id": "74DBBB54-5F28-4478-BEA9-B0FBAA062DFC",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-13T00:00:00Z",
@@ -1708,7 +1708,7 @@
       "isEstimate": false
     },
     {
-      "id": "BDF28A25-2AA2-47F6-9E80-A4A721EA383F",
+      "id": "98EB5BB4-85E4-442C-9FC2-DA87D9C4FBD9",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-16T00:00:00Z",
@@ -1720,7 +1720,7 @@
       "isEstimate": false
     },
     {
-      "id": "33D970EE-C2BD-4274-8501-28FCD233A026",
+      "id": "9865385F-9D00-46BE-8F3A-9DC1C18D4E02",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-17T00:00:00Z",
@@ -1732,7 +1732,7 @@
       "isEstimate": false
     },
     {
-      "id": "31FD5823-374B-4E6E-AB8B-712EA7FB1390",
+      "id": "B34849E3-589D-4EFB-8B8F-38268D76598A",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-31T00:00:00Z",
@@ -1744,7 +1744,7 @@
       "isEstimate": false
     },
     {
-      "id": "DA64CA58-68B7-4713-9D37-D3BF0FB72A23",
+      "id": "76CB5313-31FD-4E03-BA4B-7735DA09681A",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-31T00:00:00Z",
@@ -1756,7 +1756,7 @@
       "isEstimate": false
     },
     {
-      "id": "A3EDB294-511A-4BD1-8BA2-3F1AFEF913C4",
+      "id": "EB68CBA9-72E6-4859-8F29-0DBA792E2A3A",
       "rocYear": 115,
       "month": 10,
       "date": "2026-10-31T00:00:00Z",
@@ -1768,7 +1768,7 @@
       "isEstimate": false
     },
     {
-      "id": "7E53B012-39E0-4CD3-B36C-71C8110DB0E0",
+      "id": "68EDD4AB-0A1B-422C-90C1-072F4ABBCE3F",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-02T00:00:00Z",
@@ -1780,7 +1780,7 @@
       "isEstimate": false
     },
     {
-      "id": "A5BB5A35-528A-4BFC-A337-D045CE6F332C",
+      "id": "30D55915-1B20-498A-A210-AFC90BADDA34",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-05T00:00:00Z",
@@ -1792,7 +1792,7 @@
       "isEstimate": false
     },
     {
-      "id": "F7B5D65F-400D-4D42-A195-B238DD7BC561",
+      "id": "7E488E55-2157-4214-9BE5-D5B3CC0DF669",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-10T00:00:00Z",
@@ -1804,7 +1804,7 @@
       "isEstimate": false
     },
     {
-      "id": "0CA3B826-BC94-477D-BB1A-F53FED88EAB7",
+      "id": "716ED7D0-2412-4B80-8732-9373BCFD05A6",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-15T00:00:00Z",
@@ -1816,7 +1816,7 @@
       "isEstimate": false
     },
     {
-      "id": "C527D039-C497-4291-9B3C-88E07E0DBC09",
+      "id": "5A4C6095-9293-4C80-B57F-B56201222526",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-15T00:00:00Z",
@@ -1828,7 +1828,7 @@
       "isEstimate": false
     },
     {
-      "id": "924CCDCE-7816-40F1-8E68-A15B53641E69",
+      "id": "0DFDB488-2821-4471-96CB-39E17E10C7D0",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-15T00:00:00Z",
@@ -1840,7 +1840,7 @@
       "isEstimate": false
     },
     {
-      "id": "E2D47CDC-8D53-4634-864A-C1C11E733D7E",
+      "id": "ED6C144C-1190-49E8-82EC-189EA7272E62",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-15T00:00:00Z",
@@ -1852,7 +1852,7 @@
       "isEstimate": false
     },
     {
-      "id": "7B3542A8-7293-45F3-AE3A-A60B8A8407F5",
+      "id": "7ACC4194-00EC-40F3-A910-ED690202D299",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-30T00:00:00Z",
@@ -1864,7 +1864,7 @@
       "isEstimate": false
     },
     {
-      "id": "7B8CE3A0-076D-46DF-9FBD-84A44D517B58",
+      "id": "F2FCCDCC-E195-446D-8EC2-E64B5212308E",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-17T00:00:00Z",
@@ -1876,7 +1876,7 @@
       "isEstimate": false
     },
     {
-      "id": "8839BBF1-FF41-48E2-9800-7605C781D0E3",
+      "id": "B60E0B85-00EF-43FA-886E-F28D57DBBF26",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-01T00:00:00Z",
@@ -1888,7 +1888,7 @@
       "isEstimate": false
     },
     {
-      "id": "3FEC812F-6D45-43B7-B122-4CF9EB16B687",
+      "id": "D8D84E74-6825-41A7-883F-A1EABBE61131",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-17T00:00:00Z",
@@ -1900,7 +1900,7 @@
       "isEstimate": false
     },
     {
-      "id": "D4F19C4C-7103-478E-965B-583711B75A28",
+      "id": "909592A9-76A9-483C-9A91-B98C346DD195",
       "rocYear": 115,
       "month": 11,
       "date": "2026-11-30T00:00:00Z",
@@ -1912,7 +1912,7 @@
       "isEstimate": false
     },
     {
-      "id": "80F7B2E7-82C7-40B9-8A6C-C51EF1063135",
+      "id": "480F1E98-0495-4F20-BF68-3695D2CC7BC8",
       "rocYear": 115,
       "month": 12,
       "date": "2026-12-05T00:00:00Z",
@@ -1924,7 +1924,7 @@
       "isEstimate": false
     },
     {
-      "id": "96C50D7A-CB73-4B78-B905-36FE432B163A",
+      "id": "DB3D2098-DDD4-44A9-93E5-3FA648D148D2",
       "rocYear": 115,
       "month": 12,
       "date": "2026-12-10T00:00:00Z",
@@ -1936,7 +1936,7 @@
       "isEstimate": false
     },
     {
-      "id": "0A97353C-507A-46D8-BBFB-37D6E55780F9",
+      "id": "C67C57D1-26D1-4D4E-9E70-9267156AD1A4",
       "rocYear": 115,
       "month": 12,
       "date": "2026-12-15T00:00:00Z",
@@ -1948,7 +1948,7 @@
       "isEstimate": false
     },
     {
-      "id": "5F00392D-26FB-44FA-8FB5-7D5F0EADC440",
+      "id": "384BA70F-4EEE-46DC-A548-E7516AD2755E",
       "rocYear": 115,
       "month": 12,
       "date": "2026-12-16T00:00:00Z",
@@ -1960,7 +1960,7 @@
       "isEstimate": false
     },
     {
-      "id": "6FF9E393-DF0E-4AD8-AA4B-B356B93B6218",
+      "id": "03E6F74D-1C69-4BE4-AE34-EABB617E7A79",
       "rocYear": 115,
       "month": 12,
       "date": "2026-12-17T00:00:00Z",
@@ -1972,7 +1972,7 @@
       "isEstimate": false
     },
     {
-      "id": "61929233-5412-48D4-B319-C0B31885F0EE",
+      "id": "3CAF0D5B-D018-4492-A235-CC9CB17FD215",
       "rocYear": 115,
       "month": 12,
       "date": "2026-12-01T00:00:00Z",
@@ -1984,7 +1984,7 @@
       "isEstimate": false
     },
     {
-      "id": "90A1DAD1-35B8-4FC7-8296-C76743CB3EA5",
+      "id": "85655473-DF43-431C-A48D-3F178D11542F",
       "rocYear": 115,
       "month": 12,
       "date": "2026-12-17T00:00:00Z",
@@ -1996,7 +1996,7 @@
       "isEstimate": false
     },
     {
-      "id": "3D8AB4D7-6A3F-4E3B-AC70-C63C42485871",
+      "id": "18D39032-B623-4E13-8A07-EC86061DD01F",
       "rocYear": 116,
       "month": 1,
       "date": "2027-01-03T00:00:00Z",
@@ -2008,7 +2008,7 @@
       "isEstimate": true
     },
     {
-      "id": "08F3717A-3619-4D5B-8493-E2649EDBC9D4",
+      "id": "DB7E0456-F02F-411A-911E-859107E6FC03",
       "rocYear": 116,
       "month": 1,
       "date": "2027-01-03T00:00:00Z",
@@ -2020,7 +2020,7 @@
       "isEstimate": true
     },
     {
-      "id": "564018A9-FD1D-4DB9-A779-F98C048855B9",
+      "id": "5CDD7813-1109-4111-8C49-4852929F0404",
       "rocYear": 116,
       "month": 1,
       "date": "2027-01-12T00:00:00Z",
@@ -2032,7 +2032,7 @@
       "isEstimate": true
     },
     {
-      "id": "62890B75-4E4B-4A3D-911F-62B2F0F481A6",
+      "id": "1E20D01C-EFF4-4713-886B-C21945DCC909",
       "rocYear": 116,
       "month": 1,
       "date": "2027-01-04T00:00:00Z",
@@ -2044,7 +2044,7 @@
       "isEstimate": true
     },
     {
-      "id": "12122F44-36C5-487D-A732-EAB25BD95DC9",
+      "id": "67942DE9-58E9-4079-A0DA-885F6B4C125E",
       "rocYear": 116,
       "month": 1,
       "date": "2027-01-09T00:00:00Z",
@@ -2056,7 +2056,7 @@
       "isEstimate": true
     },
     {
-      "id": "F5BBDB8A-6CA2-42A4-8242-286D7DCB40D4",
+      "id": "3CD5F9EF-217E-46E5-99B3-0768645E94BD",
       "rocYear": 116,
       "month": 1,
       "date": "2027-01-12T00:00:00Z",
@@ -2068,7 +2068,7 @@
       "isEstimate": true
     },
     {
-      "id": "C0D69C60-9535-418B-889C-1EE8C754ED3B",
+      "id": "AAC2773A-ACAC-4F03-ACA1-AA600C7991DC",
       "rocYear": 116,
       "month": 1,
       "date": "2027-01-01T00:00:00Z",
@@ -2080,7 +2080,7 @@
       "isEstimate": true
     },
     {
-      "id": "FC802C73-8D85-4CB5-83EB-39E4FDCEE220",
+      "id": "1A15B9FA-AC79-4C9C-9A2A-855C94DA2F1B",
       "rocYear": 116,
       "month": 1,
       "date": "2027-01-01T00:00:00Z",
@@ -2092,7 +2092,7 @@
       "isEstimate": true
     },
     {
-      "id": "C198108B-A8F4-49A3-B3C4-A8AEEEB87DD6",
+      "id": "CFA85C69-3BB9-4A57-98AB-152A31B83952",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-01T00:00:00Z",
@@ -2104,7 +2104,7 @@
       "isEstimate": true
     },
     {
-      "id": "1E7E8BFE-3254-4F1F-80A8-1B337525B3A6",
+      "id": "8F1279FA-10A2-480A-A372-FD88E7D07954",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-04T00:00:00Z",
@@ -2116,7 +2116,7 @@
       "isEstimate": true
     },
     {
-      "id": "9533D433-A488-464C-A6B6-B26D0647C465",
+      "id": "4786AC09-5530-4BDA-81BB-813190399D0E",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-04T00:00:00Z",
@@ -2128,7 +2128,7 @@
       "isEstimate": true
     },
     {
-      "id": "88561A71-86E3-4AFA-800B-6E7951A2AD00",
+      "id": "09B6C3D9-6FA5-4918-B77B-FBB510410D59",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-05T00:00:00Z",
@@ -2140,7 +2140,7 @@
       "isEstimate": true
     },
     {
-      "id": "9E594596-4F20-4EAB-8589-09990F19A49A",
+      "id": "9DD5D92E-0FDD-456B-A38E-70E5454CDDDD",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-05T00:00:00Z",
@@ -2152,7 +2152,7 @@
       "isEstimate": true
     },
     {
-      "id": "09E381A8-FFC4-4D2E-95A4-D31074594309",
+      "id": "84CCFB79-30A3-45C9-A422-B9C4D09DB00A",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-12T00:00:00Z",
@@ -2164,7 +2164,7 @@
       "isEstimate": true
     },
     {
-      "id": "9D5E035F-3D78-43BB-9811-02590233FBF6",
+      "id": "C1CD4BF3-ADE7-4CCF-88BA-8029A1B87336",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-12T00:00:00Z",
@@ -2176,7 +2176,7 @@
       "isEstimate": true
     },
     {
-      "id": "4C2CDDD5-E3BF-4427-8D1A-D2508E782A26",
+      "id": "56F3EC6E-FE81-4BFD-8395-1061B54A4487",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-13T00:00:00Z",
@@ -2188,7 +2188,7 @@
       "isEstimate": true
     },
     {
-      "id": "63FF0EA3-A84A-45CB-85BF-91583F1A93F0",
+      "id": "77842DEA-33EF-4365-8071-F7964D10B6EF",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-13T00:00:00Z",
@@ -2200,7 +2200,7 @@
       "isEstimate": true
     },
     {
-      "id": "30BA34D8-9B0F-43BB-92C6-DFAB4109EE64",
+      "id": "552AB11F-1693-4677-958C-85634E762A51",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-13T00:00:00Z",
@@ -2212,7 +2212,7 @@
       "isEstimate": true
     },
     {
-      "id": "43E4D82D-9F9B-4E6B-A22C-5F0F9DD10459",
+      "id": "16702BBF-DF9E-4D32-B591-A405FB35B55E",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-13T00:00:00Z",
@@ -2224,7 +2224,7 @@
       "isEstimate": true
     },
     {
-      "id": "39EC9587-2815-415F-A926-47E72380BC41",
+      "id": "F8DD4984-F1B4-4E67-B3B7-279AA70C36FC",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-15T00:00:00Z",
@@ -2236,7 +2236,7 @@
       "isEstimate": true
     },
     {
-      "id": "F4F5A270-4646-47BF-9DB8-BDACF87EEC0D",
+      "id": "FDEA2BAB-31D5-41A5-9EA6-63DBC9AEF6F0",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-18T00:00:00Z",
@@ -2248,7 +2248,7 @@
       "isEstimate": true
     },
     {
-      "id": "EE21C5C2-B33F-4854-8C47-F8C208F301F2",
+      "id": "EE0DB6CB-589B-4B88-AA49-7A39A97A9D49",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-23T00:00:00Z",
@@ -2260,7 +2260,7 @@
       "isEstimate": true
     },
     {
-      "id": "DC453F0A-F78E-443C-9587-DC92FBDADA1A",
+      "id": "72CD44FF-9F34-4349-B6AE-12273DAE57EF",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-23T00:00:00Z",
@@ -2272,7 +2272,7 @@
       "isEstimate": true
     },
     {
-      "id": "ACE072C9-0518-4156-9954-851470E3D3C8",
+      "id": "C2FD631F-A440-4263-920F-8CDEB15D4DAC",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-28T00:00:00Z",
@@ -2284,7 +2284,7 @@
       "isEstimate": true
     },
     {
-      "id": "E70CEF30-7F15-4E2E-BBFC-43CD02B7670A",
+      "id": "1B2FDE86-83C8-499C-9DC3-9B8EFD37CE4C",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-28T00:00:00Z",
@@ -2296,7 +2296,7 @@
       "isEstimate": true
     },
     {
-      "id": "B88A941C-3BA4-4A0E-92AA-30971B68E8BD",
+      "id": "E9322CE9-F69F-46F7-8D09-89CAD5BDD83B",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-28T00:00:00Z",
@@ -2308,7 +2308,7 @@
       "isEstimate": true
     },
     {
-      "id": "F94E3E01-2A41-413E-A5DD-776EFC5A650D",
+      "id": "36C39405-8FFA-4078-B5A9-A71348DAA8DA",
       "rocYear": 116,
       "month": 2,
       "date": "2027-02-28T00:00:00Z",
@@ -2320,7 +2320,7 @@
       "isEstimate": true
     },
     {
-      "id": "B54D72E2-0249-4AF4-95B0-1633DDA85DC1",
+      "id": "EACB8086-FA42-44AC-ACF9-E5CBDBC34735",
       "rocYear": 116,
       "month": 3,
       "date": "2027-03-05T00:00:00Z",
@@ -2332,7 +2332,7 @@
       "isEstimate": true
     },
     {
-      "id": "51CF6B5E-C170-4502-AE85-BF4E64F79293",
+      "id": "8C71FA58-8AB4-4A20-9DE4-DFA2056C26D6",
       "rocYear": 116,
       "month": 3,
       "date": "2027-03-11T00:00:00Z",
@@ -2344,7 +2344,7 @@
       "isEstimate": true
     },
     {
-      "id": "26D47898-ABEF-477B-9CA9-967B366BEFED",
+      "id": "8D2B00CD-3561-4FBE-92AF-E77ED5A2D6C3",
       "rocYear": 116,
       "month": 3,
       "date": "2027-03-16T00:00:00Z",
@@ -2356,7 +2356,7 @@
       "isEstimate": true
     },
     {
-      "id": "5932C152-BE35-4083-826E-A4D9BF6B383F",
+      "id": "1E088266-BCA5-4DF8-A9FD-E81563E33886",
       "rocYear": 116,
       "month": 3,
       "date": "2027-03-20T00:00:00Z",
@@ -2368,7 +2368,7 @@
       "isEstimate": true
     },
     {
-      "id": "FA03A008-5884-49A7-BB7E-EFAA7910D1B7",
+      "id": "CCB1808C-7383-4F4F-9FC0-D8E20A2FF98C",
       "rocYear": 116,
       "month": 3,
       "date": "2027-03-31T00:00:00Z",
@@ -2380,7 +2380,7 @@
       "isEstimate": true
     },
     {
-      "id": "E959A24B-5E36-4ADA-9CF7-2FD9FA3A5F6A",
+      "id": "1D15D4D4-8FEC-44D3-8E93-BBC66C3A7C8C",
       "rocYear": 116,
       "month": 3,
       "date": "2027-03-31T00:00:00Z",
@@ -2392,7 +2392,7 @@
       "isEstimate": true
     },
     {
-      "id": "1BFFA4EB-5D98-4B3B-8C3B-CE6DDFFF79C5",
+      "id": "2C4994F9-368F-4ACE-BB63-B3971B900C42",
       "rocYear": 116,
       "month": 3,
       "date": "2027-03-31T00:00:00Z",
@@ -2404,7 +2404,7 @@
       "isEstimate": true
     },
     {
-      "id": "3DB8A29B-95A5-4E26-8012-970D0095B3CA",
+      "id": "0631DB8F-CAA2-4FDA-9A81-326B0E004B4D",
       "rocYear": 116,
       "month": 4,
       "date": "2027-04-05T00:00:00Z",
@@ -2416,7 +2416,7 @@
       "isEstimate": true
     },
     {
-      "id": "38646414-5E26-4BB7-AC65-7909FCD11AC5",
+      "id": "FF533427-E3D4-4A7F-9E6F-A86EFF156FC7",
       "rocYear": 116,
       "month": 4,
       "date": "2027-04-09T00:00:00Z",
@@ -2428,7 +2428,7 @@
       "isEstimate": true
     },
     {
-      "id": "FA823FD0-5EC4-424F-98E4-4710B335748E",
+      "id": "9AA0ACAE-E164-45B5-818E-A5547F08587A",
       "rocYear": 116,
       "month": 4,
       "date": "2027-04-10T00:00:00Z",
@@ -2440,7 +2440,7 @@
       "isEstimate": true
     },
     {
-      "id": "7B65A9A6-D640-4D89-9A8B-2DCE14B4C88D",
+      "id": "86517D8A-73E0-4439-B3E7-26A359ACBD6A",
       "rocYear": 116,
       "month": 4,
       "date": "2027-04-13T00:00:00Z",
@@ -2452,7 +2452,7 @@
       "isEstimate": true
     },
     {
-      "id": "9F0F8725-C7F6-456D-8E11-5AFC8543FE60",
+      "id": "C405178D-BCB7-4D14-8962-57C91DBA1772",
       "rocYear": 116,
       "month": 4,
       "date": "2027-04-15T00:00:00Z",
@@ -2464,7 +2464,7 @@
       "isEstimate": true
     },
     {
-      "id": "93480FF6-BE13-4C48-9A34-0F295BA1CECD",
+      "id": "B1C8EEFF-9EDF-4985-8708-9147EFB8F877",
       "rocYear": 116,
       "month": 4,
       "date": "2027-04-24T00:00:00Z",
@@ -2476,7 +2476,7 @@
       "isEstimate": true
     },
     {
-      "id": "79B8F8EF-2C20-44D8-9F2F-E8D72AB1EE02",
+      "id": "C999339A-DCC9-41FC-BFDE-D79907616516",
       "rocYear": 116,
       "month": 4,
       "date": "2027-04-30T00:00:00Z",
@@ -2488,7 +2488,7 @@
       "isEstimate": true
     },
     {
-      "id": "74B35BBE-0B50-4942-91E8-D187145B8599",
+      "id": "D7C164E1-9F70-43C9-A62A-593E9C1B33B5",
       "rocYear": 116,
       "month": 4,
       "date": "2027-04-01T00:00:00Z",
@@ -2500,7 +2500,7 @@
       "isEstimate": true
     },
     {
-      "id": "9B474C61-FF13-4161-9B35-17B17C4A5CF3",
+      "id": "BEF5D559-F5EC-486A-A92D-537EBF7821D4",
       "rocYear": 116,
       "month": 4,
       "date": "2027-04-01T00:00:00Z",
@@ -2512,7 +2512,7 @@
       "isEstimate": true
     },
     {
-      "id": "6A38DDDC-02E0-49EF-B3A8-192AA0A9353E",
+      "id": "85606BFC-C8FF-4D1C-B3E7-890C707A3D86",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-05T00:00:00Z",
@@ -2524,7 +2524,7 @@
       "isEstimate": true
     },
     {
-      "id": "6C59788D-E1D4-43C8-8992-585B5E9DDE33",
+      "id": "BF4FA112-15A6-4DA4-93B6-8F42473F83E5",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-10T00:00:00Z",
@@ -2536,7 +2536,7 @@
       "isEstimate": true
     },
     {
-      "id": "938F8FB7-C8E2-47D6-8323-AFF488FC3980",
+      "id": "AE0288B4-DFF5-4E06-9CDE-6A68CF11F278",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-14T00:00:00Z",
@@ -2548,7 +2548,7 @@
       "isEstimate": true
     },
     {
-      "id": "F214AA9A-12E6-4847-9434-703F1833129C",
+      "id": "E2833D8D-F2D9-48D6-BB28-DD043BAF52E4",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-15T00:00:00Z",
@@ -2560,7 +2560,7 @@
       "isEstimate": true
     },
     {
-      "id": "522887A1-CC37-4198-AD86-A93E83764C34",
+      "id": "34CBE2C6-EE6F-4129-A326-943F5CBB45DC",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-15T00:00:00Z",
@@ -2572,7 +2572,7 @@
       "isEstimate": true
     },
     {
-      "id": "635ED331-ADFE-481E-AAA4-FF0289E7EDBA",
+      "id": "9C9AD457-C1B6-4D0A-A523-2BFF42B49D37",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-15T00:00:00Z",
@@ -2584,7 +2584,7 @@
       "isEstimate": true
     },
     {
-      "id": "379909F4-EB30-462B-90AC-F0113B6EB801",
+      "id": "7BD9E8BC-FA69-490C-8AAB-066AEB950180",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-26T00:00:00Z",
@@ -2596,7 +2596,7 @@
       "isEstimate": true
     },
     {
-      "id": "849DB7F4-9A1A-48E8-8D79-F327BA14A027",
+      "id": "A2D60ADC-EF26-4614-8BD6-F55AEAB637B8",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-26T00:00:00Z",
@@ -2608,7 +2608,7 @@
       "isEstimate": true
     },
     {
-      "id": "51103338-F06B-474F-8D15-A2370FF5290E",
+      "id": "06154DD4-941D-4CD0-9800-FBA5C4A778A8",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-26T00:00:00Z",
@@ -2620,7 +2620,7 @@
       "isEstimate": true
     },
     {
-      "id": "D6967B5D-2592-4228-B7B1-9A1CE26D4C01",
+      "id": "F9289F7F-8FC3-40B2-AF27-1BE718B8D951",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-26T00:00:00Z",
@@ -2632,7 +2632,7 @@
       "isEstimate": true
     },
     {
-      "id": "A775C607-47A9-437B-8A94-835F8BFA7BA7",
+      "id": "9E2DD711-AD97-47B0-AB30-9BA3FEFD5B19",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-31T00:00:00Z",
@@ -2644,7 +2644,7 @@
       "isEstimate": true
     },
     {
-      "id": "A873B48D-BD42-4C20-913F-99C2532F07CE",
+      "id": "64D76D38-4835-473A-9FFD-343D79461766",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-31T00:00:00Z",
@@ -2656,7 +2656,7 @@
       "isEstimate": true
     },
     {
-      "id": "8CA0AF24-5DF7-43DD-8027-FA61D2F46917",
+      "id": "5B2E0726-580E-431A-AC1A-11C1C906B9A0",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-31T00:00:00Z",
@@ -2668,7 +2668,7 @@
       "isEstimate": true
     },
     {
-      "id": "FDD2725B-EFC4-45B4-8AF5-714562E27C1D",
+      "id": "F0CCAAE2-9B17-466C-88E2-109AE645238E",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-15T00:00:00Z",
@@ -2680,7 +2680,7 @@
       "isEstimate": true
     },
     {
-      "id": "9AC47A1B-6510-4435-8402-A24B8AAB593F",
+      "id": "016D8833-6486-40F7-8D1C-F7AB4D254B1A",
       "rocYear": 116,
       "month": 5,
       "date": "2027-05-15T00:00:00Z",
@@ -2692,7 +2692,7 @@
       "isEstimate": true
     },
     {
-      "id": "9449E821-642C-4593-974F-452AAB093FCD",
+      "id": "A2642B3C-6027-47C8-AB8D-75A8F94E90E3",
       "rocYear": 116,
       "month": 6,
       "date": "2027-06-05T00:00:00Z",
@@ -2704,7 +2704,7 @@
       "isEstimate": true
     },
     {
-      "id": "0A298117-5D94-4F9D-91A5-6DD3C268CD4A",
+      "id": "6714028D-BC40-490E-8BDC-C8556C6C1D72",
       "rocYear": 116,
       "month": 6,
       "date": "2027-06-10T00:00:00Z",
@@ -2716,7 +2716,7 @@
       "isEstimate": true
     },
     {
-      "id": "1F41ED78-6578-41AA-A276-192EDDA4D041",
+      "id": "E9330D3E-D772-4D25-BC90-62C5DAA11315",
       "rocYear": 116,
       "month": 6,
       "date": "2027-06-10T00:00:00Z",
@@ -2728,7 +2728,7 @@
       "isEstimate": true
     },
     {
-      "id": "5D35A168-C593-49EB-B53F-9AADA6E11CE0",
+      "id": "34F1C9D2-092C-4FF2-A395-B7E8A089E486",
       "rocYear": 116,
       "month": 6,
       "date": "2027-06-16T00:00:00Z",
@@ -2740,7 +2740,7 @@
       "isEstimate": true
     },
     {
-      "id": "2E26DA06-98F3-4296-B54A-CAB9CAAD8197",
+      "id": "887B1BB6-A115-4B8D-849D-45B473AB7A21",
       "rocYear": 116,
       "month": 6,
       "date": "2027-06-20T00:00:00Z",
@@ -2752,7 +2752,7 @@
       "isEstimate": true
     },
     {
-      "id": "45AFC2B5-2020-43EB-BB69-3AD3D4E35739",
+      "id": "0C318A87-50EB-4006-9212-90DDB2199F33",
       "rocYear": 116,
       "month": 6,
       "date": "2027-06-22T00:00:00Z",
@@ -2764,7 +2764,7 @@
       "isEstimate": true
     },
     {
-      "id": "4D273086-05C5-4CC5-872E-CA7D4F4AE919",
+      "id": "8AD23C72-C463-4DFD-A5FB-A04933288764",
       "rocYear": 116,
       "month": 6,
       "date": "2027-06-30T00:00:00Z",
@@ -2776,7 +2776,7 @@
       "isEstimate": true
     },
     {
-      "id": "CC14D42C-82D8-47F0-B1B5-645B26A5FB12",
+      "id": "386127E1-E749-438C-9EB2-BDB450F7EF68",
       "rocYear": 116,
       "month": 6,
       "date": "2027-06-01T00:00:00Z",
@@ -2788,7 +2788,7 @@
       "isEstimate": true
     },
     {
-      "id": "22D23E1D-B6C7-4666-B4B9-68B4B2BCCB45",
+      "id": "D51ABE1E-CF30-4897-9BC3-26740EB2A145",
       "rocYear": 116,
       "month": 6,
       "date": "2027-06-01T00:00:00Z",
@@ -2800,7 +2800,7 @@
       "isEstimate": true
     },
     {
-      "id": "61ED4F21-E1D6-4D4A-B521-CFEA87A39441",
+      "id": "88213FA2-826C-4344-A52B-0AEE278CFD47",
       "rocYear": 116,
       "month": 7,
       "date": "2027-07-05T00:00:00Z",
@@ -2812,7 +2812,7 @@
       "isEstimate": true
     },
     {
-      "id": "49828AA1-88F4-4CA3-A0B6-8A0E8C709381",
+      "id": "E1B0BBA8-563E-4393-BDDA-27261584876F",
       "rocYear": 116,
       "month": 7,
       "date": "2027-07-09T00:00:00Z",
@@ -2824,7 +2824,7 @@
       "isEstimate": true
     },
     {
-      "id": "0E432D53-B656-4346-BB25-2D16C4D9CB85",
+      "id": "26FB47C7-A19F-4B9D-8B44-EB518C796829",
       "rocYear": 116,
       "month": 7,
       "date": "2027-07-13T00:00:00Z",
@@ -2836,7 +2836,7 @@
       "isEstimate": true
     },
     {
-      "id": "ECEF4E83-7DD4-4E85-A705-939CC4017ACA",
+      "id": "034368C2-D68A-4753-B927-1D3BDE28F735",
       "rocYear": 116,
       "month": 7,
       "date": "2027-07-22T00:00:00Z",
@@ -2848,7 +2848,7 @@
       "isEstimate": true
     },
     {
-      "id": "05C072F8-534F-4569-851A-0EF76E592192",
+      "id": "0383A77D-EBF0-492C-9B85-0C1A3E1FCA18",
       "rocYear": 116,
       "month": 7,
       "date": "2027-07-15T00:00:00Z",
@@ -2860,7 +2860,7 @@
       "isEstimate": true
     },
     {
-      "id": "C9C41538-0B3F-42AE-8A0D-4BFE40608E8B",
+      "id": "1A597653-B555-4E52-9489-D336128673FC",
       "rocYear": 116,
       "month": 7,
       "date": "2027-07-30T00:00:00Z",
@@ -2872,7 +2872,7 @@
       "isEstimate": true
     },
     {
-      "id": "A997B976-AA09-4D8B-917C-D70E12D6ABA9",
+      "id": "D3FBB839-3991-4AF5-B06F-F16FF7B1B7C6",
       "rocYear": 116,
       "month": 7,
       "date": "2027-07-01T00:00:00Z",
@@ -2884,7 +2884,7 @@
       "isEstimate": true
     },
     {
-      "id": "9A994B1E-DB5E-4265-99EC-18847D249E2E",
+      "id": "6D3E4DFF-7DD0-4190-B295-E84F663EE510",
       "rocYear": 116,
       "month": 7,
       "date": "2027-07-30T00:00:00Z",
@@ -2896,7 +2896,7 @@
       "isEstimate": true
     },
     {
-      "id": "5BEADBF9-B2AE-423E-A3EF-240A89D5ADE0",
+      "id": "399104DA-08D2-4E59-B9F9-18365664147B",
       "rocYear": 116,
       "month": 8,
       "date": "2027-08-05T00:00:00Z",
@@ -2908,7 +2908,7 @@
       "isEstimate": true
     },
     {
-      "id": "3CC1580C-35A0-430D-8B81-1A3EC6792966",
+      "id": "5905794E-2BD1-4AD0-8027-0F3BAC7896AF",
       "rocYear": 116,
       "month": 8,
       "date": "2027-08-10T00:00:00Z",
@@ -2920,7 +2920,7 @@
       "isEstimate": true
     },
     {
-      "id": "33337525-E546-4989-BC28-890CC6AD680A",
+      "id": "5E71AF4E-D2CB-4BB7-BFE4-2D9A61C13F3D",
       "rocYear": 116,
       "month": 8,
       "date": "2027-08-16T00:00:00Z",
@@ -2932,7 +2932,7 @@
       "isEstimate": true
     },
     {
-      "id": "4736575B-962F-40F0-A841-708E48368352",
+      "id": "47E8675E-68D8-43DE-AA38-A0972F81F68C",
       "rocYear": 116,
       "month": 8,
       "date": "2027-08-25T00:00:00Z",
@@ -2944,7 +2944,7 @@
       "isEstimate": true
     },
     {
-      "id": "F536014C-53CA-4A07-9546-39A9B7B5099C",
+      "id": "9EC9F7DD-DFE0-4B7A-9886-A53508EF8C85",
       "rocYear": 116,
       "month": 8,
       "date": "2027-08-25T00:00:00Z",
@@ -2956,7 +2956,7 @@
       "isEstimate": true
     },
     {
-      "id": "8010FB25-425B-47ED-8B0D-9F07D2331DD4",
+      "id": "33391FBB-252E-49FE-8D41-6A46BA2196CE",
       "rocYear": 116,
       "month": 8,
       "date": "2027-08-31T00:00:00Z",
@@ -2968,7 +2968,7 @@
       "isEstimate": true
     },
     {
-      "id": "DB0BBFFE-BB27-4DF7-AFFF-DD91D19E3144",
+      "id": "0399FBCA-68FE-49EC-AE4E-D6A412DEFDF7",
       "rocYear": 116,
       "month": 8,
       "date": "2027-08-31T00:00:00Z",
@@ -2980,7 +2980,7 @@
       "isEstimate": true
     },
     {
-      "id": "31CDBA60-7A97-4198-835C-705397F2C2B6",
+      "id": "B5D47013-88C3-4529-9219-BBB462605D5F",
       "rocYear": 116,
       "month": 8,
       "date": "2027-08-31T00:00:00Z",
@@ -2992,7 +2992,7 @@
       "isEstimate": true
     },
     {
-      "id": "82DCC05A-BF70-4B67-ADC8-3766951B7D0D",
+      "id": "4DA2B03A-6B5A-4D09-9494-1FA9E39C3D94",
       "rocYear": 116,
       "month": 9,
       "date": "2027-09-05T00:00:00Z",
@@ -3004,7 +3004,7 @@
       "isEstimate": true
     },
     {
-      "id": "04C9159B-6A69-4ED6-9A38-C7B2DBA333C2",
+      "id": "13F60F2D-43C0-4E77-A167-8D6AD495DA40",
       "rocYear": 116,
       "month": 9,
       "date": "2027-09-06T00:00:00Z",
@@ -3016,7 +3016,7 @@
       "isEstimate": true
     },
     {
-      "id": "569E80B1-F40A-4535-823F-4CF72BBF0A89",
+      "id": "62E75A0E-2620-485B-BA57-09E931401C1E",
       "rocYear": 116,
       "month": 9,
       "date": "2027-09-10T00:00:00Z",
@@ -3028,7 +3028,7 @@
       "isEstimate": true
     },
     {
-      "id": "65652DCB-D451-4472-97AB-8F34B37256F2",
+      "id": "3B7F7BDB-F2CB-4033-9985-971B5DAEB4FB",
       "rocYear": 116,
       "month": 9,
       "date": "2027-09-16T00:00:00Z",
@@ -3040,7 +3040,7 @@
       "isEstimate": true
     },
     {
-      "id": "5D843C4C-CB5B-4553-B0BF-34D5A9B10B53",
+      "id": "F2AD6ABB-AD8E-4924-AE06-1C0551DDED37",
       "rocYear": 116,
       "month": 9,
       "date": "2027-09-01T00:00:00Z",
@@ -3052,7 +3052,7 @@
       "isEstimate": true
     },
     {
-      "id": "8929846E-3ADF-4E8C-89F9-586E8AEFEF2E",
+      "id": "F6B97319-5942-4687-87F6-BDDF3D9D4CA8",
       "rocYear": 116,
       "month": 9,
       "date": "2027-09-20T00:00:00Z",
@@ -3064,7 +3064,7 @@
       "isEstimate": true
     },
     {
-      "id": "3DF55CCC-39C7-44B0-9774-2B55FD16F217",
+      "id": "D2F31F6C-ABEB-4FDC-A286-83C890144660",
       "rocYear": 116,
       "month": 9,
       "date": "2027-09-20T00:00:00Z",
@@ -3076,7 +3076,7 @@
       "isEstimate": true
     },
     {
-      "id": "06A6589A-193D-4C11-B17F-86E65DEA46FE",
+      "id": "23741041-9C2B-4590-8F2B-929B24E769F1",
       "rocYear": 116,
       "month": 9,
       "date": "2027-09-15T00:00:00Z",
@@ -3088,7 +3088,7 @@
       "isEstimate": true
     },
     {
-      "id": "F7532921-135E-4BC0-B5F2-EB7D0C221739",
+      "id": "A8FC9F7D-4946-4016-A164-034721110412",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-05T00:00:00Z",
@@ -3100,7 +3100,7 @@
       "isEstimate": true
     },
     {
-      "id": "5659CA8A-75CF-4BD3-94C1-4C37C1B08325",
+      "id": "C83EBC25-80FE-4538-B430-C305995447D1",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-15T00:00:00Z",
@@ -3112,7 +3112,7 @@
       "isEstimate": true
     },
     {
-      "id": "31F714CB-AD1F-48CA-B8F4-887D49BA0CBF",
+      "id": "691EB3F3-A426-4F3B-9583-F73B574D491B",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-15T00:00:00Z",
@@ -3124,7 +3124,7 @@
       "isEstimate": true
     },
     {
-      "id": "FDC5818D-7BA9-440B-81F4-2BD2FC111941",
+      "id": "496A48DB-9799-45E9-8D3A-6F02E6FD84D4",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-10T00:00:00Z",
@@ -3136,7 +3136,7 @@
       "isEstimate": true
     },
     {
-      "id": "BF89C1C6-A65C-4EB6-A3A6-663E15A0196D",
+      "id": "578BDCC8-EB05-4991-A212-F087A4164E5E",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-16T00:00:00Z",
@@ -3148,7 +3148,7 @@
       "isEstimate": true
     },
     {
-      "id": "930E7094-F3D2-4F05-BF49-E7381D93E9E5",
+      "id": "45BE4095-2715-412B-AD07-E60EA9CF45F5",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-09T00:00:00Z",
@@ -3160,7 +3160,7 @@
       "isEstimate": true
     },
     {
-      "id": "E07D8A17-3E9F-4A06-9005-FD943AA63692",
+      "id": "3242B0AD-44F4-4865-8486-5C80DE0141DF",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-31T00:00:00Z",
@@ -3172,7 +3172,7 @@
       "isEstimate": true
     },
     {
-      "id": "FAAE4636-3E18-4FA4-B18D-D1C9D297B056",
+      "id": "6E9964CD-C896-4BE7-AFFB-89C9F10A8796",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-31T00:00:00Z",
@@ -3184,7 +3184,7 @@
       "isEstimate": true
     },
     {
-      "id": "1CF4DCD9-CF72-4102-AA56-83140DD79681",
+      "id": "A8EEAF14-249C-4D86-B74F-3703EB2062AA",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-31T00:00:00Z",
@@ -3196,7 +3196,7 @@
       "isEstimate": true
     },
     {
-      "id": "8C0791FC-9E1D-4543-9547-F6EE602F3869",
+      "id": "58DD250A-2D83-437D-8C2B-161F9A94F281",
       "rocYear": 116,
       "month": 10,
       "date": "2027-10-31T00:00:00Z",
@@ -3208,7 +3208,7 @@
       "isEstimate": true
     },
     {
-      "id": "31F2CCCC-822B-4E88-9805-F25243ED0113",
+      "id": "B24DEA61-EDC6-4322-B5DF-F868424E813D",
       "rocYear": 116,
       "month": 11,
       "date": "2027-11-05T00:00:00Z",
@@ -3220,7 +3220,7 @@
       "isEstimate": true
     },
     {
-      "id": "EAB9EC90-FB06-48B5-BC06-D2BF0B101B0D",
+      "id": "BE1FAE2A-5E0A-4CAA-9261-FB036A629E5B",
       "rocYear": 116,
       "month": 11,
       "date": "2027-11-10T00:00:00Z",
@@ -3232,7 +3232,7 @@
       "isEstimate": true
     },
     {
-      "id": "0A78B94E-18CC-4F0D-AE0E-0CC29FBEBAB9",
+      "id": "6EC726A2-BBA3-4308-954C-2E5CCAA956F9",
       "rocYear": 116,
       "month": 11,
       "date": "2027-11-15T00:00:00Z",
@@ -3244,7 +3244,7 @@
       "isEstimate": true
     },
     {
-      "id": "19020D94-2D34-4F69-9032-CB5B2033BB5C",
+      "id": "5036A2AE-9404-4CAF-BADB-26D5B8B5FE0B",
       "rocYear": 116,
       "month": 11,
       "date": "2027-11-15T00:00:00Z",
@@ -3256,7 +3256,7 @@
       "isEstimate": true
     },
     {
-      "id": "456B0F11-D9EC-49D6-BB8C-F9E0B00EED97",
+      "id": "AC92FBF8-1895-4150-8F3B-4606FFED49DA",
       "rocYear": 116,
       "month": 11,
       "date": "2027-11-15T00:00:00Z",
@@ -3268,7 +3268,7 @@
       "isEstimate": true
     },
     {
-      "id": "D10F73D3-EECB-4BEA-A8B8-824AF5148ABD",
+      "id": "C17E2CFF-9A24-43A1-81CC-88ED99CC572D",
       "rocYear": 116,
       "month": 11,
       "date": "2027-11-15T00:00:00Z",
@@ -3280,7 +3280,7 @@
       "isEstimate": true
     },
     {
-      "id": "72E3AFF8-9590-4379-A2A7-6ECE766A4206",
+      "id": "FDCC4F91-807B-45B4-84DB-1C68B83DADF5",
       "rocYear": 116,
       "month": 11,
       "date": "2027-11-17T00:00:00Z",
@@ -3292,7 +3292,7 @@
       "isEstimate": true
     },
     {
-      "id": "037E771C-5507-445A-868D-06FD0DD51E40",
+      "id": "75094CC5-CE52-4651-A25B-6D648815B15F",
       "rocYear": 116,
       "month": 11,
       "date": "2027-11-01T00:00:00Z",
@@ -3304,7 +3304,7 @@
       "isEstimate": true
     },
     {
-      "id": "527CF1F1-C9F3-4BB6-8E91-D0F56AC6D318",
+      "id": "2ADC4F16-52F2-4743-AE56-E686992F2504",
       "rocYear": 116,
       "month": 11,
       "date": "2027-11-17T00:00:00Z",
@@ -3316,7 +3316,7 @@
       "isEstimate": true
     },
     {
-      "id": "E7CC5019-9577-4FA3-9410-4899928C15C2",
+      "id": "345EF4F2-3B43-40B4-8503-C30605B78D47",
       "rocYear": 116,
       "month": 12,
       "date": "2027-12-05T00:00:00Z",
@@ -3328,7 +3328,7 @@
       "isEstimate": true
     },
     {
-      "id": "6E95E90D-C79A-407E-A7C2-342EC6CB1ED7",
+      "id": "E4C42493-0350-4F1D-AD0F-07EE4ACC9683",
       "rocYear": 116,
       "month": 12,
       "date": "2027-12-10T00:00:00Z",
@@ -3340,7 +3340,7 @@
       "isEstimate": true
     },
     {
-      "id": "42DDF10F-8AD9-4A98-825E-47B17E9A2A1D",
+      "id": "6DCE3AEB-E6C6-4774-B4E7-AFAA53D25FB1",
       "rocYear": 116,
       "month": 12,
       "date": "2027-12-15T00:00:00Z",
@@ -3352,7 +3352,7 @@
       "isEstimate": true
     },
     {
-      "id": "35C59B6D-8BC1-4342-8309-1CCFFF239DFD",
+      "id": "EBD7BC5C-992A-4F54-9989-EB5CD08CDA3F",
       "rocYear": 116,
       "month": 12,
       "date": "2027-12-16T00:00:00Z",
@@ -3364,7 +3364,7 @@
       "isEstimate": true
     },
     {
-      "id": "6D3289B2-BA3C-447A-98F1-25FDFF12E54E",
+      "id": "A8843004-D8A5-4F65-81BD-E40FB7ABDBA0",
       "rocYear": 116,
       "month": 12,
       "date": "2027-12-17T00:00:00Z",
@@ -3376,7 +3376,7 @@
       "isEstimate": true
     },
     {
-      "id": "03195239-510A-4675-9EDC-A07017E03249",
+      "id": "45FCFF4C-6763-4B9F-BD48-E3B2F7F8CA0E",
       "rocYear": 116,
       "month": 12,
       "date": "2027-12-01T00:00:00Z",
@@ -3388,7 +3388,7 @@
       "isEstimate": true
     },
     {
-      "id": "4E3CB763-E230-49E2-AF39-4B3FB75F0B86",
+      "id": "8EE35948-19DA-48BC-BC29-9427BDBAE2EE",
       "rocYear": 116,
       "month": 12,
       "date": "2027-12-17T00:00:00Z",
@@ -3516,7 +3516,7 @@
   ],
   "loans": [
     {
-      "id": "D7A387A6-716D-49F8-8D15-74243EB791CE",
+      "id": "9F37C9A4-9497-48C1-AFA8-22D635BDD168",
       "name": "主房屋貸款",
       "bankName": "貸款銀行",
       "principal": 30000000,
@@ -3531,55 +3531,55 @@
       "pendingTransfer": 0,
       "extraPrepayments": [
         {
-          "id": "D51662A0-9977-4A63-B85C-1C4076D8AE64",
+          "id": "766FF075-9F02-4152-A11A-5783AAE54469",
           "periodNumber": 5,
           "amount": 11300000,
           "note": "提前還本"
         },
         {
-          "id": "CD6F6F19-5E11-4474-9FB3-33844D9BC056",
+          "id": "2182BFD3-CBF2-475E-BCE8-C507EFB8F3DD",
           "periodNumber": 7,
           "amount": 200000,
           "note": "提前還本"
         },
         {
-          "id": "4DF66ECE-1BD5-4962-84A3-CA83AB7F6860",
+          "id": "43F1CB17-B225-4F0B-9FEE-96F64FF3C003",
           "periodNumber": 9,
           "amount": 800000,
           "note": "提前還本"
         },
         {
-          "id": "10EB07BE-FD0E-4606-A0E2-939A06D6B265",
+          "id": "B48554F0-578D-4F5A-B14D-A15EBD387E92",
           "periodNumber": 14,
           "amount": 200000,
           "note": "提前還本"
         },
         {
-          "id": "1D245EB3-C296-4013-AEA5-F4A7886A9950",
+          "id": "C0089694-3813-47C7-A74A-C462C8DBD845",
           "periodNumber": 19,
           "amount": 100000,
           "note": "提前還本"
         },
         {
-          "id": "6FF5C966-24E8-4798-BFDC-382F942BA3F6",
+          "id": "E2BA42AD-6BE1-43C8-BEDA-C5132C201C8E",
           "periodNumber": 21,
           "amount": 1500000,
           "note": "提前還本"
         },
         {
-          "id": "238949C6-2266-4F46-88FD-BFD8B506E217",
+          "id": "0046B641-DBCE-476B-9240-DC71BC0D5202",
           "periodNumber": 26,
           "amount": 100000,
           "note": "提前還本"
         },
         {
-          "id": "D8AFB662-9542-4EFF-A6CF-C4DEBA637A8B",
+          "id": "7E6B9AD7-53BF-44B0-9A51-588E27591558",
           "periodNumber": 32,
           "amount": 1700000,
           "note": "提前還本"
         },
         {
-          "id": "73C6D405-5D3E-4092-A870-791C2B68BDFD",
+          "id": "A91BECA3-4B99-4FF2-BF8E-6364934D9D81",
           "periodNumber": 115,
           "amount": 840000,
           "note": "意外險到期"
@@ -3587,37 +3587,37 @@
       ],
       "rateHistory": [
         {
-          "id": "0BC22CFF-01F7-41FE-AFAD-8597D636A385",
+          "id": "64BF3EDA-B06F-4E9A-81FC-149BB8150F5E",
           "fromPeriod": 1,
           "annualRate": 0.0143
         },
         {
-          "id": "BC376F53-FAA7-4693-BDC0-73E864CA8C70",
+          "id": "02CF8FE6-A061-45D0-893A-4AFACD8506C7",
           "fromPeriod": 25,
           "annualRate": 0.0169
         },
         {
-          "id": "37DDC0B0-B8AE-4527-9D4B-7300B1BAD56E",
+          "id": "410A2CD1-950F-42D6-AAF5-43984E2BF42B",
           "fromPeriod": 28,
           "annualRate": 0.0184
         },
         {
-          "id": "F68DF897-01F1-446C-AA4A-228F39D87486",
+          "id": "31C48B18-6047-4E4D-8650-E73F7E9B6A96",
           "fromPeriod": 31,
           "annualRate": 0.0198
         },
         {
-          "id": "98DA231A-469C-4553-8B0A-ADB1D047C59D",
+          "id": "07767EFF-8D41-44EB-B1E1-8E6F83C2A9B3",
           "fromPeriod": 34,
           "annualRate": 0.021
         },
         {
-          "id": "ED18D782-F1C5-4413-9CCA-46027C1CA0A7",
+          "id": "EF0F24C7-9854-4F0D-B026-22208EC0B73C",
           "fromPeriod": 37,
           "annualRate": 0.0223
         },
         {
-          "id": "9EBF1D6D-34D2-48DB-A608-4A6AC033BDAC",
+          "id": "6FBB5D30-DE8D-417E-8AB6-3152B95E1A9C",
           "fromPeriod": 49,
           "annualRate": 0.0235
         }
@@ -3625,7 +3625,7 @@
       "note": "子華琚"
     },
     {
-      "id": "D9EAAFC8-4478-445C-91EF-7FAC5C083F03",
+      "id": "5DB7F708-388C-486C-AD83-1D47D125782C",
       "name": "三信增貸",
       "bankName": "三信商業銀行",
       "principal": 5000000,
@@ -3641,7 +3641,7 @@
       "extraPrepayments": [],
       "rateHistory": [
         {
-          "id": "17B7DA2A-C13B-4EC5-9697-F766D409CE02",
+          "id": "3211EBF1-7CCB-4923-A77D-DD759C5C55D1",
           "fromPeriod": 1,
           "annualRate": 0.0242
         }
@@ -3651,7 +3651,7 @@
   ],
   "etfs": [
     {
-      "id": "A6595180-39C2-418A-864E-1F72472FB540",
+      "id": "064C6237-E248-4E4B-AB1E-127F7F263670",
       "ticker": "00795B",
       "name": "中信美國公債20年",
       "ownerLabel": "ETF_Mandy",
@@ -3663,7 +3663,7 @@
       "purchaseDate": "2025-02-13T00:00:00Z",
       "dividends": [
         {
-          "id": "AFF8A9E3-2BA3-42D5-A0CE-240C27D7A3D5",
+          "id": "3C1B568E-BAC4-40CC-98D8-D2D1A2E99A43",
           "date": "2024-09-11T00:00:00Z",
           "shares": 6000.0,
           "dividendPerShare": 0.4,
@@ -3672,7 +3672,7 @@
           "note": "配息入賬"
         },
         {
-          "id": "283B297E-F398-4FA5-B563-0BE8CEE1A577",
+          "id": "86917468-EFB6-4CDD-A8E8-BE3B15317527",
           "date": "2024-12-12T00:00:00Z",
           "shares": 6000.0,
           "dividendPerShare": 0.4,
@@ -3681,7 +3681,7 @@
           "note": "配息入賬"
         },
         {
-          "id": "081407A1-8761-4F71-9C45-553CC548CE59",
+          "id": "79F9DC7E-967D-473C-A3C4-0557CEA44E6F",
           "date": "2025-03-17T00:00:00Z",
           "shares": 10000.0,
           "dividendPerShare": 0.38,
@@ -3690,7 +3690,7 @@
           "note": "配息入賬"
         },
         {
-          "id": "AD7C3579-8F16-44CE-B349-AB63010E2432",
+          "id": "3088C97D-FB2D-40B7-B37E-434B955A3D60",
           "date": "2025-06-13T00:00:00Z",
           "shares": 10000.0,
           "dividendPerShare": 0.38,
@@ -3699,7 +3699,7 @@
           "note": "配息入賬"
         },
         {
-          "id": "2FFA1CFD-52C7-40A2-8FAD-1EF541F00C8D",
+          "id": "8A001329-6A99-465D-87F3-74AB5B5F7945",
           "date": "2025-09-11T00:00:00Z",
           "shares": 10000.0,
           "dividendPerShare": 0.36,
@@ -3708,7 +3708,7 @@
           "note": "配息入賬"
         },
         {
-          "id": "4D28BB1B-991E-4517-94DE-43017B10DA5B",
+          "id": "407882D2-B14E-4047-8420-EA5356FCD4E6",
           "date": "2025-12-12T00:00:00Z",
           "shares": 10000.0,
           "dividendPerShare": 0.36,
@@ -3717,7 +3717,7 @@
           "note": "配息入賬"
         },
         {
-          "id": "B8636FF6-D8BC-4408-B5B0-EA0D24379F5E",
+          "id": "A26FA0EF-1A87-480B-959C-D454C7967FC1",
           "date": "2026-03-25T00:00:00Z",
           "shares": 10000.0,
           "dividendPerShare": 0.26,
@@ -3726,7 +3726,7 @@
           "note": "配息入賬"
         },
         {
-          "id": "DC043580-4942-424D-9C06-E233DF7EB03F",
+          "id": "CA71990A-13F0-446E-B2C0-AB108754A053",
           "date": "2026-06-20T00:00:00Z",
           "shares": 10000.0,
           "dividendPerShare": 0.33,
@@ -3736,18 +3736,66 @@
         }
       ],
       "note": ""
+    },
+    {
+      "id": "CCC2F79F-D443-4BD7-97EA-6F3844631904",
+      "ticker": "00981A",
+      "name": "主動統一台股增長 (116主力)",
+      "ownerLabel": "家庭主力帳戶",
+      "shares": 335000.0,
+      "averageCost": 27.49,
+      "totalCost": 9209150,
+      "currentPrice": 27.49,
+      "breakEvenPrice": 27.49,
+      "purchaseDate": "2026-01-01T00:00:00Z",
+      "dividends": [
+        {
+          "id": "BEF1FED5-273B-4B65-B792-5562AF54B91F",
+          "date": "2027-01-13T00:00:00Z",
+          "shares": 335000.0,
+          "dividendPerShare": 0.63,
+          "actualAmount": 211050,
+          "isEstimate": true,
+          "note": "116 Q1 預估季配"
+        }
+      ],
+      "note": "116 假設參數：持有 335 張、每股季配 0.63、加碼買價 27.49"
+    },
+    {
+      "id": "8BB3EC7F-4692-454B-AB1E-03055E70D205",
+      "ticker": "00830",
+      "name": "國泰費城半導體",
+      "ownerLabel": "家庭主力帳戶",
+      "shares": 100000.0,
+      "averageCost": 45.0,
+      "totalCost": 4500000,
+      "currentPrice": 45.0,
+      "breakEvenPrice": 45.0,
+      "purchaseDate": "2026-01-01T00:00:00Z",
+      "dividends": [
+        {
+          "id": "AF6199E2-CB24-4C0C-9484-09B0B8E91C42",
+          "date": "2027-02-16T00:00:00Z",
+          "shares": 100000.0,
+          "dividendPerShare": 1.5,
+          "actualAmount": 150000,
+          "isEstimate": true,
+          "note": "116 年度預估配息"
+        }
+      ],
+      "note": "116 假設參數：持有 100 張、每股配息 1.5（均價可於 App 內修改）"
     }
   ],
   "specialLists": [
     {
-      "id": "20DB7BFA-C65F-48BC-ADC2-87BE4661B72B",
+      "id": "37D0DACA-E1DC-4E95-A74F-5E9AF470F285",
       "rocYear": 115,
       "title": "115年度春節紅包",
       "kind": "過年紅包",
       "targetAmount": 0,
       "items": [
         {
-          "id": "2C508FD4-73D4-4C38-8B2F-95FF626C0C2F",
+          "id": "2A7F6864-DC01-401F-93D1-CE172C031EB4",
           "name": "涓瑜",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3756,7 +3804,7 @@
           "note": ""
         },
         {
-          "id": "366EDEA9-3357-47AC-B0FA-0C31E69B8995",
+          "id": "7D3CE010-3616-4FA7-ABEB-2C2591B5AEC4",
           "name": "暐凱",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3765,7 +3813,7 @@
           "note": ""
         },
         {
-          "id": "022C5EF6-E199-4267-A55F-94B746463483",
+          "id": "4C2633D8-3A80-4EB6-8A8D-A0AC1FA7B6F8",
           "name": "嘉蔓",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3774,7 +3822,7 @@
           "note": ""
         },
         {
-          "id": "B27D74F0-35FD-46AA-90F4-9962681AB43A",
+          "id": "141CCAEF-8F96-4FB4-A73F-CA28F9428EF6",
           "name": "忠子",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3783,7 +3831,7 @@
           "note": ""
         },
         {
-          "id": "570134B2-B0DB-4466-92C6-0CDBC08A2346",
+          "id": "33AF6B62-D483-478C-AC09-9B5951F70470",
           "name": "勇女",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3792,7 +3840,7 @@
           "note": ""
         },
         {
-          "id": "A6B1AE2B-B4F9-4638-944A-487714B0F86F",
+          "id": "5135ACB3-3286-4E9D-AD5E-524428D96FC7",
           "name": "羅玄迪",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3801,7 +3849,7 @@
           "note": ""
         },
         {
-          "id": "3596B5BF-C5EB-44AF-81AE-4384117D3EDF",
+          "id": "6C8C7B6B-AAB4-4F7E-AC63-D6AAA82B69F6",
           "name": "毓仁",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3810,7 +3858,7 @@
           "note": ""
         },
         {
-          "id": "3360D7F6-44E9-4DE9-BFC2-5E9E62C5A4F4",
+          "id": "D1A11025-A3F6-4FD0-B219-B2531C19E03B",
           "name": "秀妙女兒",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3819,7 +3867,7 @@
           "note": ""
         },
         {
-          "id": "12504B00-7A5A-4278-B2D2-27640FC95497",
+          "id": "8CDE17A1-A086-48F1-B6CB-9186C6140428",
           "name": "爸爸",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3828,7 +3876,7 @@
           "note": ""
         },
         {
-          "id": "940F6CA6-576E-4425-8559-BAB674D0E063",
+          "id": "4FAF0B8E-82CB-48B8-BB83-904D26BB86D7",
           "name": "二妹女兒",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3837,7 +3885,7 @@
           "note": ""
         },
         {
-          "id": "9F4A84F9-D48B-4FD0-8E3F-B775AB088648",
+          "id": "690291EE-6C16-4411-B549-A5CA1B2965B8",
           "name": "三妹女兒",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3846,7 +3894,7 @@
           "note": ""
         },
         {
-          "id": "6344A9BA-B3BB-4D35-9579-30D62B6E0395",
+          "id": "2B696328-574A-411C-AB6D-E92BBC05EAC8",
           "name": "三妹兒子",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3855,7 +3903,7 @@
           "note": ""
         },
         {
-          "id": "B7C2B77B-BF2D-4608-A706-64C367C43134",
+          "id": "A61FBC7E-CA21-4B95-9C0F-D0BF21EBBC31",
           "name": "太文兒子",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3866,14 +3914,14 @@
       ]
     },
     {
-      "id": "C20D4266-5DBF-4EF2-A14B-526E8910E815",
+      "id": "7FD7E069-64D6-4578-80A1-1BCCBFB95C46",
       "rocYear": 115,
       "title": "115年度春節送禮",
       "kind": "春節送禮",
       "targetAmount": 0,
       "items": [
         {
-          "id": "4D733045-1F4D-4C0A-B739-596AE802D190",
+          "id": "D4CBA7FD-B8BA-4340-9F2E-E6DD95D7033B",
           "name": "大姊",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3882,7 +3930,7 @@
           "note": ""
         },
         {
-          "id": "210DC3AE-972B-47D3-A0EB-0D267A65CF3C",
+          "id": "9702929F-3122-45F0-8AFB-DD79067786D2",
           "name": "二姊",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3891,7 +3939,7 @@
           "note": ""
         },
         {
-          "id": "FEA47A1B-CB48-4438-B02E-8037E2698841",
+          "id": "8EACB720-211A-474A-820A-D00DC1161C19",
           "name": "三姊",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3900,7 +3948,7 @@
           "note": ""
         },
         {
-          "id": "B6EB38FC-4AA8-43D6-915D-1CC51A976ECE",
+          "id": "9EC6379D-186F-41D5-B82D-786B4AC8A6CB",
           "name": "大嫂",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3909,7 +3957,7 @@
           "note": ""
         },
         {
-          "id": "4AD71779-B5E5-4501-A501-7669D4C6696B",
+          "id": "A67B3612-ED7E-43A4-A745-89184B1950A8",
           "name": "涓瑜大妹",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3918,7 +3966,7 @@
           "note": ""
         },
         {
-          "id": "CED3C927-A615-4960-88E1-E517351826CD",
+          "id": "F2FD02E3-4506-4A06-9738-3F9BF568815A",
           "name": "涓瑜二妹",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3927,7 +3975,7 @@
           "note": ""
         },
         {
-          "id": "0F0C4C23-32A7-422B-8DE3-25E9D0F485C5",
+          "id": "B88AABF4-FA8B-4BE3-92EA-DE8B0EFAB259",
           "name": "涓瑜爸爸",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3936,7 +3984,7 @@
           "note": ""
         },
         {
-          "id": "1A399632-DC92-4B93-B29B-4CEDE82FD544",
+          "id": "1F247245-2A49-48A5-8300-AFE09C1AD37F",
           "name": "涓瑜姑姑",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3945,7 +3993,7 @@
           "note": ""
         },
         {
-          "id": "8C5A9FFF-9013-48CD-A420-9186A03B0AA7",
+          "id": "F8B892EE-61D1-40F4-83B7-18786951E07D",
           "name": "Mandy 英文家教",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3954,7 +4002,7 @@
           "note": ""
         },
         {
-          "id": "3284D0CA-37A3-4E36-9AEE-B86ABB5013DA",
+          "id": "0E3008BD-FE74-4B97-AA2D-A4000054D488",
           "name": "陳逸君",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3963,7 +4011,7 @@
           "note": ""
         },
         {
-          "id": "1C4FC5DC-60BB-459D-91A7-3BC0A1515833",
+          "id": "277E2810-000C-408D-868A-46820CDDB992",
           "name": "小翠",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3972,7 +4020,7 @@
           "note": ""
         },
         {
-          "id": "4EB6321E-F120-41B0-B9B5-B188E2DD8F5D",
+          "id": "37B8F25E-48CB-45EB-AF81-69909C91683C",
           "name": "家具行",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3981,7 +4029,7 @@
           "note": ""
         },
         {
-          "id": "D16B9361-DDD8-4C48-9FE2-16BCC62E63CB",
+          "id": "CA8EC844-C96E-4AAB-A202-161A848567B0",
           "name": "孟翰",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3990,7 +4038,7 @@
           "note": ""
         },
         {
-          "id": "2FA639E4-957C-4683-80A6-36F790964F34",
+          "id": "0406AD11-411E-44FA-94BF-090CE90EE6B9",
           "name": "momo 家",
           "itemDetail": "",
           "quantity": 1.0,
@@ -3999,7 +4047,7 @@
           "note": "備用"
         },
         {
-          "id": "96B6846C-C608-40E0-97F6-B36011ACB401",
+          "id": "A41CE7C1-D14A-4505-919D-E5F95BF63A29",
           "name": "兆宸爸",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4008,7 +4056,7 @@
           "note": "備用"
         },
         {
-          "id": "976BAFB7-7675-4023-8A2D-839EBD55A6CE",
+          "id": "991B7BBC-B7F5-40AD-A9E3-6AE1A5608457",
           "name": "睿宇爸",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4017,7 +4065,7 @@
           "note": "備用"
         },
         {
-          "id": "BACE6A62-A837-47F1-B770-F6DC4FC0D395",
+          "id": "926E50E7-372A-4442-8C57-C102086A544A",
           "name": "昕睿爸",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4026,7 +4074,7 @@
           "note": "備用"
         },
         {
-          "id": "BF09DD3D-8C17-4727-92C3-AC0422FC1114",
+          "id": "E8844BE6-AB45-4DBE-83D1-1FDA963325B5",
           "name": "郭爸",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4035,7 +4083,7 @@
           "note": "備用"
         },
         {
-          "id": "1A0E50DA-9C78-4C4D-9D5D-FE15B6325192",
+          "id": "E96B035D-3959-4CE1-8261-74FFAED7C4B3",
           "name": "賀呈爸",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4044,7 +4092,7 @@
           "note": ""
         },
         {
-          "id": "A73D0F72-4957-4865-9C80-FBFCFE86025B",
+          "id": "DF447FA4-9B33-4FCC-B4D1-3D71723DAA04",
           "name": "品儒爸",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4053,7 +4101,7 @@
           "note": ""
         },
         {
-          "id": "BD4271F7-204F-4C79-8E37-774D7C27DBEB",
+          "id": "2D79E36E-76C5-4E80-8C69-3B2D27ADCAB6",
           "name": "欣綾姐",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4062,7 +4110,7 @@
           "note": ""
         },
         {
-          "id": "59FF9783-8F18-44E5-B8DE-3A5F0A8E59C7",
+          "id": "28AE713F-6D2D-4B62-A12E-5EE8C8C6C7B5",
           "name": "秋香",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4071,7 +4119,7 @@
           "note": ""
         },
         {
-          "id": "D856583F-5320-4BEE-B00E-FFA729FD0021",
+          "id": "2AFAF6E0-BF92-413C-8E48-67CBA8A45F42",
           "name": "備用",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4080,7 +4128,7 @@
           "note": ""
         },
         {
-          "id": "51B354BB-7CD8-41E1-BB5A-8C10B3DEAA8A",
+          "id": "8B383E14-2E04-4C9D-9757-E5C9EC74F563",
           "name": "自用",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4091,14 +4139,14 @@
       ]
     },
     {
-      "id": "2AFC6688-8FD4-47CF-B2C8-9B6F8283CB5E",
+      "id": "D926C881-F0E1-4823-8ADD-42875893A915",
       "rocYear": 115,
       "title": "115過年支出",
       "kind": "過年支出",
       "targetAmount": 0,
       "items": [
         {
-          "id": "44809EBF-7BFB-4D05-8AFC-49A1A6837CCB",
+          "id": "84F8CBF0-EAFF-49E9-8C06-E40842D2BB66",
           "name": "過年Costco食材",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4107,7 +4155,7 @@
           "note": ""
         },
         {
-          "id": "F3AFD24F-6B1C-42E2-9366-88E2C3061A5A",
+          "id": "99A65497-BCC3-4BB3-96B1-22BD5427EAFF",
           "name": "過年黃昏市場費用",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4116,7 +4164,7 @@
           "note": ""
         },
         {
-          "id": "B0963879-B237-4967-A25B-848A9CBE444E",
+          "id": "B458535A-E2D9-404E-A0B4-52DE291934CB",
           "name": "金紙",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4125,7 +4173,7 @@
           "note": ""
         },
         {
-          "id": "E0FA87EB-D670-46D5-A558-0CD97350557E",
+          "id": "23BC22E9-A61A-4BE8-98AF-4A8116D365FD",
           "name": "初一義大衣服",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4134,7 +4182,7 @@
           "note": ""
         },
         {
-          "id": "1598C110-81B0-4CB8-A42E-AE00A5E152A8",
+          "id": "28E63E0D-B4E6-43C2-A8EA-479979DDDBD0",
           "name": "初二拜拜水果",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4143,7 +4191,7 @@
           "note": ""
         },
         {
-          "id": "5FA29F5C-D141-4F91-8384-90E87C84A583",
+          "id": "EF9A0B48-B981-479A-B6B9-BE1539AE72F8",
           "name": "涓瑜家族聚餐",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4152,7 +4200,7 @@
           "note": ""
         },
         {
-          "id": "17FF2B45-3F6E-428C-859A-C7A5BF228849",
+          "id": "6519FE67-E32B-4FDA-BABC-CD34B50366F2",
           "name": "other",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4163,14 +4211,14 @@
       ]
     },
     {
-      "id": "9CEF857F-3E71-4F03-9BE7-40EE7F158007",
+      "id": "167EEB3D-6B7A-493E-A41D-6B3D50EBD659",
       "rocYear": 116,
       "title": "116補憑證一覽表",
       "kind": "補憑證清單",
-      "targetAmount": 0,
+      "targetAmount": 58215,
       "items": [
         {
-          "id": "F9D8E2FE-FA88-44E2-8D2A-0EEA5E2F5B64",
+          "id": "A1FBB60E-A051-4FC9-A321-5BFB86162CF9",
           "name": "Air Pod pro3",
           "itemDetail": "",
           "quantity": 2.0,
@@ -4179,7 +4227,7 @@
           "note": "2026-01-17"
         },
         {
-          "id": "6B45D9B6-DACE-47C6-9085-9C96804DB49F",
+          "id": "85FF3F3C-232C-4BB4-94FF-E67A9357DF0A",
           "name": "iphone 17",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4188,7 +4236,7 @@
           "note": "2026-01-22"
         },
         {
-          "id": "A352E84A-140D-49E4-97F0-12AD06D012A2",
+          "id": "E81AEA2A-37C3-4B4F-9636-A888678D5603",
           "name": "Fan for Eric",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4197,7 +4245,7 @@
           "note": "46266"
         },
         {
-          "id": "DE9DDB9B-8EAA-466B-83DD-CD1091A76E21",
+          "id": "F3ACAD8B-4095-4774-9E29-D4EC77BCCCE3",
           "name": "Vaccum for Eric",
           "itemDetail": "",
           "quantity": 1.0,
@@ -4228,7 +4276,7 @@
     "withheldBonusTaxRate": 0.05,
     "properties": [
       {
-        "id": "DA6E6606-F041-4C37-8E6E-CD3C1BCA890E",
+        "id": "04C322B9-6B71-49FB-9B78-DA626AEB667F",
         "label": "住家（自住持分1）",
         "usageType": "自住",
         "assessedValue": 1871900,
@@ -4236,7 +4284,7 @@
         "ownershipShare": 0.5
       },
       {
-        "id": "6E289518-EB83-4E9A-855F-CFBE15EBE38A",
+        "id": "CD9CDD7E-2FEB-493C-B112-8AEB925A2D91",
         "label": "非住家營業（持分1）",
         "usageType": "營業",
         "assessedValue": 324200,
@@ -4244,7 +4292,7 @@
         "ownershipShare": 0.5
       },
       {
-        "id": "ED4BAD46-9AEE-454B-9F27-D354691F181F",
+        "id": "064AA7A3-78DA-4BDB-9CF5-CD44E299CD6E",
         "label": "住家（自住持分2）",
         "usageType": "自住",
         "assessedValue": 1871900,
@@ -4252,7 +4300,7 @@
         "ownershipShare": 0.5
       },
       {
-        "id": "6CA5B399-3854-4122-B2E8-CB6BA8BC125C",
+        "id": "63670F1A-0FB1-4294-A8F7-97F617D01E05",
         "label": "非住家營業（持分2）",
         "usageType": "營業",
         "assessedValue": 324200,
@@ -4260,7 +4308,7 @@
         "ownershipShare": 0.5
       },
       {
-        "id": "1ADE8246-72CB-4325-9243-B416347B84D6",
+        "id": "8CC8FBF4-0377-451A-B6CB-81D985C44202",
         "label": "營業店面",
         "usageType": "營業",
         "assessedValue": 495300,
@@ -4268,18 +4316,47 @@
         "ownershipShare": 1.0
       },
       {
-        "id": "D38581CB-332F-48C0-B002-D1AE2282BE32",
+        "id": "D46403BE-6A8B-41C6-A6EF-C8D70890FD27",
         "label": "非自住住宅",
         "usageType": "非自住",
         "assessedValue": 124300,
         "taxRatePercent": 1.2,
         "ownershipShare": 1.0
       }
+    ],
+    "landParcels": [
+      {
+        "id": "D7FE899F-7839-464D-B5F3-E62B73D20ED3",
+        "ownerLabel": "Brian",
+        "usageType": "一般土地",
+        "areaSquareMeters": 11.09,
+        "assessedLandValue": 286777,
+        "taxRatePercent": 1.0,
+        "note": "菜公段五小段0789-0038地號等2筆，總面積57.58平方公尺"
+      },
+      {
+        "id": "1F686919-4781-4C06-A061-5E5E1D78F060",
+        "ownerLabel": "Brian",
+        "usageType": "自用住宅用地",
+        "areaSquareMeters": 46.49,
+        "assessedLandValue": 691920,
+        "taxRatePercent": 0.2,
+        "note": "菜公段五小段0789-0038地號等2筆，總面積57.58平方公尺"
+      },
+      {
+        "id": "A06FB5B4-6B2F-4FCA-9699-429ECCA4FF5E",
+        "ownerLabel": "Jany",
+        "usageType": "自用住宅用地",
+        "areaSquareMeters": 46.49,
+        "assessedLandValue": 691920,
+        "taxRatePercent": 0.2,
+        "note": "菜公段五小段0789-0038地號等1筆，總面積46.50平方公尺"
+      }
     ]
   },
   "bonusHistory": [
     {
-      "id": "02309805-8225-4A63-8276-B17255760D44",
+      "id": "10099BCF-4535-4466-80B3-B1B46B8FDD61",
       "rocYear": 86,
       "date": "1997-02-05T00:00:00Z",
       "grossAmount": 61220,
@@ -4287,7 +4364,7 @@
       "note": ""
     },
     {
-      "id": "EB14717E-BE94-494D-988F-6D5AA1709FA4",
+      "id": "7DD207D7-1B2A-484D-B5D0-3D83287D69F8",
       "rocYear": 87,
       "date": "1998-02-01T00:00:00Z",
       "grossAmount": 170010,
@@ -4295,7 +4372,7 @@
       "note": "概估"
     },
     {
-      "id": "FCDF3878-9A1E-48A1-BEA6-0051C2D8DAFF",
+      "id": "16B0B9AC-F52E-4FA0-8573-0908EC38B2C5",
       "rocYear": 88,
       "date": "1999-02-21T00:00:00Z",
       "grossAmount": 278800,
@@ -4303,7 +4380,7 @@
       "note": ""
     },
     {
-      "id": "8CF1DAB3-9780-407C-BD1E-A47FE249A7D3",
+      "id": "178CDF98-5304-4AB7-996E-DE9D328454A7",
       "rocYear": 89,
       "date": "2000-02-03T00:00:00Z",
       "grossAmount": 278800,
@@ -4311,7 +4388,7 @@
       "note": ""
     },
     {
-      "id": "0C0B61D3-671E-4BB1-8A9C-BA96DF0E5782",
+      "id": "EC382637-2275-4CCA-976D-292947D39829",
       "rocYear": 90,
       "date": "2001-01-19T00:00:00Z",
       "grossAmount": 281768,
@@ -4319,7 +4396,7 @@
       "note": ""
     },
     {
-      "id": "784A7EC5-6ACA-450B-92A5-C6BBBFEC89B6",
+      "id": "761D0460-DF93-42F0-92AF-33DD54709207",
       "rocYear": 91,
       "date": "2002-02-07T00:00:00Z",
       "grossAmount": 77179,
@@ -4327,7 +4404,7 @@
       "note": ""
     },
     {
-      "id": "3EBEA729-7E39-490B-AA06-34274B868494",
+      "id": "CCF65551-2037-42C5-9F28-54F443046AC9",
       "rocYear": 92,
       "date": "2003-02-01T00:00:00Z",
       "grossAmount": 132837,
@@ -4335,7 +4412,7 @@
       "note": "概估"
     },
     {
-      "id": "787D9B5E-540C-4BCA-9D1A-11F344ABBEDB",
+      "id": "6468A077-8916-47DF-9738-C25F70A13F86",
       "rocYear": 93,
       "date": "2004-01-20T00:00:00Z",
       "grossAmount": 188495,
@@ -4343,7 +4420,7 @@
       "note": ""
     },
     {
-      "id": "9BDC576F-A3F9-411F-94AA-482BC3F1C781",
+      "id": "3DDF6C46-FCB2-4426-B65C-704CE9F322CC",
       "rocYear": 94,
       "date": "2005-02-05T00:00:00Z",
       "grossAmount": 338400,
@@ -4351,7 +4428,7 @@
       "note": ""
     },
     {
-      "id": "D0D1C8C9-70CC-41E8-BCB3-18DFB2E19677",
+      "id": "0408F07C-EF9D-469D-8741-6B79546D1643",
       "rocYear": 95,
       "date": "2006-01-26T00:00:00Z",
       "grossAmount": 288926,
@@ -4359,7 +4436,7 @@
       "note": ""
     },
     {
-      "id": "EEE85DB2-FE60-4D83-A5F7-88D280997514",
+      "id": "8DC3C27C-B1A0-473D-B399-27C4044520D2",
       "rocYear": 96,
       "date": "2007-02-16T00:00:00Z",
       "grossAmount": 596653,
@@ -4367,7 +4444,7 @@
       "note": ""
     },
     {
-      "id": "917B1FB8-D736-4A82-978A-462FF0648797",
+      "id": "39756C79-5266-4518-AD96-BD54380E0F7F",
       "rocYear": 97,
       "date": "2008-02-19T00:00:00Z",
       "grossAmount": 603579,
@@ -4375,7 +4452,7 @@
       "note": ""
     },
     {
-      "id": "91F4EC7B-4C9A-449C-B530-3F4C2E782E06",
+      "id": "8F478135-94E4-4E7F-A9E4-6A892ECAA77F",
       "rocYear": 98,
       "date": "2009-01-23T00:00:00Z",
       "grossAmount": 263158,
@@ -4383,7 +4460,7 @@
       "note": ""
     },
     {
-      "id": "0140E488-21CA-4B9B-BC30-DD2DD27E7CB9",
+      "id": "F90AE732-4F6A-4B22-B467-8D62A722FA43",
       "rocYear": 99,
       "date": "2010-02-12T00:00:00Z",
       "grossAmount": 391584,
@@ -4391,7 +4468,7 @@
       "note": ""
     },
     {
-      "id": "F6E11B8B-2D11-42A4-957A-2C28FAF21257",
+      "id": "6FF73B47-23BC-439E-A7C1-26EA4E3E6406",
       "rocYear": 100,
       "date": "2011-02-01T00:00:00Z",
       "grossAmount": 306499,
@@ -4399,7 +4476,7 @@
       "note": ""
     },
     {
-      "id": "0C88683E-D090-4670-98F4-40F12E1310C0",
+      "id": "B3C11FF9-006E-4BB3-9707-7E6BD3BFFB13",
       "rocYear": 101,
       "date": "2012-01-20T00:00:00Z",
       "grossAmount": 767112,
@@ -4407,7 +4484,7 @@
       "note": ""
     },
     {
-      "id": "01921D7A-68BB-448D-826D-E22F0815BB01",
+      "id": "00B85C04-0BD5-41ED-8D02-9FA18F426A0F",
       "rocYear": 102,
       "date": "2013-02-08T00:00:00Z",
       "grossAmount": 757054,
@@ -4415,7 +4492,7 @@
       "note": ""
     },
     {
-      "id": "7DAEF43F-4984-4097-9C43-14834876807D",
+      "id": "73742365-CE52-403F-910B-C68F9D879B65",
       "rocYear": 103,
       "date": "2014-01-28T00:00:00Z",
       "grossAmount": 642382,
@@ -4423,7 +4500,7 @@
       "note": ""
     },
     {
-      "id": "7DC7A173-1605-4171-81C7-6B903B4C1BC2",
+      "id": "79AA8259-BEBA-488E-8AFF-B84FD0DB59BA",
       "rocYear": 105,
       "date": "2016-02-05T00:00:00Z",
       "grossAmount": 2116336,
@@ -4431,7 +4508,7 @@
       "note": ""
     },
     {
-      "id": "79B469E3-A1CF-4BE6-A1A9-A4A8F1709A7A",
+      "id": "447B39AC-AF00-4BA5-8C56-29630E444038",
       "rocYear": 106,
       "date": "2017-01-26T00:00:00Z",
       "grossAmount": 2248591,
@@ -4439,7 +4516,7 @@
       "note": ""
     },
     {
-      "id": "22D6686F-B270-4A00-8AFE-E2EEFAEF2081",
+      "id": "835226D3-DFDF-4A3D-8269-F6EEAF2D626E",
       "rocYear": 107,
       "date": "2018-02-14T00:00:00Z",
       "grossAmount": 2676640,
@@ -4447,7 +4524,7 @@
       "note": ""
     },
     {
-      "id": "1B06374F-055D-4ADB-8BCF-E6A503FE4944",
+      "id": "8E6BD2BD-87C3-4E76-819A-D317728D1CC8",
       "rocYear": 108,
       "date": "2019-02-01T00:00:00Z",
       "grossAmount": 2371980,
@@ -4455,7 +4532,7 @@
       "note": ""
     },
     {
-      "id": "64F3AEC3-36B7-4FD2-907E-3345AD570B7B",
+      "id": "FA526DE5-1AD4-43B4-9987-B9B481BE571C",
       "rocYear": 109,
       "date": "2020-01-22T00:00:00Z",
       "grossAmount": 1187937,
@@ -4463,7 +4540,7 @@
       "note": ""
     },
     {
-      "id": "155FBDB2-3062-4B1F-86CA-D194606D19C1",
+      "id": "57ACB8D9-5802-465B-B990-F08325E4E5F1",
       "rocYear": 110,
       "date": "2021-02-09T00:00:00Z",
       "grossAmount": 1065873,
@@ -4471,7 +4548,7 @@
       "note": ""
     },
     {
-      "id": "73535FAC-57F9-4530-8E8A-2CEE2516122B",
+      "id": "5509F292-77A7-4511-8032-852BC7EDCD2A",
       "rocYear": 111,
       "date": "2022-01-28T00:00:00Z",
       "grossAmount": 2043385,
@@ -4479,7 +4556,7 @@
       "note": ""
     },
     {
-      "id": "A012EA5C-AB17-44A6-9AA3-341862D30A1E",
+      "id": "722C6C54-EDB7-4B5B-A273-62EBF0413774",
       "rocYear": 112,
       "date": "2023-01-19T00:00:00Z",
       "grossAmount": 2779042,
@@ -4487,7 +4564,7 @@
       "note": ""
     },
     {
-      "id": "F3EE087D-A63E-4B23-9113-C3FD42DD30DD",
+      "id": "395436E6-A02F-4FC7-90AC-9FA59B4F3A50",
       "rocYear": 113,
       "date": "2024-02-07T00:00:00Z",
       "grossAmount": 5808950,
@@ -4495,7 +4572,7 @@
       "note": ""
     },
     {
-      "id": "6EDAE435-49E4-4C37-9A49-AC56448212A1",
+      "id": "07E632F5-5617-4EA3-B4BE-DB98D64387FD",
       "rocYear": 114,
       "date": "2025-01-24T00:00:00Z",
       "grossAmount": 5586389,
@@ -4503,7 +4580,7 @@
       "note": "34248359"
     },
     {
-      "id": "94E9D420-25D2-4448-AC8D-DA1EC434EB43",
+      "id": "798773E6-B857-4D95-9FC8-935F8F4864FE",
       "rocYear": 115,
       "date": "2026-02-13T00:00:00Z",
       "grossAmount": 3085179,
