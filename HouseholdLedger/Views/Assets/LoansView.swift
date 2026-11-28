@@ -221,6 +221,7 @@ private struct LoanEditorSheet: View {
                             passbookBalance: passbookBalance,
                             pendingTransfer: pendingTransfer,
                             extraPrepayments: existing?.extraPrepayments ?? [],
+                            rateHistory: existing?.rateHistory ?? [],
                             note: note
                         )
                         onSave(loan)

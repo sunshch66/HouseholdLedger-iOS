@@ -249,35 +249,66 @@ def parse_loan_sheet(rows_dict, title, bank_name):
     def get_l(r):
         return to_float(rows_dict.get(r, {}).get("L"))
 
+    principal = round(get_l(7))
+    total_months = int(get_l(13) or 360)
+
     prepayments = []
+    rate_history = []
+    last_period = 0
+    last_rate = None
+
     for ridx, r in sorted(rows_dict.items()):
         if ridx < 6:
             continue
+        b_raw = str(r.get("B", "")).strip()
+        is_period_row = bool(re.match(r"^\d+$", b_raw))
+        if is_period_row:
+            p = int(b_raw)
+            if 1 <= p <= total_months:
+                last_period = p
+                rate_val = to_float(r.get("C"), 0.0)
+                if rate_val > 0 and (last_rate is None or abs(rate_val - last_rate) > 1e-6):
+                    rate_history.append({
+                        "id": str(uuid.uuid4()).upper(),
+                        "fromPeriod": p,
+                        "annualRate": round(rate_val, 6),
+                    })
+                    last_rate = rate_val
+
+        # Stop before summary rows after final period (e.g., R376/R377 summary sums)
         extra = to_float(r.get("H"))
-        if extra > 0:
-            period = int(to_float(r.get("B"), max(1, ridx - 5)))
+        if extra > 0 and 1 <= last_period <= total_months and extra < principal * 0.55:
+            # Skip summary totals at the very end when there's no date AND period is already at total_months
+            if last_period >= total_months and not r.get("D"):
+                continue
+            note_text = str(r.get("J", "")).strip()
+            if not note_text and isinstance(r.get("I"), str) and not r.get("I").replace(".", "", 1).isdigit():
+                note_text = r.get("I").strip()
             prepayments.append({
                 "id": str(uuid.uuid4()).upper(),
-                "periodNumber": max(1, period),
+                "periodNumber": max(1, last_period),
                 "amount": round(extra),
-                "note": str(r.get("J", "提前還本")).strip() or "提前還本",
+                "note": note_text or "提前還本",
             })
+
+    actual_rate = get_l(21) or (rate_history[-1]["annualRate"] if rate_history else get_l(12))
 
     return {
         "id": str(uuid.uuid4()).upper(),
         "name": title,
         "bankName": bank_name,
-        "principal": round(get_l(7)),
+        "principal": principal,
         "originationFee": round(get_l(8)),
-        "year1Rate": get_l(9) or 0.02,
-        "year2Rate": get_l(10) or get_l(9) or 0.02,
-        "year3PlusRate": get_l(12) or get_l(9) or 0.022,
-        "totalMonths": int(get_l(13) or 360),
+        "year1Rate": get_l(9) or actual_rate or 0.02,
+        "year2Rate": get_l(10) or get_l(9) or actual_rate or 0.02,
+        "year3PlusRate": round(actual_rate, 6) if actual_rate else (get_l(12) or 0.022),
+        "totalMonths": total_months,
         "graceMonths": int(get_l(15) or 0),
         "startDate": excel_serial_to_iso(rows_dict.get(16, {}).get("L"), 113, 1),
         "passbookBalance": round(to_float(rows_dict.get(3, {}).get("F"))),
         "pendingTransfer": round(to_float(rows_dict.get(3, {}).get("G")) + to_float(rows_dict.get(3, {}).get("H"))),
         "extraPrepayments": prepayments,
+        "rateHistory": rate_history,
         "note": str(rows_dict.get(2, {}).get("D", "")).strip(),
     }
 
@@ -493,7 +524,7 @@ def convert_workbook(xlsm_path):
     return {
         "version": 1,
         "exportedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "selectedROCYear": 116 if "116" in sheets else 115,
+        "selectedROCYear": 115 if "115" in sheets else 116,
         "entries": entries,
         "assumptions": assumptions,
         "allowances": allowances,

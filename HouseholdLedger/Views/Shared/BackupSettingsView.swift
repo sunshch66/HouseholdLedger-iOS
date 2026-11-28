@@ -117,10 +117,17 @@ struct BackupSettingsView: View {
 
                 Section("資料工具") {
                     Button {
-                        store.loadSampleData()
-                        statusMessage = "已重新載入去識別化範例資料。"
+                        store.reloadInitialSeedData()
+                        statusMessage = "已重新載入內建的 115／116 年與房貸初始資料。"
                     } label: {
-                        Label("載入去識別化範例資料", systemImage: "sparkles.rectangle.stack")
+                        Label("重新載入內建初始帳本（115／116／房貸）", systemImage: "arrow.counterclockwise.circle")
+                    }
+
+                    Button {
+                        store.loadSampleData()
+                        statusMessage = "已載入去識別化範例資料。"
+                    } label: {
+                        Label("載入範例示範資料", systemImage: "sparkles.rectangle.stack")
                     }
 
                     Button(role: .destructive) {

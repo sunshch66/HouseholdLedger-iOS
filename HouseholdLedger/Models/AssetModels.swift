@@ -9,6 +9,12 @@ struct LoanExtraPrepayment: Identifiable, Codable, Hashable {
     var note: String = ""
 }
 
+struct LoanRateStep: Identifiable, Codable, Hashable {
+    var id: UUID = UUID()
+    var fromPeriod: Int
+    var annualRate: Double
+}
+
 struct MortgageLoan: Identifiable, Codable, Hashable {
     var id: UUID = UUID()
     var name: String
@@ -24,6 +30,7 @@ struct MortgageLoan: Identifiable, Codable, Hashable {
     var passbookBalance: Double    // 存摺餘額
     var pendingTransfer: Double    // 待匯入 / 週轉總額
     var extraPrepayments: [LoanExtraPrepayment] = []
+    var rateHistory: [LoanRateStep] = []
     var note: String = ""
 }
 

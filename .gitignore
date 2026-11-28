@@ -25,12 +25,13 @@ xcuserdata/
 *.dSYM
 .swiftpm/
 
-# Personal financial data protection (DO NOT commit real spreadsheets or backups)
+# Personal financial data protection (keep bundled private repo seed, ignore raw Excel & ad-hoc exports)
 *.xlsm
 *.xlsx
 *.csv
 *backup*.json
 !HouseholdLedger/Assets.xcassets/**/*.json
+!HouseholdLedger/InitialSeedData.json
 
 # Python cache
 __pycache__/

@@ -88,6 +88,8 @@ final class HouseholdStore {
         if let data = try? Data(contentsOf: Self.storageURL),
            let decoded = try? Self.jsonDecoder.decode(HouseholdSnapshot.self, from: data) {
             initial = decoded
+        } else if let seed = Self.loadBundledSeedSnapshot() {
+            initial = seed
         } else {
             initial = SampleDataFactory.makeSampleSnapshot()
         }
@@ -176,6 +178,23 @@ final class HouseholdStore {
 
             save()
             return newEntries.count
+        }
+    }
+
+    static func loadBundledSeedSnapshot() -> HouseholdSnapshot? {
+        guard let url = Bundle.main.url(forResource: "InitialSeedData", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let decoded = try? Self.jsonDecoder.decode(HouseholdSnapshot.self, from: data) else {
+            return nil
+        }
+        return decoded
+    }
+
+    func reloadInitialSeedData() {
+        if let seed = Self.loadBundledSeedSnapshot() {
+            applySnapshot(seed)
+        } else {
+            loadSampleData()
         }
     }
 

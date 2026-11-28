@@ -97,12 +97,16 @@ enum FinancialCalculators {
         var totalInterest: Double = 0
         var totalRepayment: Double = 0
 
+        let sortedRates = loan.rateHistory.sorted { $0.fromPeriod < $1.fromPeriod }
+
         for period in 1...totalMonths {
             if remaining <= 0.5 { break }
 
             let paymentDate = cal.date(byAdding: .month, value: period - 1, to: loan.startDate) ?? loan.startDate
             let annualRate: Double
-            if period <= 12 {
+            if let matched = sortedRates.last(where: { $0.fromPeriod <= period }) {
+                annualRate = matched.annualRate
+            } else if period <= 12 {
                 annualRate = loan.year1Rate
             } else if period <= 24 {
                 annualRate = loan.year2Rate

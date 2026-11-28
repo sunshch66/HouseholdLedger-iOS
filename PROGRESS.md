@@ -17,9 +17,9 @@
   - **Swift Charts**（`AreaMark`、`LineMark`、`BarMark`、`SectorMark` 圓環圖）
   - **本機資料持久化**：`Codable` JSON 存於 App `Documents/household_ledger_v1.json`（ISO-8601 日期格式），主題偏好存於 `UserDefaults`
   - **匯入／匯出**：原生 `.fileExporter` / `.fileImporter`（`JSONExportDocument`、`CSVExportDocument` 含 UTF-8 BOM）
-- **隱私原則**：
-  - 專案原始碼與預設 `SampleDataFactory.swift` **完全去識別化**（不含使用者真實姓名或財務數字）。
-  - 使用者的真實 `.xlsm` 檔案需透過 `scripts/excel_to_app_json.py` 在本機轉成 JSON 後匯入 iPhone App；`.gitignore` 已強制排除 `*.xlsm`、`*.xlsx`、`*backup*.json`。
+- **隱私與初始資料**：
+  - 此 GitHub 倉庫為 **Private 私有倉庫**。依使用者要求，已將「家用記帳-1151109.xlsm」轉換為 `HouseholdLedger/InitialSeedData.json` 並內建至 App Bundle Resources 中（首次啟動自動載入 **115 年記帳、116 年預估收支、主房貸與三信增貸含歷史利率與提前還本、115 年每月零花、ETF 持股配息、年節清單、116 繳稅預估、歷年年終與勞保勞退資料**）。
+  - **請維持此倉庫為 Private，勿改為 Public**；`.gitignore` 仍持續排除原始 `.xlsm`、`.xlsx` 與臨時備份檔。
 
 ---
 
