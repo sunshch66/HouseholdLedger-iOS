@@ -1,0 +1,420 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000010000000000000001 /* HouseholdLedgerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000001 /* HouseholdLedgerApp.swift */; };
+		B00000010000000000000002 /* LedgerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000002 /* LedgerModels.swift */; };
+		B00000010000000000000003 /* AssetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000003 /* AssetModels.swift */; };
+		B00000010000000000000004 /* SpecialListModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000004 /* SpecialListModels.swift */; };
+		B00000010000000000000005 /* PlanningModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000005 /* PlanningModels.swift */; };
+		B00000010000000000000006 /* FinancialCalculators.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000006 /* FinancialCalculators.swift */; };
+		B00000010000000000000007 /* SampleDataFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000007 /* SampleDataFactory.swift */; };
+		B00000010000000000000008 /* HouseholdStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000008 /* HouseholdStore.swift */; };
+		B00000010000000000000009 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000009 /* Formatters.swift */; };
+		B00000010000000000000010 /* BackupSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000010 /* BackupSettingsView.swift */; };
+		B00000010000000000000011 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000011 /* ContentView.swift */; };
+		B00000010000000000000012 /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000012 /* OverviewView.swift */; };
+		B00000010000000000000013 /* LedgerHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000013 /* LedgerHubView.swift */; };
+		B00000010000000000000014 /* CashflowLedgerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000014 /* CashflowLedgerView.swift */; };
+		B00000010000000000000015 /* AllowanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000015 /* AllowanceView.swift */; };
+		B00000010000000000000016 /* AssetsHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000016 /* AssetsHubView.swift */; };
+		B00000010000000000000017 /* LoansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000017 /* LoansView.swift */; };
+		B00000010000000000000018 /* ETFPortfolioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000018 /* ETFPortfolioView.swift */; };
+		B00000010000000000000019 /* SpecialListsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000019 /* SpecialListsView.swift */; };
+		B00000010000000000000020 /* PlanningHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000020 /* PlanningHubView.swift */; };
+		B00000010000000000000021 /* TaxEstimatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000021 /* TaxEstimatorView.swift */; };
+		B00000010000000000000022 /* BonusHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000022 /* BonusHistoryView.swift */; };
+		B00000010000000000000023 /* RetirementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000023 /* RetirementView.swift */; };
+		B00000010000000000000024 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000010000000000000024 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000010000000000000001 /* HouseholdLedger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HouseholdLedger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000010000000000000001 /* HouseholdLedgerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseholdLedgerApp.swift; sourceTree = "<group>"; };
+		F00000010000000000000002 /* LedgerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerModels.swift; sourceTree = "<group>"; };
+		F00000010000000000000003 /* AssetModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetModels.swift; sourceTree = "<group>"; };
+		F00000010000000000000004 /* SpecialListModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpecialListModels.swift; sourceTree = "<group>"; };
+		F00000010000000000000005 /* PlanningModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanningModels.swift; sourceTree = "<group>"; };
+		F00000010000000000000006 /* FinancialCalculators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinancialCalculators.swift; sourceTree = "<group>"; };
+		F00000010000000000000007 /* SampleDataFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleDataFactory.swift; sourceTree = "<group>"; };
+		F00000010000000000000008 /* HouseholdStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseholdStore.swift; sourceTree = "<group>"; };
+		F00000010000000000000009 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		F00000010000000000000010 /* BackupSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupSettingsView.swift; sourceTree = "<group>"; };
+		F00000010000000000000011 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F00000010000000000000012 /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		F00000010000000000000013 /* LedgerHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerHubView.swift; sourceTree = "<group>"; };
+		F00000010000000000000014 /* CashflowLedgerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CashflowLedgerView.swift; sourceTree = "<group>"; };
+		F00000010000000000000015 /* AllowanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllowanceView.swift; sourceTree = "<group>"; };
+		F00000010000000000000016 /* AssetsHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssetsHubView.swift; sourceTree = "<group>"; };
+		F00000010000000000000017 /* LoansView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoansView.swift; sourceTree = "<group>"; };
+		F00000010000000000000018 /* ETFPortfolioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ETFPortfolioView.swift; sourceTree = "<group>"; };
+		F00000010000000000000019 /* SpecialListsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpecialListsView.swift; sourceTree = "<group>"; };
+		F00000010000000000000020 /* PlanningHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanningHubView.swift; sourceTree = "<group>"; };
+		F00000010000000000000021 /* TaxEstimatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaxEstimatorView.swift; sourceTree = "<group>"; };
+		F00000010000000000000022 /* BonusHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonusHistoryView.swift; sourceTree = "<group>"; };
+		F00000010000000000000023 /* RetirementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetirementView.swift; sourceTree = "<group>"; };
+		F00000010000000000000024 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D00000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000010000000000000000 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				G00000010000000000000001 /* HouseholdLedger */,
+				G00000010000000000000099 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000010000000000000001 /* HouseholdLedger */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000001 /* HouseholdLedgerApp.swift */,
+				G00000010000000000000002 /* Models */,
+				G00000010000000000000003 /* Engine */,
+				G00000010000000000000004 /* Store */,
+				G00000010000000000000005 /* Views */,
+				F00000010000000000000024 /* Assets.xcassets */,
+			);
+			path = HouseholdLedger;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000002 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000002 /* LedgerModels.swift */,
+				F00000010000000000000003 /* AssetModels.swift */,
+				F00000010000000000000004 /* SpecialListModels.swift */,
+				F00000010000000000000005 /* PlanningModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000003 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000006 /* FinancialCalculators.swift */,
+				F00000010000000000000007 /* SampleDataFactory.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000004 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000008 /* HouseholdStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000011 /* ContentView.swift */,
+				G00000010000000000000006 /* Shared */,
+				G00000010000000000000007 /* Overview */,
+				G00000010000000000000008 /* Ledger */,
+				G00000010000000000000009 /* Assets */,
+				G00000010000000000000010 /* Lists */,
+				G00000010000000000000011 /* Planning */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000006 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000009 /* Formatters.swift */,
+				F00000010000000000000010 /* BackupSettingsView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000007 /* Overview */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000012 /* OverviewView.swift */,
+			);
+			path = Overview;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000008 /* Ledger */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000013 /* LedgerHubView.swift */,
+				F00000010000000000000014 /* CashflowLedgerView.swift */,
+				F00000010000000000000015 /* AllowanceView.swift */,
+			);
+			path = Ledger;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000009 /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000016 /* AssetsHubView.swift */,
+				F00000010000000000000017 /* LoansView.swift */,
+				F00000010000000000000018 /* ETFPortfolioView.swift */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000010 /* Lists */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000019 /* SpecialListsView.swift */,
+			);
+			path = Lists;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000011 /* Planning */ = {
+			isa = PBXGroup;
+			children = (
+				F00000010000000000000020 /* PlanningHubView.swift */,
+				F00000010000000000000021 /* TaxEstimatorView.swift */,
+				F00000010000000000000022 /* BonusHistoryView.swift */,
+				F00000010000000000000023 /* RetirementView.swift */,
+			);
+			path = Planning;
+			sourceTree = "<group>";
+		};
+		G00000010000000000000099 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000010000000000000001 /* HouseholdLedger.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000010000000000000001 /* HouseholdLedger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000010000000000000002 /* Build configuration list for PBXNativeTarget "HouseholdLedger" */;
+			buildPhases = (
+				S00000010000000000000001 /* Sources */,
+				D00000010000000000000001 /* Frameworks */,
+				R00000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HouseholdLedger;
+			productName = HouseholdLedger;
+			productReference = A00000010000000000000001 /* HouseholdLedger.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					T00000010000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = C00000010000000000000001 /* Build configuration list for PBXProject "HouseholdLedger" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hant",
+				Base,
+			);
+			mainGroup = G00000010000000000000000 /* Root */;
+			productRefGroup = G00000010000000000000099 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00000010000000000000001 /* HouseholdLedger */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R00000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000010000000000000024 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S00000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000010000000000000001 /* HouseholdLedgerApp.swift in Sources */,
+				B00000010000000000000002 /* LedgerModels.swift in Sources */,
+				B00000010000000000000003 /* AssetModels.swift in Sources */,
+				B00000010000000000000004 /* SpecialListModels.swift in Sources */,
+				B00000010000000000000005 /* PlanningModels.swift in Sources */,
+				B00000010000000000000006 /* FinancialCalculators.swift in Sources */,
+				B00000010000000000000007 /* SampleDataFactory.swift in Sources */,
+				B00000010000000000000008 /* HouseholdStore.swift in Sources */,
+				B00000010000000000000009 /* Formatters.swift in Sources */,
+				B00000010000000000000010 /* BackupSettingsView.swift in Sources */,
+				B00000010000000000000011 /* ContentView.swift in Sources */,
+				B00000010000000000000012 /* OverviewView.swift in Sources */,
+				B00000010000000000000013 /* LedgerHubView.swift in Sources */,
+				B00000010000000000000014 /* CashflowLedgerView.swift in Sources */,
+				B00000010000000000000015 /* AllowanceView.swift in Sources */,
+				B00000010000000000000016 /* AssetsHubView.swift in Sources */,
+				B00000010000000000000017 /* LoansView.swift in Sources */,
+				B00000010000000000000018 /* ETFPortfolioView.swift in Sources */,
+				B00000010000000000000019 /* SpecialListsView.swift in Sources */,
+				B00000010000000000000020 /* PlanningHubView.swift in Sources */,
+				B00000010000000000000021 /* TaxEstimatorView.swift in Sources */,
+				B00000010000000000000022 /* BonusHistoryView.swift in Sources */,
+				B00000010000000000000023 /* RetirementView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E00000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E00000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E00000010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "家庭理財記帳";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.householdledger.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E00000010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "家庭理財記帳";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.householdledger.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000010000000000000001 /* Build configuration list for PBXProject "HouseholdLedger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000010000000000000001 /* Debug */,
+				E00000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000010000000000000002 /* Build configuration list for PBXNativeTarget "HouseholdLedger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E00000010000000000000003 /* Debug */,
+				E00000010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P00000010000000000000001 /* Project object */;
+}
