@@ -5,6 +5,7 @@ struct CashflowLedgerView: View {
 
     @State private var selectedMonth: Int = 0 // 0 = 全年
     @State private var selectedKindFilter: CashflowKind? = nil
+    @State private var statusFilter: Int = 0 // 0 = 全部, 1 = 僅實際, 2 = 僅預估
     @State private var searchText: String = ""
 
     @State private var editingEntry: CashflowEntry? = nil
@@ -18,6 +19,8 @@ struct CashflowLedgerView: View {
                 guard entry.rocYear == store.selectedROCYear else { return false }
                 if selectedMonth != 0 && entry.month != selectedMonth { return false }
                 if let kind = selectedKindFilter, entry.kind != kind { return false }
+                if statusFilter == 1 && entry.isEstimate { return false }
+                if statusFilter == 2 && !entry.isEstimate { return false }
                 if !searchText.trimmingCharacters(in: .whitespaces).isEmpty {
                     let q = searchText.lowercased()
                     let matchTitle = entry.title.lowercased().contains(q)
@@ -62,6 +65,19 @@ struct CashflowLedgerView: View {
                         .padding(.horizontal, 10)
                         .padding(.vertical, 6)
                         .background(Color(.secondarySystemGroupedBackground))
+                        .clipShape(Capsule())
+                }
+
+                Menu {
+                    Button("全部狀態") { statusFilter = 0 }
+                    Button("僅看實際入帳") { statusFilter = 1 }
+                    Button("僅看預估項目") { statusFilter = 2 }
+                } label: {
+                    Label(statusFilter == 0 ? "全部狀態" : (statusFilter == 1 ? "僅實際" : "僅預估"), systemImage: "checkmark.seal")
+                        .font(.caption.weight(.semibold))
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 6)
+                        .background(statusFilter == 0 ? Color(.secondarySystemGroupedBackground) : Color(hex: "#F59E0B").opacity(0.18))
                         .clipShape(Capsule())
                 }
 
@@ -130,6 +146,17 @@ struct CashflowLedgerView: View {
                                         store.deleteEntry(id: entry.id)
                                     } label: {
                                         Label("刪除", systemImage: "trash")
+                                    }
+                                    if entry.isEstimate {
+                                        Button {
+                                            var confirmed = entry
+                                            confirmed.isEstimate = false
+                                            store.updateEntry(confirmed)
+                                            bannerNote = "已將「\(entry.title)」轉為實際入帳。"
+                                        } label: {
+                                            Label("轉為實際", systemImage: "checkmark.circle.fill")
+                                        }
+                                        .tint(Color(hex: "#059669"))
                                     }
                                 }
                             }
@@ -203,9 +230,20 @@ struct CashflowLedgerView: View {
             }
 
             VStack(alignment: .leading, spacing: 3) {
-                Text(entry.title)
-                    .font(.body.weight(.semibold))
-                    .lineLimit(1)
+                HStack(spacing: 6) {
+                    Text(entry.title)
+                        .font(.body.weight(.semibold))
+                        .lineLimit(1)
+                    if entry.isEstimate {
+                        Text("預估")
+                            .font(.caption2.weight(.bold))
+                            .foregroundStyle(Color(hex: "#B45309"))
+                            .padding(.horizontal, 6)
+                            .padding(.vertical, 1)
+                            .background(Color(hex: "#F59E0B").opacity(0.18))
+                            .clipShape(Capsule())
+                    }
+                }
                 HStack(spacing: 6) {
                     Text(entry.kind == .expense ? entry.category.displayName : entry.kind.label)
                         .font(.caption2.weight(.semibold))
@@ -270,6 +308,7 @@ private struct CashflowEntryEditorSheet: View {
     @State private var month: Int
     @State private var date: Date
     @State private var note: String
+    @State private var isEstimate: Bool
     @State private var autoBonusDeductions: Bool = false
 
     init(rocYear: Int, defaultMonth: Int, existing: CashflowEntry?, onSave: @escaping (CashflowEntry, Bool) -> Void) {
@@ -283,6 +322,7 @@ private struct CashflowEntryEditorSheet: View {
         _month = State(initialValue: existing?.month ?? defaultMonth)
         _date = State(initialValue: existing?.date ?? ROCCalendar.date(rocYear: rocYear, month: defaultMonth, day: 15))
         _note = State(initialValue: existing?.note ?? "")
+        _isEstimate = State(initialValue: existing?.isEstimate ?? false)
     }
 
     private var parsedAmount: Double {
@@ -326,6 +366,7 @@ private struct CashflowEntryEditorSheet: View {
 
                     DatePicker("日期", selection: $date, displayedComponents: .date)
                     TextField("備註（選填）", text: $note)
+                    Toggle("標記為「預估項目」（尚未實際入帳）", isOn: $isEstimate)
                 }
 
                 if existing == nil && kind == .income {
@@ -353,7 +394,8 @@ private struct CashflowEntryEditorSheet: View {
                             kind: kind,
                             amount: parsedAmount,
                             category: kind == .expense ? category : .other,
-                            note: note.trimmingCharacters(in: .whitespaces)
+                            note: note.trimmingCharacters(in: .whitespaces),
+                            isEstimate: isEstimate
                         )
                         onSave(entry, autoBonusDeductions)
                         dismiss()
