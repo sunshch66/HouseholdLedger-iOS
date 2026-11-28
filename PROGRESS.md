@@ -6,6 +6,11 @@
 
 ## 1. 技術棧與設計決策
 
+> [!IMPORTANT]
+> **使用者明確要求（Mac 端開發必守）**
+> - **零付費第三方服務**：嚴禁引入任何收費或需綁卡／計費的服務（包含 Firebase、付費雲端資料庫、付費 API、付費套件等），App 本身亦不依賴 Python 或外部後端。
+> - **目標為正式部署 iOS App**：維持 100% Apple 原生框架（SwiftUI、Swift Charts、Foundation、本地檔案儲存；若未來需要跨裝置同步，僅優先考慮 Apple 原生免費機制或本機 JSON／CSV 匯出入）。
+
 - **最低系統版本**：iOS 17.0+（Swift 5.9+）
 - **架構與框架**：
   - 純原生 **SwiftUI** + **Observation (`@Observable`)**（不使用舊版 `ObservableObject` / `@Published`）
